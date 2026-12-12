@@ -1,0 +1,1 @@
+"""VocalNeuro Flask application package."""

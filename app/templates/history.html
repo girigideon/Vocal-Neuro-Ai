@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block title %}Screening History — VocalNeuro AI{% endblock %}
+
+{% block content %}
+<div class="container">
+
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 12px;">
+    <div>
+      <h1 style="font-size: 1.8rem; font-weight: 800;">My Voice Screenings</h1>
+      <p style="color: var(--text-secondary); font-size: 0.9rem;">
+        Private audit history of your acoustic assessments and generated reports.
+      </p>
+    </div>
+
+    <a href="{{ url_for('screening_view') }}" class="btn btn-primary btn-sm">
+      + New Screening
+    </a>
+  </div>
+
+  {% if screenings %}
+    <div class="card-panel" style="padding: 0; overflow: hidden;">
+      <div style="overflow-x: auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Reference</th>
+              <th>Date & Time</th>
+              <th>Audio File</th>
+              <th>Assessment Category</th>
+              <th>Confidence</th>
+              <th>Instability Index</th>
+              <th style="text-align: right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for s in screenings %}
+            <tr>
+              <td style="font-family: monospace; font-weight: 600;">
+                <a href="{{ url_for('results_view', ref_code=s.reference_code) }}">{{ s.reference_code }}</a>
+              </td>
+              <td style="color: var(--text-secondary); font-size: 0.85rem;">{{ s.created_at }}</td>
+              <td style="max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                {{ s.original_filename }}
+              </td>
+              <td>
+                <span class="tag-badge 
+                  {% if s.category_id == 1 %}tag-stable
+                  {% elif s.category_id == 2 %}tag-elevated
+                  {% else %}tag-risk{% endif %}">
+                  {{ s.category_title.split('—')[-1].strip() }}
+                </span>
+              </td>
+              <td style="font-weight: 600;">{{ s.confidence_score }}%</td>
+              <td style="color: var(--accent-cyan); font-weight: 600;">{{ s.instability_score }}/100</td>
+              <td style="text-align: right; white-space: nowrap;">
+                <a href="{{ url_for('results_view', ref_code=s.reference_code) }}" class="btn btn-secondary btn-sm" style="padding: 4px 8px;">
+                  View
+                </a>
+                <a href="{{ url_for('download_report', ref_code=s.reference_code) }}" class="btn btn-secondary btn-sm" target="_blank" style="padding: 4px 8px;">
+                  PDF
+                </a>
+                <form method="POST" action="{{ url_for('delete_screening', screening_id=s.id) }}" style="display: inline;" onsubmit="return confirm('Permanently delete this screening record?');">
+                  <button type="submit" class="btn btn-danger btn-sm" style="padding: 4px 8px;">
+                    ✕
+                  </button>
+                </form>
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  {% else %}
+    <div class="card-panel" style="text-align: center; padding: 48px 24px;">
+      <div style="font-size: 2.5rem; margin-bottom: 12px;">📁</div>
+      <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 8px;">No Voice Screenings Found</h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; max-width: 480px; margin: 0 auto 20px;">
+        You have not performed any voice screenings yet. Upload a 3-second vowel phonation file to begin.
+      </p>
+      <a href="{{ url_for('screening_view') }}" class="btn btn-primary">
+        Launch First Screening &rarr;
+      </a>
+    </div>
+  {% endif %}
+
+</div>
+{% endblock %}

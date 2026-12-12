@@ -1,0 +1,214 @@
+{% extends "base.html" %}
+
+{% block title %}Screening Results — {{ screening.reference_code }} — VocalNeuro AI{% endblock %}
+
+{% block content %}
+<div class="container" style="max-width: 960px;">
+
+  <!-- Breadcrumbs & Reference -->
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 12px;">
+    <div>
+      <span style="font-size: 0.85rem; color: var(--text-muted);">Screening Dossier</span>
+      <h2 style="font-size: 1.35rem; font-weight: 700; color: var(--text-primary); font-family: monospace;">
+        {{ screening.reference_code }}
+      </h2>
+    </div>
+
+    <div style="display: flex; gap: 12px;">
+      <a href="{{ url_for('download_report', ref_code=screening.reference_code) }}" class="btn btn-primary btn-sm" target="_blank">
+        📥 Download Screening PDF Report
+      </a>
+      <a href="{{ url_for('screening_view') }}" class="btn btn-secondary btn-sm">
+        + New Screening
+      </a>
+    </div>
+  </div>
+
+  <!-- Primary Result Banner -->
+  <div class="result-banner {{ screening.category_badge }}">
+    <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 16px;">
+      <div style="flex: 1; min-width: 280px;">
+        <div class="tag-badge 
+          {% if screening.category_id == 1 %}tag-stable
+          {% elif screening.category_id == 2 %}tag-elevated
+          {% else %}tag-risk{% endif %}" style="font-size: 0.85rem; margin-bottom: 10px;">
+          Assessment Result
+        </div>
+        <h1 style="font-size: 1.85rem; font-weight: 800; margin-bottom: 8px;">
+          {{ screening.category_title }}
+        </h1>
+        <p style="color: var(--text-primary); font-size: 0.95rem; max-width: 700px; line-height: 1.6;">
+          {{ screening.summary_statement }}
+        </p>
+      </div>
+
+      <!-- Quick Summary Score Widget -->
+      <div style="background-color: rgba(11, 15, 23, 0.7); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 16px 22px; text-align: center; min-width: 170px;">
+        <div style="font-size: 0.75rem; color: var(--text-secondary); text-transform: uppercase; font-weight: 600;">Supervised Model</div>
+        <div style="font-size: 1.85rem; font-weight: 800; color: {% if screening.category_id == 3 %}var(--accent-rose){% elif screening.category_id == 2 %}var(--accent-amber){% else %}var(--accent-teal-light){% endif %};">
+          {{ screening.confidence_score }}%
+        </div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 500;">
+          Class: {{ screening.model_class }}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quantitative Metrics: Model Probability & Acoustic Instability -->
+  <div class="grid-2" style="margin-bottom: 30px;">
+    <!-- Machine Learning Classification Card -->
+    <div class="card-panel">
+      <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+        <span>🤖</span> ML Disease Affinity Analysis
+      </h3>
+      <div style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 14px;">
+        Evaluated by trained <b>Support Vector Machine (RBF)</b> across 78 audio dimensions.
+      </div>
+
+      <div style="margin-bottom: 14px;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 4px;">
+          <span>Parkinson's Pattern Probability:</span>
+          <span style="font-weight: 700; color: var(--accent-rose);">{{ screening.parkinsons_probability }}%</span>
+        </div>
+        <div class="score-progress-bar">
+          <div class="score-fill" style="width: {{ screening.parkinsons_probability }}%; background-color: var(--accent-rose);"></div>
+        </div>
+      </div>
+
+      <div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 4px;">
+          <span>Healthy Phonatory Pattern Probability:</span>
+          <span style="font-weight: 700; color: var(--accent-teal-light);">{{ screening.healthy_probability }}%</span>
+        </div>
+        <div class="score-progress-bar">
+          <div class="score-fill" style="width: {{ screening.healthy_probability }}%; background-color: var(--accent-teal-light);"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Acoustic Stability Index Card -->
+    <div class="card-panel">
+      <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+        <span>📊</span> Acoustic Stability Index
+      </h3>
+      <div style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 14px;">
+        Vocal fold cycle perturbation analysis (Jitter, Shimmer, HNR, F0 tremor).
+      </div>
+
+      <div style="margin-bottom: 14px;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 4px;">
+          <span>Perturbation / Instability Index:</span>
+          <span style="font-weight: 700; color: {% if screening.instability_score >= 50 %}var(--accent-rose){% elif screening.instability_score >= 35 %}var(--accent-amber){% else %}var(--accent-teal-light){% endif %};">
+            {{ screening.instability_score }} / 100
+          </span>
+        </div>
+        <div class="score-progress-bar">
+          <div class="score-fill" style="width: {{ screening.instability_score }}%; background-color: {% if screening.instability_score >= 50 %}var(--accent-rose){% elif screening.instability_score >= 35 %}var(--accent-amber){% else %}var(--accent-teal-light){% endif %};"></div>
+        </div>
+      </div>
+
+      <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4;">
+        This research index uses configured heuristics and is not a validated clinical measure. Elevated values indicate acoustic variation in this recording, independent of disease prediction.
+      </p>
+    </div>
+  </div>
+
+  <!-- Primary Acoustic Biomarkers Table -->
+  <div class="card-panel" style="margin-bottom: 30px;">
+    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 6px;">
+      Primary Acoustic Biomarkers & Configured Comparison Values
+    </h3>
+    <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 20px;">
+      Comparison values are implementation heuristics; this project does not establish their clinical validity or diagnostic use.
+    </p>
+
+    <div style="overflow-x: auto;">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Biomarker</th>
+            <th>Measured Value</th>
+            <th>Configured Comparison</th>
+            <th>Evaluation Status</th>
+            <th>Acoustic Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for bio in screening.top_biomarkers %}
+          <tr>
+            <td style="font-weight: 600;">{{ bio.name }}</td>
+            <td style="font-family: monospace; font-size: 0.95rem; color: var(--text-primary);">{{ bio.value }}</td>
+            <td style="color: var(--text-secondary); font-size: 0.85rem;">{{ bio.norm_reference or "No configured value" }}</td>
+            <td>
+              {% if "Elevated" in bio.status or "Excess" in bio.status or "Low" in bio.status or "Above configured" in bio.status or "Below configured" in bio.status %}
+                <span class="tag-badge tag-elevated">{{ bio.status }}</span>
+              {% else %}
+                <span class="tag-badge tag-stable">{{ bio.status }}</span>
+              {% endif %}
+            </td>
+            <td style="color: var(--text-muted); font-size: 0.8rem;">{{ bio.description }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Toggle Button to View Complete 78 Feature Vector -->
+    <div style="text-align: center; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border-subtle);">
+      <button type="button" id="toggle-all-biomarkers" class="btn btn-secondary btn-sm">
+        ▼ View Complete 78-Dimensional Biomarker Breakdown
+      </button>
+    </div>
+
+    <!-- Collapsible 78 Biomarkers Grid -->
+    <div id="all-biomarkers-container" style="display: none; margin-top: 20px; animation: fadeIn 0.3s ease;">
+      <div style="font-size: 0.9rem; font-weight: 600; color: var(--accent-cyan); margin-bottom: 12px;">
+        Complete Extracted Feature Vector (78 Parameters):
+      </div>
+      <div style="max-height: 380px; overflow-y: auto; border: 1px solid var(--border-subtle); border-radius: var(--radius-md);">
+        <table class="data-table" style="font-size: 0.8rem;">
+          <thead>
+            <tr>
+              <th>Feature Identifier</th>
+              <th>Measured Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for feat_key, feat_val in screening.all_features.items() %}
+            <tr>
+              <td style="font-family: monospace; color: var(--accent-teal-light);">{{ feat_key }}</td>
+              <td style="font-family: monospace; font-weight: 600;">{{ "%.4f"|format(feat_val|float) if feat_val is number else feat_val }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Technical Recording Info & Metadata -->
+  <div class="card-panel" style="background-color: rgba(15, 23, 42, 0.5); border-color: #334155; margin-bottom: 30px;">
+    <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 8px;">
+      Recording & Quality Metadata
+    </h4>
+    <div style="display: flex; gap: 30px; flex-wrap: wrap; font-size: 0.85rem; color: var(--text-secondary);">
+      <div><b>Source File:</b> {{ screening.original_filename }}</div>
+      <div><b>Clean Duration:</b> {{ screening.duration_seconds }}s</div>
+      <div><b>Target Sample Rate:</b> {{ screening.sample_rate }} Hz</div>
+      <div><b>Analysis Timestamp:</b> {{ screening.created_at }}</div>
+    </div>
+  </div>
+
+  <!-- Bottom CTA Actions -->
+  <div style="display: flex; justify-content: center; gap: 16px; margin: 40px 0; flex-wrap: wrap;">
+    <a href="{{ url_for('download_report', ref_code=screening.reference_code) }}" class="btn btn-primary" target="_blank" style="padding: 12px 28px;">
+      📥 Download Screening PDF Report
+    </a>
+    <a href="{{ url_for('screening_view') }}" class="btn btn-secondary" style="padding: 12px 28px;">
+      Perform Another Voice Screening
+    </a>
+  </div>
+
+</div>
+{% endblock %}

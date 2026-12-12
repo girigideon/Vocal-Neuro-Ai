@@ -1,0 +1,89 @@
+[
+  {
+    "description": "Train Set Sample",
+    "filename": "healthy_000.wav",
+    "split": "train",
+    "ground_truth": "Healthy",
+    "screening_category": "Class 2 \u2014 Voice Instability / Variation",
+    "category_badge": "instability",
+    "model_predicted_class": "Healthy",
+    "confidence_score": 99.6,
+    "parkinsons_prob": 0.4,
+    "healthy_prob": 99.6,
+    "acoustic_instability_score": 37.1,
+    "key_biomarkers": {
+      "f0_mean": 131.61,
+      "jitter_local": 0.291,
+      "shimmer_local": 4.218,
+      "hnr": 5.65
+    }
+  },
+  {
+    "description": "Validation Set Sample",
+    "filename": "healthy_002.wav",
+    "split": "validation",
+    "ground_truth": "Healthy",
+    "screening_category": "Class 2 \u2014 Voice Instability / Variation",
+    "category_badge": "instability",
+    "model_predicted_class": "Healthy",
+    "confidence_score": 99.6,
+    "parkinsons_prob": 0.4,
+    "healthy_prob": 99.6,
+    "acoustic_instability_score": 37.1,
+    "key_biomarkers": {
+      "f0_mean": 131.61,
+      "jitter_local": 0.291,
+      "shimmer_local": 4.218,
+      "hnr": 5.65
+    }
+  },
+  {
+    "description": "Unseen Held-out Test Sample (Healthy)",
+    "filename": "healthy_008.wav",
+    "split": "test",
+    "ground_truth": "Healthy",
+    "screening_category": "Class 2 \u2014 Voice Instability / Variation",
+    "category_badge": "instability",
+    "model_predicted_class": "Healthy",
+    "confidence_score": 98.5,
+    "parkinsons_prob": 1.5,
+    "healthy_prob": 98.5,
+    "acoustic_instability_score": 53.9,
+    "key_biomarkers": {
+      "f0_mean": 110.69,
+      "jitter_local": 0.297,
+      "shimmer_local": 13.819,
+      "hnr": 3.53
+    }
+  },
+  {
+    "description": "Unseen Held-out Test Sample (Parkinsons)",
+    "filename": "parkinsons_003.wav",
+    "split": "test",
+    "ground_truth": "Parkinsons",
+    "screening_category": "Class 3 \u2014 Parkinson's-Associated Voice Pattern",
+    "category_badge": "parkinsons",
+    "model_predicted_class": "Parkinsons",
+    "confidence_score": 86.9,
+    "parkinsons_prob": 86.9,
+    "healthy_prob": 13.1,
+    "acoustic_instability_score": 58.0,
+    "key_biomarkers": {
+      "f0_mean": 112.7,
+      "jitter_local": 0.192,
+      "shimmer_local": 15.784,
+      "hnr": 1.96
+    }
+  },
+  {
+    "description": "Synthetic Silence Test (Audio Quality Check)",
+    "filename": "synthetic_silence.wav",
+    "split": "N/A",
+    "ground_truth": "Invalid/Silent",
+    "screening_category": "Inconclusive / Retake Recording",
+    "category_badge": "inconclusive",
+    "status_message": "Failed to decode audio: Error opening <_io.BytesIO object at 0x00000295EA0F3BF0>: Format not recognised.",
+    "model_predicted_class": null,
+    "confidence_score": null
+  }
+]

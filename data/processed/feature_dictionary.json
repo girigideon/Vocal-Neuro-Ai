@@ -1,0 +1,392 @@
+{
+  "f0_mean": {
+    "category": "Fundamental Frequency (Pitch)",
+    "unit": "Hz",
+    "description": "Average fundamental vocal fold vibration frequency during phonation."
+  },
+  "f0_std": {
+    "category": "Fundamental Frequency (Pitch)",
+    "unit": "Hz",
+    "description": "Standard deviation of pitch across voiced frames; reflects frequency tremor and instability."
+  },
+  "f0_min": {
+    "category": "Fundamental Frequency (Pitch)",
+    "unit": "Hz",
+    "description": "Lowest detected fundamental frequency."
+  },
+  "f0_max": {
+    "category": "Fundamental Frequency (Pitch)",
+    "unit": "Hz",
+    "description": "Highest detected fundamental frequency."
+  },
+  "f0_range": {
+    "category": "Fundamental Frequency (Pitch)",
+    "unit": "Hz",
+    "description": "Pitch range (f0_max - f0_min) over the sustained phonation."
+  },
+  "jitter_local": {
+    "category": "Pitch Perturbation (Jitter)",
+    "unit": "%",
+    "description": "Cycle-to-cycle relative perturbation of fundamental frequency periods."
+  },
+  "jitter_rap": {
+    "category": "Pitch Perturbation (Jitter)",
+    "unit": "%",
+    "description": "Relative Average Perturbation; 3-point cycle-to-cycle period perturbation quotient."
+  },
+  "jitter_ppq5": {
+    "category": "Pitch Perturbation (Jitter)",
+    "unit": "%",
+    "description": "Five-point Period Perturbation Quotient; period variation evaluated across 5 consecutive cycles."
+  },
+  "shimmer_local": {
+    "category": "Amplitude Perturbation (Shimmer)",
+    "unit": "%",
+    "description": "Cycle-to-cycle relative perturbation of peak acoustic pressure amplitudes."
+  },
+  "shimmer_db": {
+    "category": "Amplitude Perturbation (Shimmer)",
+    "unit": "dB",
+    "description": "Cycle-to-cycle amplitude perturbation measured in decibels."
+  },
+  "shimmer_apq3": {
+    "category": "Amplitude Perturbation (Shimmer)",
+    "unit": "%",
+    "description": "Three-point Amplitude Perturbation Quotient."
+  },
+  "shimmer_apq5": {
+    "category": "Amplitude Perturbation (Shimmer)",
+    "unit": "%",
+    "description": "Five-point Amplitude Perturbation Quotient."
+  },
+  "hnr": {
+    "category": "Harmonics & Glottal Noise",
+    "unit": "dB",
+    "description": "Harmonics-to-Noise Ratio; proportion of periodic vocal fold harmonics to turbulent aspiration noise."
+  },
+  "spectral_centroid_mean": {
+    "category": "Spectral Properties",
+    "unit": "Hz",
+    "description": "Average center of mass of the audio power spectrum; corresponds to perceived vocal brightness/sharpness."
+  },
+  "spectral_centroid_std": {
+    "category": "Spectral Properties",
+    "unit": "Hz",
+    "description": "Variability of spectral center of mass over time."
+  },
+  "spectral_bandwidth_mean": {
+    "category": "Spectral Properties",
+    "unit": "Hz",
+    "description": "Average spectral spread around the centroid."
+  },
+  "spectral_bandwidth_std": {
+    "category": "Spectral Properties",
+    "unit": "Hz",
+    "description": "Variability of spectral bandwidth."
+  },
+  "spectral_rolloff_mean": {
+    "category": "Spectral Properties",
+    "unit": "Hz",
+    "description": "Frequency below which 85% of total spectral power is concentrated."
+  },
+  "spectral_rolloff_std": {
+    "category": "Spectral Properties",
+    "unit": "Hz",
+    "description": "Variability of 85% spectral rolloff frequency."
+  },
+  "spectral_flatness_mean": {
+    "category": "Spectral Properties",
+    "unit": "ratio [0-1]",
+    "description": "Mean spectral flatness (Wiener entropy); ratio of geometric mean to arithmetic mean of spectrum."
+  },
+  "spectral_flatness_std": {
+    "category": "Spectral Properties",
+    "unit": "ratio [0-1]",
+    "description": "Variability of spectral flatness."
+  },
+  "zero_crossing_rate_mean": {
+    "category": "Spectral Properties",
+    "unit": "rate",
+    "description": "Mean rate of signal sign-changes per frame; reflects high-frequency noisiness."
+  },
+  "zero_crossing_rate_std": {
+    "category": "Spectral Properties",
+    "unit": "rate",
+    "description": "Standard deviation of zero-crossing rate."
+  },
+  "rms_energy_mean": {
+    "category": "Energy & Intensity",
+    "unit": "amplitude",
+    "description": "Mean root-mean-square energy level across frames."
+  },
+  "rms_energy_std": {
+    "category": "Energy & Intensity",
+    "unit": "amplitude",
+    "description": "Temporal variation and dynamics in acoustic energy."
+  },
+  "energy_entropy": {
+    "category": "Energy & Intensity",
+    "unit": "entropy",
+    "description": "Shannon entropy of frame energy distribution; quantifies sudden bursts vs steady phonation."
+  },
+  "mfcc_1_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 1; represents vocal tract filter shape."
+  },
+  "mfcc_1_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 1 over time."
+  },
+  "delta_mfcc_1_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 1."
+  },
+  "delta_mfcc_1_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 1."
+  },
+  "mfcc_2_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 2; represents vocal tract filter shape."
+  },
+  "mfcc_2_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 2 over time."
+  },
+  "delta_mfcc_2_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 2."
+  },
+  "delta_mfcc_2_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 2."
+  },
+  "mfcc_3_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 3; represents vocal tract filter shape."
+  },
+  "mfcc_3_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 3 over time."
+  },
+  "delta_mfcc_3_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 3."
+  },
+  "delta_mfcc_3_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 3."
+  },
+  "mfcc_4_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 4; represents vocal tract filter shape."
+  },
+  "mfcc_4_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 4 over time."
+  },
+  "delta_mfcc_4_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 4."
+  },
+  "delta_mfcc_4_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 4."
+  },
+  "mfcc_5_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 5; represents vocal tract filter shape."
+  },
+  "mfcc_5_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 5 over time."
+  },
+  "delta_mfcc_5_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 5."
+  },
+  "delta_mfcc_5_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 5."
+  },
+  "mfcc_6_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 6; represents vocal tract filter shape."
+  },
+  "mfcc_6_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 6 over time."
+  },
+  "delta_mfcc_6_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 6."
+  },
+  "delta_mfcc_6_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 6."
+  },
+  "mfcc_7_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 7; represents vocal tract filter shape."
+  },
+  "mfcc_7_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 7 over time."
+  },
+  "delta_mfcc_7_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 7."
+  },
+  "delta_mfcc_7_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 7."
+  },
+  "mfcc_8_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 8; represents vocal tract filter shape."
+  },
+  "mfcc_8_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 8 over time."
+  },
+  "delta_mfcc_8_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 8."
+  },
+  "delta_mfcc_8_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 8."
+  },
+  "mfcc_9_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 9; represents vocal tract filter shape."
+  },
+  "mfcc_9_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 9 over time."
+  },
+  "delta_mfcc_9_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 9."
+  },
+  "delta_mfcc_9_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 9."
+  },
+  "mfcc_10_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 10; represents vocal tract filter shape."
+  },
+  "mfcc_10_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 10 over time."
+  },
+  "delta_mfcc_10_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 10."
+  },
+  "delta_mfcc_10_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 10."
+  },
+  "mfcc_11_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 11; represents vocal tract filter shape."
+  },
+  "mfcc_11_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 11 over time."
+  },
+  "delta_mfcc_11_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 11."
+  },
+  "delta_mfcc_11_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 11."
+  },
+  "mfcc_12_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 12; represents vocal tract filter shape."
+  },
+  "mfcc_12_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 12 over time."
+  },
+  "delta_mfcc_12_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 12."
+  },
+  "delta_mfcc_12_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 12."
+  },
+  "mfcc_13_mean": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Mean Mel-Frequency Cepstral Coefficient 13; represents vocal tract filter shape."
+  },
+  "mfcc_13_std": {
+    "category": "Cepstral Biomarkers (MFCC)",
+    "unit": "coeff",
+    "description": "Standard deviation of Mel-Frequency Cepstral Coefficient 13 over time."
+  },
+  "delta_mfcc_13_mean": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Mean first temporal derivative (velocity) of MFCC 13."
+  },
+  "delta_mfcc_13_std": {
+    "category": "Cepstral Dynamics (Delta-MFCC)",
+    "unit": "coeff/s",
+    "description": "Standard deviation of first temporal derivative of MFCC 13."
+  }
+}

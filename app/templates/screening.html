@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Voice Screening — VocalNeuro AI{% endblock %}
+
+{% block content %}
+<div class="container" style="max-width: 900px;">
+
+  <!-- Page Header -->
+  <div style="text-align: center; margin-bottom: 32px;">
+    <div class="badge-pill">
+      <span style="width: 8px; height: 8px; background-color: var(--accent-teal-light); border-radius: 50%;"></span>
+      Acoustic Biomarker Acquisition Engine
+    </div>
+    <h1 style="font-size: 2.3rem; font-weight: 800; margin-bottom: 10px; letter-spacing: -0.5px;">
+      Neurological Voice Screening
+    </h1>
+    <p style="color: var(--text-secondary); max-width: 650px; margin: 0 auto; font-size: 0.95rem;">
+      Upload a sustained vowel phonation (<b>/a/ "ahhh"</b>) held steadily for 3 to 5 seconds.
+    </p>
+  </div>
+
+  <!-- Clinical Protocol Guidelines Card -->
+  <div class="card-panel" style="margin-bottom: 24px; background-color: rgba(15, 23, 42, 0.6); border-color: #334155;">
+    <h3 style="font-size: 1rem; color: var(--accent-cyan); margin-bottom: 8px; display: flex; align-items: center; gap: 8px;">
+      <span>💡</span> Standardized Phonation Protocol
+    </h3>
+    <ul style="color: var(--text-secondary); font-size: 0.875rem; padding-left: 20px; line-height: 1.6;">
+      <li>Choose a clear audio file recorded in a quiet environment with minimal background noise.</li>
+      <li>The sample should contain a sustained vowel sound <b>"ahhh"</b> at a natural speaking pitch and volume.</li>
+      <li>Use a steady phonation of at least 3 seconds. Avoid whispering, straining, or pitch gliding.</li>
+      <li>Supported file formats: <b>WAV, MP3, FLAC, OGG, M4A</b> (Max size: 25 MB). Auto-resampled to 8000 Hz.</li>
+    </ul>
+  </div>
+
+  <!-- Audio File Upload -->
+  <div class="card-panel card-glow" style="margin-bottom: 30px;">
+
+    <!-- Upload Dropzone -->
+    <div class="dropzone-container" id="audio-dropzone">
+      <div class="dropzone-icon">📁</div>
+      <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 6px;">Upload Voice File</h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 18px;">
+        Drag and drop an audio file here, or click to browse your files.
+      </p>
+      <span class="btn btn-secondary btn-sm">Select Audio File</span>
+    </div>
+
+    <!-- Upload Form -->
+    <form id="screening-upload-form" method="POST" action="{{ url_for('screen_form') }}" enctype="multipart/form-data" style="margin-top: 24px;">
+      <input type="file" id="audio-file-input" name="audio_file" accept=".wav,.mp3,.ogg,.flac,.m4a" style="display: none;">
+
+      <!-- Audio Preview & Playback -->
+      <div id="audio-preview-container" style="display: none; margin: 20px 0; padding: 18px; background-color: #0b0f17; border-radius: var(--radius-md); border: 1px solid var(--border-subtle);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+          <span style="font-size: 0.9rem; font-weight: 600; color: var(--accent-teal-light);">Selected Audio Input:</span>
+          <span id="selected-filename" style="font-size: 0.85rem; color: var(--text-secondary); font-family: monospace;">sample.wav</span>
+        </div>
+        <audio id="audio-preview" controls style="width: 100%; height: 40px; border-radius: var(--radius-sm); outline: none;"></audio>
+      </div>
+
+      <!-- Action Button & Loading Spinner -->
+      <div style="text-align: center; margin-top: 24px;">
+        <button type="submit" id="submit-screen-btn" class="btn btn-secondary" disabled style="min-width: 250px; padding: 14px 30px; font-size: 1.05rem;">
+          Run AI Screening &rarr;
+        </button>
+
+        <div id="screening-loading" style="display: none; padding: 16px;">
+          <div style="display: inline-flex; align-items: center; gap: 12px; color: var(--accent-cyan); font-weight: 600;">
+            <svg style="animation: spin 1s linear infinite; width: 24px; height: 24px;" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" stroke-dasharray="32" stroke-linecap="round"></circle>
+            </svg>
+            <span>Analyzing vocal dynamics & computing 78 biomarkers...</span>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+
+</div>
+
+<style>
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+</style>
+{% endblock %}

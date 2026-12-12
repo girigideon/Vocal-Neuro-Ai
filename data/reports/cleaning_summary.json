@@ -1,0 +1,13 @@
+{
+  "raw_total_files": 1134,
+  "deduplicated": true,
+  "clean_unique_files_saved": 567,
+  "clean_by_class": {
+    "Healthy": 287,
+    "Parkinsons": 280
+  },
+  "duplicates_filtered": 567,
+  "corrupted_or_invalid": 0,
+  "target_sample_rate": 8000,
+  "manifest_path": "data/reports/preprocessing_manifest.csv"
+}

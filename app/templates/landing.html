@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+
+{% block title %}VocalNeuro AI — Voice-Based Neurological Speech Abnormality Screening{% endblock %}
+
+{% block content %}
+<div class="container">
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="badge-pill">
+      <span style="width: 8px; height: 8px; background-color: var(--accent-teal-light); border-radius: 50%;"></span>
+      Clinical Acoustic AI Research Prototype
+    </div>
+    <h1 class="hero-title">Early Speech Abnormality Screening Powered by Voice Biomarkers</h1>
+    <p class="hero-subtitle">
+      VocalNeuro AI transforms a brief sustained vowel recording into 78 micro-acoustic biomarkers—quantifying vocal fold tremors, cycle-to-cycle perturbation, and glottal noise to identify patterns associated with neurological conditions.
+    </p>
+
+    <div class="hero-actions">
+      {% if session.get('user_id') %}
+        <a href="{{ url_for('screening_view') }}" class="btn btn-primary" style="font-size: 1.05rem; padding: 14px 32px;">
+          Launch Vocal Screening &rarr;
+        </a>
+      {% else %}
+        <a href="{{ url_for('signup') }}" class="btn btn-primary" style="font-size: 1.05rem; padding: 14px 32px;">
+          Get Started &rarr;
+        </a>
+        <a href="{{ url_for('login') }}" class="btn btn-secondary" style="font-size: 1.05rem; padding: 14px 32px;">
+          Sign In
+        </a>
+      {% endif %}
+    </div>
+
+    <!-- Quick Metrics Highlight -->
+    <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 20px;">
+      <div>
+        <div style="font-size: 1.8rem; font-weight: 800; color: var(--accent-cyan);">95.35%</div>
+        <div style="font-size: 0.85rem; color: var(--text-secondary);">Held-Out Test Accuracy</div>
+      </div>
+      <div>
+        <div style="font-size: 1.8rem; font-weight: 800; color: var(--accent-teal-light);">97.62%</div>
+        <div style="font-size: 0.85rem; color: var(--text-secondary);">Screening Sensitivity</div>
+      </div>
+      <div>
+        <div style="font-size: 1.8rem; font-weight: 800; color: #a78bfa;">78</div>
+        <div style="font-size: 0.85rem; color: var(--text-secondary);">Acoustic Biomarkers</div>
+      </div>
+      <div>
+        <div style="font-size: 1.8rem; font-weight: 800; color: #38bdf8;">0.9978</div>
+        <div style="font-size: 0.85rem; color: var(--text-secondary);">Test ROC-AUC Score</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Class Screening Categories Section -->
+  <section style="margin: 60px 0;">
+    <div style="text-align: center; margin-bottom: 36px;">
+      <h2 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 8px;">Three-Category Screening Architecture</h2>
+      <p style="color: var(--text-secondary); max-width: 650px; margin: 0 auto; font-size: 0.95rem;">
+        Distinguishing machine-learning disease affinity from separate physical vocal fold instability without fabricating multi-class training labels.
+      </p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card-panel" style="border-top: 4px solid var(--accent-teal);">
+        <div class="tag-badge tag-stable" style="margin-bottom: 12px;">Class 1</div>
+        <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Stable Voice Pattern</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5;">
+          The voice exhibits regular periodic phonation relative to configured jitter and shimmer comparison values. These heuristics are not validated clinical thresholds; the AI model detects no Parkinson's-associated speech anomalies.
+        </p>
+      </div>
+
+      <div class="card-panel" style="border-top: 4px solid var(--accent-amber);">
+        <div class="tag-badge tag-elevated" style="margin-bottom: 12px;">Class 2</div>
+        <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Voice Instability / Variation</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5;">
+          Acoustic measurements identify variation relative to configured comparison values. These heuristics are not validated clinical thresholds. The ML model does NOT classify the sample as Parkinson's.
+        </p>
+      </div>
+
+      <div class="card-panel" style="border-top: 4px solid var(--accent-rose);">
+        <div class="tag-badge tag-risk" style="margin-bottom: 12px;">Class 3</div>
+        <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Parkinson's-Associated Pattern</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5;">
+          The trained Support Vector Machine detects multi-feature dysphonic signatures closely matching Parkinson's disease speech profiles in our validation cohort. Further neurological evaluation is recommended.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section style="margin: 60px 0;">
+    <div style="text-align: center; margin-bottom: 36px;">
+      <h2 style="font-size: 1.8rem; font-weight: 700; margin-bottom: 8px;">End-to-End Biomarker Pipeline</h2>
+      <p style="color: var(--text-secondary); font-size: 0.95rem;">Digital signal processing for research-oriented acoustic pattern analysis</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card-panel card-glow">
+        <div style="font-size: 2rem; margin-bottom: 12px;">🎙️</div>
+        <h3 style="font-size: 1.15rem; margin-bottom: 8px;">1. Standardized Acquisition</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem;">
+          User uploads or records a 3-5 second sustained vowel phonation. The preprocessor cleans leading/trailing silence, resamples to 8000 Hz, and peak-normalizes to prevent clipping.
+        </p>
+      </div>
+
+      <div class="card-panel card-glow">
+        <div style="font-size: 2rem; margin-bottom: 12px;">📊</div>
+        <h3 style="font-size: 1.15rem; margin-bottom: 8px;">2. 78-D Biomarker Extraction</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem;">
+          Extracts fundamental pitch (F0), Jitter (local, RAP, PPQ5), Shimmer (local, dB, APQ), Harmonics-to-Noise Ratio (HNR), 13 MFCCs, and temporal velocity derivatives.
+        </p>
+      </div>
+
+      <div class="card-panel card-glow">
+        <div style="font-size: 2rem; margin-bottom: 12px;">📑</div>
+        <h3 style="font-size: 1.15rem; margin-bottom: 8px;">3. Report & Clinical PDF</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem;">
+          Generates a research screening dashboard showing model scores, configured acoustic comparisons, and a downloadable PDF report for discussion with a qualified professional.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Call to Action -->
+  <section class="card-panel" style="text-align: center; padding: 48px 24px; background: linear-gradient(135deg, rgba(13, 148, 136, 0.15), rgba(15, 23, 42, 0.9)); margin: 40px 0;">
+    <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 12px;">Ready to Screen a Voice Sample?</h2>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 24px; font-size: 0.95rem;">
+      Screen audio recordings, access your private history, and download research screening reports.
+    </p>
+    <a href="{{ url_for('screening_view') }}" class="btn btn-primary" style="font-size: 1rem; padding: 12px 28px;">
+      Start Screening Now &rarr;
+    </a>
+  </section>
+
+</div>
+{% endblock %}

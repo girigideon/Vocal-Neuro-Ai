@@ -1,0 +1,1135 @@
+original_filename,class_label,is_duplicate,duplicate_of,is_cleaned,clean_filename,status,error,raw_hash,duration_seconds,rms_energy
+healthy_000.wav,Healthy,False,,True,healthy_000.wav,Cleaned & Saved,,019958c4d342d72b69016017917c7c9736e34090b11fc6794de8fef65346b102,3.7389,0.2789005935192108
+healthy_001.wav,Healthy,False,,True,healthy_001.wav,Cleaned & Saved,,34babcb97e46748ebb43cf500aa15cdef04c93cc67aa594f1318ad28b20bd659,3.7389,0.27892154455184937
+healthy_002.wav,Healthy,False,,True,healthy_002.wav,Cleaned & Saved,,aa4f2a6090ef2d3bb59530e3312142426f5e66ecb13a6c1671941f5c19bfe226,3.7389,0.2789009213447571
+healthy_003.wav,Healthy,False,,True,healthy_003.wav,Cleaned & Saved,,248ad8c55c270351618db6d786da2501df806ae3278ee1720e67f1cf2fb0fbe4,3.7389,0.2105744183063507
+healthy_004.wav,Healthy,False,,True,healthy_004.wav,Cleaned & Saved,,bb044b948387dbd525a56f25ef2159fde23e0e71a509bb7f5423b5133cfd873f,3.7389,0.19591136276721954
+healthy_005.wav,Healthy,False,,True,healthy_005.wav,Cleaned & Saved,,3f007809eec6447ab8c56a526878fd3e592562162aeb483b5616a717ecac2996,3.7389,0.2789009213447571
+healthy_006.wav,Healthy,False,,True,healthy_006.wav,Cleaned & Saved,,540e551a310d39cb9daec91d759342b67ef3fc984ccca51b2b4ed8fcde36741b,3.399,0.2083640992641449
+healthy_007.wav,Healthy,False,,True,healthy_007.wav,Cleaned & Saved,,208762d7c7c702f332ce4fbc8197afd8ceae37054f06cd083b53d981a6a74009,2.2674,0.18486051261425018
+healthy_008.wav,Healthy,False,,True,healthy_008.wav,Cleaned & Saved,,4d2855ea68f7a576622d1a4d5c4089dea7107d966f384dd9369ef2ecff1bf6d0,2.2674,0.18490295112133026
+healthy_009.wav,Healthy,False,,True,healthy_009.wav,Cleaned & Saved,,d14ad67837140bbe7bd9d63c45674a1bb7b59f5db35a0682a44491f7e07ad23f,2.2674,0.18486623466014862
+healthy_010.wav,Healthy,False,,True,healthy_010.wav,Cleaned & Saved,,c15ab3ad1d32b675235ca58e14a5614e20e6efc676dbad402e5b3b2369c5a3d4,2.2674,0.15232281386852264
+healthy_011.wav,Healthy,False,,True,healthy_011.wav,Cleaned & Saved,,170762a039db7877d3b2b2fdb2136ad634f3e530511a53ee1b50f0b111c44573,2.2674,0.1343042105436325
+healthy_012.wav,Healthy,False,,True,healthy_012.wav,Cleaned & Saved,,a2d69fa023558f15a17a5394f4969f99f127d055a7b261ca85890b91fe4fa56a,2.2674,0.18486623466014862
+healthy_013.wav,Healthy,False,,True,healthy_013.wav,Cleaned & Saved,,1203dc3e823811dbbd9e58acab6ba777c1db167f536037688ff5eaad682cd391,2.0612,0.1500832885503769
+healthy_014.wav,Healthy,False,,True,healthy_014.wav,Cleaned & Saved,,dfebee513e21edda046a8ead51873eaf4bef99cb33eb67d22ea75ffb84314249,2.8676,0.2767787575721741
+healthy_015.wav,Healthy,False,,True,healthy_015.wav,Cleaned & Saved,,6c1264038f69f5fbbf339fbea54c496b0c4ac0770bdabc514fb821c3f33fa93b,2.8676,0.2768304646015167
+healthy_016.wav,Healthy,False,,True,healthy_016.wav,Cleaned & Saved,,81fdcba4b4d37eb6dc72ef58f2f62bb54f0a4b6c5c06d0870023e6d481fc82a3,2.8676,0.27678728103637695
+healthy_017.wav,Healthy,False,,True,healthy_017.wav,Cleaned & Saved,,6a606f55201e589fe63ad5d2af85d253b27dcaefd66724c59c046e1b8a33b7d4,2.8676,0.24372638761997223
+healthy_018.wav,Healthy,False,,True,healthy_018.wav,Cleaned & Saved,,b2df3c045c2d3b0e15fa5ea8b68edd58d88527a65b8b1a86383de8421498f9f1,2.8676,0.20360521972179413
+healthy_019.wav,Healthy,False,,True,healthy_019.wav,Cleaned & Saved,,7343f3bccd09f785f8126110cb06af39c99a6f3330cc4bb53bdd85bbf3ece638,2.8676,0.27678728103637695
+healthy_020.wav,Healthy,False,,True,healthy_020.wav,Cleaned & Saved,,937d00e99016fd9b999beb4785d4917a3c03c67c46958a49d20d1e5ccfd60aa2,2.6069,0.2336663454771042
+healthy_021.wav,Healthy,False,,True,healthy_021.wav,Cleaned & Saved,,3be482538c7fc5f765a5e46f458645a43dd9e1936011e29189f75e48bc30c5f0,2.8635,0.2258414924144745
+healthy_022.wav,Healthy,False,,True,healthy_022.wav,Cleaned & Saved,,c97c6e24eff9a189b99112dbdc31158a4357ae800162a4fe88b5cb7480936372,2.8635,0.22584562003612518
+healthy_023.wav,Healthy,False,,True,healthy_023.wav,Cleaned & Saved,,5d2ee24643d52c24b89ff8f4228674d777255098f489293d699d530cb5e192f0,2.8635,0.22584132850170135
+healthy_024.wav,Healthy,False,,True,healthy_024.wav,Cleaned & Saved,,d0f56ff80521b32c5525b7ce821c67e78661869fb01a0bf6f880045bfa6a3874,2.8635,0.16954374313354492
+healthy_025.wav,Healthy,False,,True,healthy_025.wav,Cleaned & Saved,,32fc25ff54bd94e78a6a5c02abc884a8365e64fcd9c6798e569ce4d0102d5352,2.8635,0.15583671629428864
+healthy_026.wav,Healthy,False,,True,healthy_026.wav,Cleaned & Saved,,d843c18294e19cd6fd8df51f391ec6f54a972d7f6c5f58fb5bf623bee09d0fbd,2.8635,0.22584132850170135
+healthy_027.wav,Healthy,False,,True,healthy_027.wav,Cleaned & Saved,,e829ca0b8e3ba7df570631179eac6d078c1324294914f87a1b188c3065b67a3f,2.6031,0.17929454147815704
+healthy_028.wav,Healthy,False,,True,healthy_028.wav,Cleaned & Saved,,954940a639bdeece3fbb5ee414ae78b775a704aa7c72b6459746e3025093ab63,4.2105,0.14864684641361237
+healthy_029.wav,Healthy,False,,True,healthy_029.wav,Cleaned & Saved,,3a820bd9bdf4dfdfc86d6d8dae4033f1d0a548d5ab76e20abaedd6aa15990926,4.2105,0.1487429291009903
+healthy_030.wav,Healthy,False,,True,healthy_030.wav,Cleaned & Saved,,a408059347f0648c324877ff1fdef91d61917d23e65e64692adec338b4b314b9,4.2105,0.1486475020647049
+healthy_031.wav,Healthy,False,,True,healthy_031.wav,Cleaned & Saved,,69b6bee88c191d5454da9a2701fffba53ec1bc158d5353762630548595639b11,4.2105,0.11482667922973633
+healthy_032.wav,Healthy,False,,True,healthy_032.wav,Cleaned & Saved,,83369300aac9738f4beb7f825852e88b0f118a81f16e744e5cbfdfb6565bc3d4,4.2105,0.10632859170436859
+healthy_033.wav,Healthy,False,,True,healthy_033.wav,Cleaned & Saved,,d63dc018a0675adb94dcaccd8effdbdc3ff0748a6cf2c6fe85fa43c44d82e7b0,4.2105,0.1486475020647049
+healthy_034.wav,Healthy,False,,True,healthy_034.wav,Cleaned & Saved,,a52d6d8be08c272af4fd07f382a1ce6d4ee9332cc1d0681a6170739e13031dbb,3.8277,0.12072380632162094
+healthy_035.wav,Healthy,False,,True,healthy_035.wav,Cleaned & Saved,,f288e96cb8c376021c24b9986772422366e131e8f4ece316f925511c7073e4a7,3.3569,0.20935742557048798
+healthy_036.wav,Healthy,False,,True,healthy_036.wav,Cleaned & Saved,,5aa5614aa2cd4c0c98d280fa734eed88bf7ff22ccc21f9f6532d096a375f0b8e,3.3569,0.20933732390403748
+healthy_037.wav,Healthy,False,,True,healthy_037.wav,Cleaned & Saved,,e0d20837c89df34932d0be010a889beb3b23ab4f5ccb54eaf3eef7e49a1e2b68,3.3569,0.20935747027397156
+healthy_038.wav,Healthy,False,,True,healthy_038.wav,Cleaned & Saved,,7d850c68b61c202bbbb138400537cba05b2553966f8d97c9017bb1f630d0d268,3.3569,0.16107341647148132
+healthy_039.wav,Healthy,False,,True,healthy_039.wav,Cleaned & Saved,,61856279802f4fec9b01fc14052aa5343f5a0fe639e4a684f12c49cf4eedd100,3.3569,0.15183666348457336
+healthy_040.wav,Healthy,False,,True,healthy_040.wav,Cleaned & Saved,,c087cdce3168d4477985a4c21b67244594c0e414dd401acfef660144bcf35095,3.3569,0.20935747027397156
+healthy_041.wav,Healthy,False,,True,healthy_041.wav,Cleaned & Saved,,7cf7343a01f2539ba515712481d17cdb31d856487ef23bf4441f34eecfbb8ce8,3.0518,0.16812029480934143
+healthy_042.wav,Healthy,False,,True,healthy_042.wav,Cleaned & Saved,,dd3ab0f32b4f23031391d70f609eaa6067821e9788575170637c790d1c044afc,1.9263,0.24026376008987427
+healthy_043.wav,Healthy,False,,True,healthy_043.wav,Cleaned & Saved,,9e6e8999fc336de187a18b6ef140d9ca51ca36effb51325c439446252a2b4289,1.9263,0.2403498888015747
+healthy_044.wav,Healthy,False,,True,healthy_044.wav,Cleaned & Saved,,997969bab52558c71f14451a51caaa468ec27660f837193dc6c1b64ecb778499,1.9263,0.24027112126350403
+healthy_045.wav,Healthy,False,,True,healthy_045.wav,Cleaned & Saved,,1393ab661222f89340c87ae025f601d87ea204693c9cc7fba217a6333081e9a3,1.9263,0.1979033201932907
+healthy_046.wav,Healthy,False,,True,healthy_046.wav,Cleaned & Saved,,cd6021901394040adb1eb45455f7c4f1416b5984f563c9ee6a3fad75fc9c0e41,1.9263,0.19238486886024475
+healthy_047.wav,Healthy,False,,True,healthy_047.wav,Cleaned & Saved,,698d0b948d0068d42e61d52c0c1ec18690cc90ba1e43b8eb6cc6c03b9ef23bed,1.9263,0.24027112126350403
+healthy_048.wav,Healthy,False,,True,healthy_048.wav,Cleaned & Saved,,36950f3a7a68939531017754673d3e1052b6dab3d8ae190bed9a1e5d5b24b551,1.7511,0.18968231976032257
+healthy_049.wav,Healthy,False,,True,healthy_049.wav,Cleaned & Saved,,15d99c1e02c49708b8e6bab50aaab860e1f756f4f35a6244ff1419d3e248d208,4.165,0.177909716963768
+healthy_050.wav,Healthy,False,,True,healthy_050.wav,Cleaned & Saved,,6ab68f9172dbc65489ce4a5ac4da1e5709b5f6ab47a94789635ab27ac3c53f19,4.165,0.17797346413135529
+healthy_051.wav,Healthy,False,,True,healthy_051.wav,Cleaned & Saved,,6883ea254a2a99c4dac66eb9fef30d5e3940cff48f1f1d31c2f30d0b4bb7d221,4.165,0.1779148429632187
+healthy_052.wav,Healthy,False,,True,healthy_052.wav,Cleaned & Saved,,1a1e14e3f245d74791d03c728b1c31a2f312e88409081d1126b9abdf44533b20,4.165,0.13271625339984894
+healthy_053.wav,Healthy,False,,True,healthy_053.wav,Cleaned & Saved,,4bcdc0aa4ae8a212129416f1a89f922be8a79cd1525a0d52ae32e2b1ec69afe7,4.165,0.12406761199235916
+healthy_054.wav,Healthy,False,,True,healthy_054.wav,Cleaned & Saved,,8cdd5ade234eae17ddf5e9207be51e272bc57af9c7129f6259eec9b61d6b82ad,4.165,0.1779148429632187
+healthy_055.wav,Healthy,False,,True,healthy_055.wav,Cleaned & Saved,,9e5aefd30200ff71806321ded22aff9a59139f42411dbcdccd766a326fda1279,3.7864,0.14314673840999603
+healthy_056.wav,Healthy,False,,True,healthy_056.wav,Cleaned & Saved,,791dccb9455dbcd9f3479ca1c0af352aca72a34529d70b945189acde599b1e05,1.883,0.14350293576717377
+healthy_057.wav,Healthy,False,,True,healthy_057.wav,Cleaned & Saved,,60d4ebef1c8f0ac66ae7a30eeef31c849420879df895414beacbc1b24028c19c,1.883,0.1436854749917984
+healthy_058.wav,Healthy,False,,True,healthy_058.wav,Cleaned & Saved,,4a7eb82d59a1fdf94b773b4c58762113baef2c55c4a465ac6f55db887935662e,1.883,0.14350739121437073
+healthy_059.wav,Healthy,False,,True,healthy_059.wav,Cleaned & Saved,,4ce08c60c3669a991aae97d370dc5aa08c105cb5cec97a7afc2c6c3716775243,1.883,0.12305335700511932
+healthy_060.wav,Healthy,False,,True,healthy_060.wav,Cleaned & Saved,,1562a075d21ce04c485d8c67fd532b34bc39320b7c4f89a09ba1d927a3aaac6f,1.883,0.10818410664796829
+healthy_061.wav,Healthy,False,,True,healthy_061.wav,Cleaned & Saved,,7275fb64cfe2137053086c594f168fbdd3c303dd228b287c80b17bc8afff0e03,1.883,0.14350739121437073
+healthy_062.wav,Healthy,False,,True,healthy_062.wav,Cleaned & Saved,,d517d606cca0ee0c5bd56e5c94231b45a362d45098aee54742070f41804ffd3f,1.7119,0.12725545465946198
+healthy_063.wav,Healthy,False,,True,healthy_063.wav,Cleaned & Saved,,1109c0645b79d3c50fc35bff5167ed9e8025d7aad6276947e0966cf00abe5052,4.2084,0.23234066367149353
+healthy_064.wav,Healthy,False,,True,healthy_064.wav,Cleaned & Saved,,3110f0342c61d30d212d3203c0ef16da74d5480b2368c169978ab377823c3700,4.2084,0.23242655396461487
+healthy_065.wav,Healthy,False,,True,healthy_065.wav,Cleaned & Saved,,1a46effd1f9ce40b6d72b2a3d716e16e8fe931cf35d9ca3016954d87ecef71b2,4.2084,0.23234769701957703
+healthy_066.wav,Healthy,False,,True,healthy_066.wav,Cleaned & Saved,,ba5a264985c79d5115c338044a7f7f41292312796704c5467fd9b971ce5955f9,4.2084,0.17756210267543793
+healthy_067.wav,Healthy,False,,True,healthy_067.wav,Cleaned & Saved,,d136a73dea245ec920fee818f79d895a6949d8fa6b00bc2a23590c1c9a4f5f40,4.2084,0.16247998178005219
+healthy_068.wav,Healthy,False,,True,healthy_068.wav,Cleaned & Saved,,7772bc77b76b489c3b1197d7f6209bd3db80a4c6e404ef9ebb25de6fcc130131,4.2084,0.23234769701957703
+healthy_069.wav,Healthy,False,,True,healthy_069.wav,Cleaned & Saved,,24b49c5b83ff0be4fe60404cd316160754ea1bad696bc63e500f9efbd6b2c441,3.8258,0.16474002599716187
+healthy_070.wav,Healthy,False,,True,healthy_070.wav,Cleaned & Saved,,20952666ca073735342b3f57649049c656668ed9a5adc079e5f2df9ce3936a35,3.1811,0.2598917484283447
+healthy_071.wav,Healthy,False,,True,healthy_071.wav,Cleaned & Saved,,3d0e0a2f5945ac19c0c1209bfc4da00311e9926c368108de662408e35b8b19a8,3.1811,0.2599754333496094
+healthy_072.wav,Healthy,False,,True,healthy_072.wav,Cleaned & Saved,,9286051139c142215efbdd3c63870d459a97dedbeb2d2caa957e1c664343e591,3.1811,0.25990015268325806
+healthy_073.wav,Healthy,False,,True,healthy_073.wav,Cleaned & Saved,,6d24970526ac6e7222cc493e9d79255756cf1ae8d86591017b78498db6800b02,3.1811,0.1977081149816513
+healthy_074.wav,Healthy,False,,True,healthy_074.wav,Cleaned & Saved,,6d42ef19891304bbcece04e5be44d698b25581b174e3d82370be4df9e39baa5f,3.1811,0.189752995967865
+healthy_075.wav,Healthy,False,,True,healthy_075.wav,Cleaned & Saved,,6542615fa702b867d297c31fbed3366c544b725c7bd70f6db55b75a4053224f6,3.1811,0.25990015268325806
+healthy_076.wav,Healthy,False,,True,healthy_076.wav,Cleaned & Saved,,c032e14adedb400d2615a74dd55153527be5367870ea82e7644b574fadda4f83,2.8919,0.18829141557216644
+healthy_077.wav,Healthy,False,,True,healthy_077.wav,Cleaned & Saved,,04a270157b71f480a657cc77061318a9978a5a90280840f9ab5bb5c706092a36,1.9757,0.28236544132232666
+healthy_078.wav,Healthy,False,,True,healthy_078.wav,Cleaned & Saved,,801bcb1f99a684c5a0f54c2a45c1dfe7b790a2db21e91941264e96a71c7b7e1d,1.9757,0.282399445772171
+healthy_079.wav,Healthy,False,,True,healthy_079.wav,Cleaned & Saved,,6ce4c8a9d28255ba6ecdca8fc6190a4c9b060fa548a48126dc8c3db0a338006a,1.9757,0.28237372636795044
+healthy_080.wav,Healthy,False,,True,healthy_080.wav,Cleaned & Saved,,00999a619bb5e6ac544945aa0a7ff4e39daf4ff01816355e1439b0a9b9907957,1.9757,0.23556983470916748
+healthy_081.wav,Healthy,False,,True,healthy_081.wav,Cleaned & Saved,,f6ca6dd4a4de9391bcae6f98e9d7d021d67c7547d0616c9ad689986408f762b9,1.9757,0.2136990875005722
+healthy_082.wav,Healthy,False,,True,healthy_082.wav,Cleaned & Saved,,94b496c0fab634cf8acaa8cb89c74750b307c9aa6d6715785851ee5423daa624,1.9757,0.28237372636795044
+healthy_083.wav,Healthy,False,,True,healthy_083.wav,Cleaned & Saved,,f76b6d29ff648fb0a2b061016673df5c22b41560d4f00af19af7e8c90c960307,1.7961,0.20897050201892853
+healthy_084.wav,Healthy,False,,True,healthy_084.wav,Cleaned & Saved,,0a0f41cee74804d9e71a1a085a1e25adb36205ffae38733a4f76e2336842fb22,4.3003,0.22645330429077148
+healthy_085.wav,Healthy,False,,True,healthy_085.wav,Cleaned & Saved,,85fa1e2b33d085b4028b1a497b253565ef3866ce0ef1af32401456fa2962b18b,4.3003,0.22827628254890442
+healthy_086.wav,Healthy,False,,True,healthy_086.wav,Cleaned & Saved,,e0e23387acdb4089bab20aca60bdd039784ce3c680d80f22241707f48c770ffe,4.3003,0.2264535129070282
+healthy_087.wav,Healthy,False,,True,healthy_087.wav,Cleaned & Saved,,ad325785697ef042562aee93d951108f5940589e5307767c54b686187c8c8b43,4.3003,0.16767485439777374
+healthy_088.wav,Healthy,False,,True,healthy_088.wav,Cleaned & Saved,,a888496186bd33140d2444e5040b909a2c6a71de9898736a19011b5025c8e8e9,4.3003,0.15954239666461945
+healthy_089.wav,Healthy,False,,True,healthy_089.wav,Cleaned & Saved,,3d9966d61ad43579b6fcc99a12fec5120daee0213646ce9995c5fd7682770390,4.3003,0.2264535129070282
+healthy_090.wav,Healthy,False,,True,healthy_090.wav,Cleaned & Saved,,9930667b39a235dd8b5e857876f2e8ad307a16ef91f363c61508f85c7da579a1,3.9094,0.18086378276348114
+healthy_091.wav,Healthy,False,,True,healthy_091.wav,Cleaned & Saved,,cc8f0c184b10868914a1e9b3917cfeb712783ba25407643ee5e6a9cc4fcfdfa6,5.4443,0.28484028577804565
+healthy_092.wav,Healthy,False,,True,healthy_092.wav,Cleaned & Saved,,d55376fc55ee51adf3e06f552be18a4fa3c2368f7d5a2715050d55e157ca5fd5,5.4443,0.28485897183418274
+healthy_093.wav,Healthy,False,,True,healthy_093.wav,Cleaned & Saved,,27250f97771c87f9a5269538a74cd9022d9b8200c490638badcd27a4ecd20431,5.4443,0.2848489582538605
+healthy_094.wav,Healthy,False,,True,healthy_094.wav,Cleaned & Saved,,31c777ebb7cc11f75b060022325ddeb24f410527cb534a0803b77d51e531de2d,5.4443,0.22696177661418915
+healthy_095.wav,Healthy,False,,True,healthy_095.wav,Cleaned & Saved,,745e234b650b96e943a83e10923600e9361be81a06d4d4c4e457d79838e0b618,5.4443,0.2159612774848938
+healthy_096.wav,Healthy,False,,True,healthy_096.wav,Cleaned & Saved,,16912094f5c1d84a01a3b10ad32df63eadd67c4bcb9de10ef071cb92db80378f,5.4443,0.2848489284515381
+healthy_097.wav,Healthy,False,,True,healthy_097.wav,Cleaned & Saved,,312f3581030d383c30925c16bab4d6cecd9dbb4bf31d03e7bc712ff813ef9a73,4.9494,0.2180270254611969
+healthy_098.wav,Healthy,False,,True,healthy_098.wav,Cleaned & Saved,,fcb8c025f7c65c7ac0e2f634a5bc3ad708746f56a2ad104f2a836118d8162847,1.6253,0.29280537366867065
+healthy_099.wav,Healthy,False,,True,healthy_099.wav,Cleaned & Saved,,11e8b6b5056edb5ee48b2fc988726f9e2da0dd7d294acec6458a4bb3536079c9,1.6253,0.29285719990730286
+healthy_100.wav,Healthy,False,,True,healthy_100.wav,Cleaned & Saved,,8c28fefbb8a5aee8bbb247c37f0a114d8b05859150d4feb1ed57b10f0c0f7f89,1.6253,0.2928144931793213
+healthy_101.wav,Healthy,False,,True,healthy_101.wav,Cleaned & Saved,,519bdf5615e22d4d8378de461a14579d482557baaab572ebac9c15fc1d40cf3f,1.6253,0.2390204221010208
+healthy_102.wav,Healthy,False,,True,healthy_102.wav,Cleaned & Saved,,883226cb6a32b015e47ae140ad40c7f390488ca35d8bd0a561f7a8b05a90c0c7,1.6253,0.21148370206356049
+healthy_103.wav,Healthy,False,,True,healthy_103.wav,Cleaned & Saved,,dc05598b5d8fc34a0c363bc87637a7e2efb239e7b88fb10a34aa91bd666cb871,1.6253,0.2928144931793213
+healthy_104.wav,Healthy,False,,True,healthy_104.wav,Cleaned & Saved,,cd90c9d51dd67c2e3a94ec29d5eb26eff6b7d670d8fada8a1d254e44a656cb6e,1.4775,0.2445128709077835
+healthy_105.wav,Healthy,False,,True,healthy_105.wav,Cleaned & Saved,,a6ecc15fe25f94f5b97681eec12cd287a3256f851cf51439039a06b914bfbe5c,3.8574,0.22452566027641296
+healthy_106.wav,Healthy,False,,True,healthy_106.wav,Cleaned & Saved,,de6b7585754da01f7b2371b6f9dcd9bd6475db10b68609d42fd33aa725caacb8,3.8574,0.22463864088058472
+healthy_107.wav,Healthy,False,,True,healthy_107.wav,Cleaned & Saved,,f3ef08e4a98becf7b6982bf4a65080e9bb3866194b80ee6d1d37c02adbdf772d,3.8574,0.2245313972234726
+healthy_108.wav,Healthy,False,,True,healthy_108.wav,Cleaned & Saved,,067b541a39fcc11be7ceff1e02027a8df234f7eb75ee08772f0fde6d19eb80b1,3.8574,0.17996488511562347
+healthy_109.wav,Healthy,False,,True,healthy_109.wav,Cleaned & Saved,,28dec4b678bbd0fa4d06c07eee9b6ff9bb0bffd5c1635220459f05e023e17a25,3.8574,0.17360800504684448
+healthy_110.wav,Healthy,False,,True,healthy_110.wav,Cleaned & Saved,,070dfb1a00d61699bd27dc1cac534e7a89f918f4b65783a45e8a013172ea803e,3.8574,0.2245313823223114
+healthy_111.wav,Healthy,False,,True,healthy_111.wav,Cleaned & Saved,,c050055b11c1ebb0f9afde48fe5ee73c76670d8a0b261783e9ea0f5c848d7bae,3.5067,0.17445284128189087
+healthy_112.wav,Healthy,False,,True,healthy_112.wav,Cleaned & Saved,,90beb39cedb42470dd1313bd33cf7c26d9e9fefb37176f8f423be9b6deb84b81,1.6641,0.2752825617790222
+healthy_113.wav,Healthy,False,,True,healthy_113.wav,Cleaned & Saved,,2e850fb91f88aedbbf14b744287165965930841a0af99f51b20520835f03ec78,1.6641,0.27527716755867004
+healthy_114.wav,Healthy,False,,True,healthy_114.wav,Cleaned & Saved,,3111b969c7c1f527f5c8ec31780e3869367df74d797b587c458f27e9852c0350,1.6641,0.2752911150455475
+healthy_115.wav,Healthy,False,,True,healthy_115.wav,Cleaned & Saved,,5ba5e0f75f641abf191af588481f7956e933797a9ad1c681f8793be01dc0fb96,1.6641,0.22462032735347748
+healthy_116.wav,Healthy,False,,True,healthy_116.wav,Cleaned & Saved,,202b98528c343f7865dda117add1127f4396894f9810223e6e6e818872ccd8ac,1.6641,0.19996236264705658
+healthy_117.wav,Healthy,False,,True,healthy_117.wav,Cleaned & Saved,,0dd3f5a4693efb997fa734c48cbce555ec59a664ee7b24754dc82c0eb110570c,1.6641,0.2752911150455475
+healthy_118.wav,Healthy,False,,True,healthy_118.wav,Cleaned & Saved,,b4b1cc5f1ba6de220b854e9c24cf40258dc3c7f3b186b80228ffa864c5ad6a68,1.5129,0.24216553568840027
+healthy_119.wav,Healthy,False,,True,healthy_119.wav,Cleaned & Saved,,a06e44d6feafe7301cf7eee4246c07b95ed8dcf8400b49f51cfbe0553042020d,3.6406,0.22276952862739563
+healthy_120.wav,Healthy,False,,True,healthy_120.wav,Cleaned & Saved,,980fd0724194386390507c3ab5a628211d7b42de234b2db71a84e5d1d321a91f,3.6406,0.22277411818504333
+healthy_121.wav,Healthy,False,,True,healthy_121.wav,Cleaned & Saved,,a9c9bd1961b8ca25f9abd67e4e80e6fb4a51b8d07dc34509918a2154f645eccf,3.6406,0.2227696031332016
+healthy_122.wav,Healthy,False,,True,healthy_122.wav,Cleaned & Saved,,4a4a1ca50e9509973c310a7450cad17fef1565c5b0790e1c6375dd3a91f32716,3.6406,0.16666275262832642
+healthy_123.wav,Healthy,False,,True,healthy_123.wav,Cleaned & Saved,,3ca0fafb1a56c88a7904b8d23838f766b59e4fce227ea9569666b736e7a6bc81,3.6406,0.16776549816131592
+healthy_124.wav,Healthy,False,,True,healthy_124.wav,Cleaned & Saved,,433420e0aa8c743e84ccceed47ce78d21ec10020cdbb0e729d784e1187c83efa,3.6406,0.2227696031332016
+healthy_125.wav,Healthy,False,,True,healthy_125.wav,Cleaned & Saved,,5a8af5d493e627d99ba964a9363330df56bf5ed6cdafcb85e77c46b5ee449425,3.3096,0.1712820678949356
+healthy_126.wav,Healthy,False,,True,healthy_126.wav,Cleaned & Saved,,26f800aff4ade1d1acf94c99b023c86701d0b5d92e3a2282deae0fc44d925914,2.329,0.22524242103099823
+healthy_127.wav,Healthy,False,,True,healthy_127.wav,Cleaned & Saved,,4a15bf208a2e1783868100d7e9ed29968cb93b6e440492df6acb07fae1e88634,2.329,0.2252914160490036
+healthy_128.wav,Healthy,False,,True,healthy_128.wav,Cleaned & Saved,,9f8364242d3da2e43655d3197e1afbb34906216acbd2b32dea62df362d725078,2.329,0.22524908185005188
+healthy_129.wav,Healthy,False,,True,healthy_129.wav,Cleaned & Saved,,aa543c8eeafd67e30f7a5c8612f50c138f9f34504fc37c0d1cb1dead0a2056dd,2.329,0.18780525028705597
+healthy_130.wav,Healthy,False,,True,healthy_130.wav,Cleaned & Saved,,6fb71d1bd02f33ad807d56b0ca94890f1e764b7add2d2d3afb9fc3ba480a40fd,2.329,0.1825597584247589
+healthy_131.wav,Healthy,False,,True,healthy_131.wav,Cleaned & Saved,,4cdfbf7e7b187c49e1f5ebe9fd508f1a1b25f905a038513c96e5d556bc149106,2.329,0.22524909675121307
+healthy_132.wav,Healthy,False,,True,healthy_132.wav,Cleaned & Saved,,5a224c2d7a10b5b44d7644af1d0857f5a6e127c3abab71af67cdfd59c7971b3a,2.1172,0.18869949877262115
+healthy_133.wav,Healthy,False,,True,healthy_133.wav,Cleaned & Saved,,3550042ff1efeb5d602fba20b4cf04c5280fa2b44356998a1a2ce128e43b73bc,3.9198,0.18924492597579956
+healthy_134.wav,Healthy,False,,True,healthy_134.wav,Cleaned & Saved,,bef1e71765ca662d96ca8dfb289b42c2b03ae272ce2bbe6e37a2ba094ec08c71,3.9198,0.18928538262844086
+healthy_135.wav,Healthy,False,,True,healthy_135.wav,Cleaned & Saved,,1e07dc6c91ecc46f0c0d15a3b97ac931d6463a19a48f448b335cc24ab6c52f76,3.9198,0.18925072252750397
+healthy_136.wav,Healthy,False,,True,healthy_136.wav,Cleaned & Saved,,3c28a2a0bed686edfa00adf217a9450663fd3495d0e681b0b632a1c1328ac79b,3.9198,0.13993975520133972
+healthy_137.wav,Healthy,False,,True,healthy_137.wav,Cleaned & Saved,,c6d9dcc79a50cb0eac973298f916d61fd809b4722a2263032d08dbdad39e627d,3.9198,0.15133856236934662
+healthy_138.wav,Healthy,False,,True,healthy_138.wav,Cleaned & Saved,,7d2b81cfd483870b0c4fa3b48814a6dfae78b8944d5c61fb63e78c316b6ff7a3,3.9198,0.18925072252750397
+healthy_139.wav,Healthy,False,,True,healthy_139.wav,Cleaned & Saved,,fcc28328ad5200f028a85552a3f7b2e8d53d775b18658aa9b75fa304b6dd9894,3.5634,0.14140067994594574
+healthy_140.wav,Healthy,False,,True,healthy_140.wav,Cleaned & Saved,,061a25adaa48ae2d2745ae4e85bd333af18d9e10eea93b2aebb3e28becad8b37,1.6983,0.2983335852622986
+healthy_141.wav,Healthy,False,,True,healthy_141.wav,Cleaned & Saved,,fbde84e4ed33eb90b132a4eb49a52dec5405b5f2519e182695772aecebb1116d,1.6983,0.2984732687473297
+healthy_142.wav,Healthy,False,,True,healthy_142.wav,Cleaned & Saved,,0a32a78096667ea41db9549328a4f06a3c19f18c3b26d9e575a5b47eea941afe,1.6983,0.2983335852622986
+healthy_143.wav,Healthy,False,,True,healthy_143.wav,Cleaned & Saved,,e704646cad562a5e28f7b3427e2f2139ab6e3f15ce1c0541795d20ce1a45d7b0,1.6983,0.25046205520629883
+healthy_144.wav,Healthy,False,,True,healthy_144.wav,Cleaned & Saved,,5976a5d9e83504805a17aeade8842118d06d697b0fabb5c57abf2c303dba5dfe,1.6983,0.21283136308193207
+healthy_145.wav,Healthy,False,,True,healthy_145.wav,Cleaned & Saved,,be5e3d00dbde2b93338f380fe5b1754a994d8351b3fa4390cef919914c02f9b8,1.6983,0.2983335852622986
+healthy_146.wav,Healthy,False,,True,healthy_146.wav,Cleaned & Saved,,40497c76b0850a43bc8e0d84e315d1fa812d1d7d5204bf202d3b47918e093c2b,1.5439,0.27744731307029724
+healthy_147.wav,Healthy,False,,True,healthy_147.wav,Cleaned & Saved,,8ceb4331ee29f2b34b9df6f6b9c382238532802cb48cf6e0ba4059cdb1de445d,2.0539,0.25431665778160095
+healthy_148.wav,Healthy,False,,True,healthy_148.wav,Cleaned & Saved,,c4406909f968e6e921c156387b94f25565da115f85906cbd6c54155f17479630,2.0539,0.254332035779953
+healthy_149.wav,Healthy,False,,True,healthy_149.wav,Cleaned & Saved,,fd516d521469b012c3becc510a0ff82a78c63821fba97623c455f227e85d0500,2.0539,0.254324346780777
+healthy_150.wav,Healthy,False,,True,healthy_150.wav,Cleaned & Saved,,b4b54f1df9b26205cb0141d5ea95b080f67029652835071f2d8bf23cabfcc973,2.0539,0.19361461699008942
+healthy_151.wav,Healthy,False,,True,healthy_151.wav,Cleaned & Saved,,44ada021763676d8f2872f1b9b091024734913c133edcb7e824ee91d61c3f998,2.0539,0.20482474565505981
+healthy_152.wav,Healthy,False,,True,healthy_152.wav,Cleaned & Saved,,419815820ff6e76cf82984a99f3f743277f194496f8e868c1132d9d4ebddbb11,2.0539,0.254324346780777
+healthy_153.wav,Healthy,False,,True,healthy_153.wav,Cleaned & Saved,,5210127b08773787aaa89f8e8599e74441645f60ecb060bb91611dbcc6646bde,1.8671,0.21511773765087128
+healthy_154.wav,Healthy,False,,True,healthy_154.wav,Cleaned & Saved,,81f08e57531dfc61d268c73785beeda06c0af5f043e2ab2ba980d00ddfa08d72,2.7234,0.23367628455162048
+healthy_155.wav,Healthy,False,,True,healthy_155.wav,Cleaned & Saved,,b03f9c28bcbba1b4238be68dc7e4ef520da71332ad46bab03439d0ae6db5beb6,2.7234,0.23368744552135468
+healthy_156.wav,Healthy,False,,True,healthy_156.wav,Cleaned & Saved,,744dcb2a2f41cc3fdf221548fa4333eeb887558c013bdb3dc5cc760638ec911d,2.7234,0.23367595672607422
+healthy_157.wav,Healthy,False,,True,healthy_157.wav,Cleaned & Saved,,099a6564319549a98323abfdce4d01de35f2b808b2cbfcc36d0e1320f88e0734,2.7234,0.18296073377132416
+healthy_158.wav,Healthy,False,,True,healthy_158.wav,Cleaned & Saved,,4e6e953a5af14fc759770f3639fbd9e90e63701855e01dbc9205d84e7ca5c697,2.7234,0.15311795473098755
+healthy_159.wav,Healthy,False,,True,healthy_159.wav,Cleaned & Saved,,05d1fee692e639650495740040a5663bbaed96e3791fb58811e02ab186cf040e,2.7234,0.23367595672607422
+healthy_160.wav,Healthy,False,,True,healthy_160.wav,Cleaned & Saved,,5b5cc065b26985850f0b35f39932a65361d4388ecf0a86903ad021ebc38117d3,2.4758,0.18989777565002441
+healthy_161.wav,Healthy,False,,True,healthy_161.wav,Cleaned & Saved,,2e94dd4a6a1616d20c60058d86eaaf84684147ec2627d707f1e20a0a5c704830,3.3191,0.2806603014469147
+healthy_162.wav,Healthy,False,,True,healthy_162.wav,Cleaned & Saved,,6b1d644b977bc6b02e84a2e8fbeb552b087cc2609f20452c12aa65b0a43ac64e,3.3191,0.28067514300346375
+healthy_163.wav,Healthy,False,,True,healthy_163.wav,Cleaned & Saved,,488b7a275baec9d5e5a1afab1d74649af5fa7808f214e1401b69fc4bc36748df,3.3191,0.2806690037250519
+healthy_164.wav,Healthy,False,,True,healthy_164.wav,Cleaned & Saved,,960a160975b2bf2266250795c665abf0718b66ea9acc09c027e6483c08b80eba,3.3191,0.2081749439239502
+healthy_165.wav,Healthy,False,,True,healthy_165.wav,Cleaned & Saved,,623cfa90265af7cd9216f3cad6ea4a2a1a837c0ab038aa7e3c22ffe5e61a82c1,3.3191,0.1974554806947708
+healthy_166.wav,Healthy,False,,True,healthy_166.wav,Cleaned & Saved,,e6152d37f400616008085120b3a8accf0eeea6e627274e33693e98e5ee0db624,3.3191,0.2806690037250519
+healthy_167.wav,Healthy,False,,True,healthy_167.wav,Cleaned & Saved,,3aeaf20bcc97403c7e17c45278d00fae99bc2c155971a26019c6205f5b2a8a33,3.0174,0.21566283702850342
+healthy_168.wav,Healthy,False,,True,healthy_168.wav,Cleaned & Saved,,ff0ad29e6e08a63bce4b941ec3b0944d33aca6ad7646d2d5e130e3fb1df44cad,2.6284,0.14144721627235413
+healthy_169.wav,Healthy,False,,True,healthy_169.wav,Cleaned & Saved,,8558f0c3926f93240a4f8361f1185f8f60e10b43746c775170c4dff5e16bcd65,2.6284,0.14153999090194702
+healthy_170.wav,Healthy,False,,True,healthy_170.wav,Cleaned & Saved,,df18b54f88784dae13f8b3ae9caa1bdb5249575db2c86592c3a0d3f42430f2b0,2.6284,0.1414511650800705
+healthy_171.wav,Healthy,False,,True,healthy_171.wav,Cleaned & Saved,,554deb31f7d1051c66b1418e9931bdaeaf34c21af7f877fe2dc34af4c43008d0,2.6284,0.1417187750339508
+healthy_172.wav,Healthy,False,,True,healthy_172.wav,Cleaned & Saved,,dfc6bb0b083791a3cfd7ecc5d36cc09b4e9657816859affc4f9aab73db5d78d2,2.6284,0.10383777320384979
+healthy_173.wav,Healthy,False,,True,healthy_173.wav,Cleaned & Saved,,fe28fbdca90ad1ecb79a0b5209bd5a9d875467864c0f20ed7f071f031f33b7c0,2.6284,0.1414511501789093
+healthy_174.wav,Healthy,False,,True,healthy_174.wav,Cleaned & Saved,,f0ad1e50a3b37cea9e83079199aa79d62de629400af4bddfbc7c6f62c04d05d7,2.3894,0.12318973243236542
+healthy_175.wav,Healthy,False,,True,healthy_175.wav,Cleaned & Saved,,077b803d8c8d9364256ed6e58fbbb7bf47a9d62c94a41fa6bd80268e13f52ac5,2.5395,0.2419739067554474
+healthy_176.wav,Healthy,False,,True,healthy_176.wav,Cleaned & Saved,,68b1fe69be272c09023026bd95aa5578423961a38f501ced563b9ead03257b6f,2.5395,0.24203166365623474
+healthy_177.wav,Healthy,False,,True,healthy_177.wav,Cleaned & Saved,,f1edf62b12ccd566f840f010069b0418daf543ba4e1af012ba543c79f087d373,2.5395,0.2419813573360443
+healthy_178.wav,Healthy,False,,True,healthy_178.wav,Cleaned & Saved,,afde7a7e8f4cce698eb2f963cbfd6d8741d7c85d64e68c2ae60d7c0ef78942c4,2.5395,0.18379531800746918
+healthy_179.wav,Healthy,False,,True,healthy_179.wav,Cleaned & Saved,,a8a75da42938812058cb69e9a49735452980e780bb5247fb619810617f2aaf61,2.5395,0.17190998792648315
+healthy_180.wav,Healthy,False,,True,healthy_180.wav,Cleaned & Saved,,9c0f2ca9ffb1f4d089a476f230c3279cfe6929c3a3b96460812b2f57fcdb5510,2.5395,0.2419813573360443
+healthy_181.wav,Healthy,False,,True,healthy_181.wav,Cleaned & Saved,,d7b02bcff72249424c36c8a0c9413b63b1e0b6cc5b2677a98f81d3e3d6ceafe8,2.3086,0.18530228734016418
+healthy_182.wav,Healthy,False,,True,healthy_182.wav,Cleaned & Saved,,15d03f7f033e5bc5199c200a0543f5858b831fedaf5faaa682859bea2e2dd04b,2.0423,0.16788728535175323
+healthy_183.wav,Healthy,False,,True,healthy_183.wav,Cleaned & Saved,,985b8d1de8acfd403266ee9d193bb7e4b613c038407e3f9997d0361adc823213,2.0423,0.16798661649227142
+healthy_184.wav,Healthy,False,,True,healthy_184.wav,Cleaned & Saved,,3c14ca675f193725ce0d0da1f18c7c79cf8291d9a05d098ef6425434a1e14342,2.0423,0.1678873747587204
+healthy_185.wav,Healthy,False,,True,healthy_185.wav,Cleaned & Saved,,3002cc2f50c712b3be8847173e76466e9c5c72405d8d666aa10c93628c6e2d1c,2.0423,0.13663923740386963
+healthy_186.wav,Healthy,False,,True,healthy_186.wav,Cleaned & Saved,,2e47d1ad6feb4b08870a0d71ec7a35e1d3aae8869a6541f07452c4ce7574daf8,2.0423,0.1331229954957962
+healthy_187.wav,Healthy,False,,True,healthy_187.wav,Cleaned & Saved,,fdea8ffa88f21726d4e42f49eacd131f8e79a054223419e60853e764169ef362,2.0423,0.1678873747587204
+healthy_188.wav,Healthy,False,,True,healthy_188.wav,Cleaned & Saved,,0e6827238ef0d4e5180f4c2ee2fea92d5b47cf15d5a1da7d5592bde09270a303,1.8566,0.1306029111146927
+healthy_189.wav,Healthy,False,,True,healthy_189.wav,Cleaned & Saved,,fdf67ae30ffd4b31c7d9d83449d405cab1aff10531a9081e5b5983a77f61756c,5.7636,0.22087156772613525
+healthy_190.wav,Healthy,False,,True,healthy_190.wav,Cleaned & Saved,,4e4cdda549ae6b70b4c0769bc202a7656273320b58da22ae7f59e90071e5929d,5.7636,0.22090841829776764
+healthy_191.wav,Healthy,False,,True,healthy_191.wav,Cleaned & Saved,,5f84bdab7e3636c31b76c872f0f7e8017ce141e4cc415016c30dca35b2e20697,5.7636,0.22087860107421875
+healthy_192.wav,Healthy,False,,True,healthy_192.wav,Cleaned & Saved,,2f64964e6806b72e14d37b4bf87ab090b21f5fd24c0766a47b84c443b588d03b,5.7636,0.16977456212043762
+healthy_193.wav,Healthy,False,,True,healthy_193.wav,Cleaned & Saved,,efdc6b30800aa8469b0e478d26a22c80438de5099b0ead5b7cd61863c4b6ebdf,5.7636,0.1728227287530899
+healthy_194.wav,Healthy,False,,True,healthy_194.wav,Cleaned & Saved,,e9a1bca96c11f47cd3a9a745c886a5f93b3f5a2caca9af3b5d957689138616b0,5.7636,0.22087860107421875
+healthy_195.wav,Healthy,False,,True,healthy_195.wav,Cleaned & Saved,,f5b0f18f871dcde0366985687b1ca3d5c38469dfc0a9c9b8401db665c08dbe4c,5.2396,0.18322058022022247
+healthy_196.wav,Healthy,False,,True,healthy_196.wav,Cleaned & Saved,,6f40bbc324ccb3f4a8d3f2890cf6d7344316334b98d1be45944e4dc40e5b957f,3.2891,0.3001355528831482
+healthy_197.wav,Healthy,False,,True,healthy_197.wav,Cleaned & Saved,,5622a21822975a88e270531966e9cf8dd1d6e9bc61e5e4c4cd15cb5cf8e9a1ac,3.2891,0.3001577854156494
+healthy_198.wav,Healthy,False,,True,healthy_198.wav,Cleaned & Saved,,d33c9190cead3fb60dd97c56b3f44eb1c09b48ac1fcf9149bfe2587dadd94f72,3.2891,0.30013561248779297
+healthy_199.wav,Healthy,False,,True,healthy_199.wav,Cleaned & Saved,,6723a08d5ed24eaade95bcc16e681b131b5373cf511dee4061be674e244f1994,3.2891,0.2231641411781311
+healthy_200.wav,Healthy,False,,True,healthy_200.wav,Cleaned & Saved,,8ea880d61de5f2931d0f36a31dfec6b20a17f82011b957d3bd125eda7b25902d,3.2891,0.2195436656475067
+healthy_201.wav,Healthy,False,,True,healthy_201.wav,Cleaned & Saved,,85cdc1107ce4db600aec8fe3a03e03de0d4e8b3af63425cff0b288d8a31ed9f6,3.2891,0.30013561248779297
+healthy_202.wav,Healthy,False,,True,healthy_202.wav,Cleaned & Saved,,e228fbddd1bf505a2aaa55599e256ab75341c6a89409521444b139d7fd38ac81,2.9901,0.21088086068630219
+healthy_203.wav,Healthy,False,,True,healthy_203.wav,Cleaned & Saved,,0368fb3d81feca007d3391d8712434c364d8ba64329118a11b3dc7b064cd77d1,3.9907,0.22822222113609314
+healthy_204.wav,Healthy,False,,True,healthy_204.wav,Cleaned & Saved,,cf71c6657f71e2148252a674754c9e46429ec05daadcb42cfb4146bcda3d38eb,3.9907,0.22825701534748077
+healthy_205.wav,Healthy,False,,True,healthy_205.wav,Cleaned & Saved,,8c4e4fdd59736835e0d740ed8b762c115b237fab19150f099f6fc62db3cc4f0b,3.9907,0.22822216153144836
+healthy_206.wav,Healthy,False,,True,healthy_206.wav,Cleaned & Saved,,057884b3225f07a06ae88e6a88cb4091aad792315ea9d9dcef96845c474131dd,3.9907,0.1677880585193634
+healthy_207.wav,Healthy,False,,True,healthy_207.wav,Cleaned & Saved,,8d68610ff1b372d8d39047584eeadaf26f4cb99407e3719ab587259dedd53af6,3.9907,0.14666329324245453
+healthy_208.wav,Healthy,False,,True,healthy_208.wav,Cleaned & Saved,,d44034644163deea4fc8a04406b5f9120a63af73a70391d6aa50938d7955a7fd,3.9907,0.22822216153144836
+healthy_209.wav,Healthy,False,,True,healthy_209.wav,Cleaned & Saved,,b5f66584701538ee82f7de1589e4a9f0b5e3526a89046028665527a651e44a31,3.628,0.15984240174293518
+healthy_210.wav,Healthy,False,,True,healthy_210.wav,Cleaned & Saved,,4ec93f861b2e7c0aa1db7dca53fc39c46538d338dd152b1c48473cea70282ed2,4.0079,0.18374928832054138
+healthy_211.wav,Healthy,False,,True,healthy_211.wav,Cleaned & Saved,,da8c1886b18c857549018b390e919636cefd0b69e2238e418275aefacce4c21a,4.0079,0.18375647068023682
+healthy_212.wav,Healthy,False,,True,healthy_212.wav,Cleaned & Saved,,87c0ca0d864c7bcfdc600d588c4451f88f00d435c51ed35fe639f3bb2b808260,4.0079,0.18374958634376526
+healthy_213.wav,Healthy,False,,True,healthy_213.wav,Cleaned & Saved,,566ae52b1af0f6510ad6652dd31fa52ef21799c32836d8bd920361687ed3a624,4.0079,0.15450231730937958
+healthy_214.wav,Healthy,False,,True,healthy_214.wav,Cleaned & Saved,,89b73a73a0b3c30bc28c5d3700b5e51b6d49f39a453fce850052d9e268609aab,4.0079,0.13796323537826538
+healthy_215.wav,Healthy,False,,True,healthy_215.wav,Cleaned & Saved,,1a51ea7be1b02a58b4c4bf43aa3edec3b9a525aceb6dc03c6afb49c352fc6342,4.0079,0.18374958634376526
+healthy_216.wav,Healthy,False,,True,healthy_216.wav,Cleaned & Saved,,7a06b31097bc68f6a83d12166886b986aa710c23719f758598f6d20f7741c8d7,3.6435,0.14551395177841187
+healthy_217.wav,Healthy,False,,True,healthy_217.wav,Cleaned & Saved,,2835c06cfcc64b4f5567cabcde7762690a00daeaf4ad9e9d87775ac666ebf795,1.9312,0.2553418278694153
+healthy_218.wav,Healthy,False,,True,healthy_218.wav,Cleaned & Saved,,9612ff938549994cb2f85e78e2eb761e22efaf189d4aedd6b831d50d06817eea,1.9312,0.2553906738758087
+healthy_219.wav,Healthy,False,,True,healthy_219.wav,Cleaned & Saved,,9f00eaa6c2f1bbd3e346aa9e0538fd00e6457dbddebab877f37bfea495b3a548,1.9312,0.255349725484848
+healthy_220.wav,Healthy,False,,True,healthy_220.wav,Cleaned & Saved,,60d5bf2d73fdaa5f0c3064ba26431790a60d8fabcc68395c52899e7d84d9efee,1.9312,0.21886762976646423
+healthy_221.wav,Healthy,False,,True,healthy_221.wav,Cleaned & Saved,,9622945d1fe6fbba03906614eea1c72dd4f34534d7e6fb4fe25e97e6b1dd4204,1.9312,0.1842753291130066
+healthy_222.wav,Healthy,False,,True,healthy_222.wav,Cleaned & Saved,,d698fb6b28e0a74070cc829c2a193f06c674ece0ed1ddb17b2fe5be7c7b14926,1.9312,0.2553497552871704
+healthy_223.wav,Healthy,False,,True,healthy_223.wav,Cleaned & Saved,,3d512f06bd76587e359ae0b097c68a55cb611ce0ee2a133d3e771e4a050f182a,1.7556,0.21447545289993286
+healthy_224.wav,Healthy,False,,True,healthy_224.wav,Cleaned & Saved,,3e1708d874517a3c30d8ab2e7c2da8ee98e98c3d53d959ac3997bc946c58753b,1.7931,0.19025066494941711
+healthy_225.wav,Healthy,False,,True,healthy_225.wav,Cleaned & Saved,,bcf4332f0ad7b3e6a0d2b3fef76775b1fcbf645c74e9c88ddbf22ca1398f286b,1.7931,0.19035977125167847
+healthy_226.wav,Healthy,False,,True,healthy_226.wav,Cleaned & Saved,,88ce91cb02a55950ef215db79572c3096cc7df29453528249bc7ae1f4a9cb9b1,1.7931,0.19025158882141113
+healthy_227.wav,Healthy,False,,True,healthy_227.wav,Cleaned & Saved,,38e1b71d59862bb1225b3386c5880d9feeae6e8f2697b491fac5994765012b71,1.7931,0.15955375134944916
+healthy_228.wav,Healthy,False,,True,healthy_228.wav,Cleaned & Saved,,8f9764aeb4be49821d34f163f4e4bc46609640017b96e8d1f7807c12133ea1a0,1.7931,0.13557679951190948
+healthy_229.wav,Healthy,False,,True,healthy_229.wav,Cleaned & Saved,,edeedd04c5f1d242bab7c34d641b5fe5ab2940b959878993326dbf5259012a90,1.7931,0.19025158882141113
+healthy_230.wav,Healthy,False,,True,healthy_230.wav,Cleaned & Saved,,274f255bf8f1cdaff4c9deda675246b1e935771a3775b786652bd6e3b177f3b8,1.6301,0.16356156766414642
+healthy_231.wav,Healthy,False,,True,healthy_231.wav,Cleaned & Saved,,86a8152b7ed99a7707b020222156a98da349585f554577d4dd9667e3a2a856e0,3.9838,0.19502027332782745
+healthy_232.wav,Healthy,False,,True,healthy_232.wav,Cleaned & Saved,,0c3be68b21f79a756b13372d6b0cea5fef73284d50e1f9b8012e1d7ac17b74f8,3.9838,0.1950346827507019
+healthy_233.wav,Healthy,False,,True,healthy_233.wav,Cleaned & Saved,,aa130285bf3fc546a0f37ad878c1f88ab9a2c94c4086c40df4672c35090987ae,3.9838,0.19502635300159454
+healthy_234.wav,Healthy,False,,True,healthy_234.wav,Cleaned & Saved,,4e67485f169554d06bc324ba67089560b21e4ba5273d749be37099d7e10c54a3,3.9838,0.13099122047424316
+healthy_235.wav,Healthy,False,,True,healthy_235.wav,Cleaned & Saved,,259ebeca1f624d4a8023dccf5e5607bb12060ddb293bbfbd396f28a873dcfcc1,3.9838,0.13758724927902222
+healthy_236.wav,Healthy,False,,True,healthy_236.wav,Cleaned & Saved,,ff30d28916ac8b29ee70e1b60993e8332d64bd22572a505074743a13a3c248e0,3.9838,0.19502635300159454
+healthy_237.wav,Healthy,False,,True,healthy_237.wav,Cleaned & Saved,,40bb72651364c0a96f15705ff3986b96f54ecb41082afdd52327e1869f67f937,3.6216,0.1455671787261963
+healthy_238.wav,Healthy,False,,True,healthy_238.wav,Cleaned & Saved,,cff1b27cf2ad2bd17f3b1c8b14448d215fb5829a95b605a4adea667e92e9d2c7,3.6449,0.30231884121894836
+healthy_239.wav,Healthy,False,,True,healthy_239.wav,Cleaned & Saved,,00c3eeead3896a52a887fb7563c73edc9b4c64ca7e5f56d9769ca80a214d2fde,3.6449,0.3023371994495392
+healthy_240.wav,Healthy,False,,True,healthy_240.wav,Cleaned & Saved,,e93ad7a4c1d3b49a4b4f0c07343686ef11ca18f23f0899a55ca0ee9174fa806b,3.6449,0.3023277521133423
+healthy_241.wav,Healthy,False,,True,healthy_241.wav,Cleaned & Saved,,0a5ecf086f8ff70ade3be263e0fa0ab16bcb7eec18bd0760e9c84022bc33cc25,3.6449,0.22185730934143066
+healthy_242.wav,Healthy,False,,True,healthy_242.wav,Cleaned & Saved,,e95bdfeab35dfc9f3a99db9bbc546439787e1a72d203c207b8899e8456c79f76,3.6449,0.20777900516986847
+healthy_243.wav,Healthy,False,,True,healthy_243.wav,Cleaned & Saved,,bb4dcf9f6bd23378ff221006721ef9da5cc24b4593357ee4a4bb97be47c75959,3.6449,0.3023277521133423
+healthy_244.wav,Healthy,False,,True,healthy_244.wav,Cleaned & Saved,,ecfeb4eeb2d145b055b95ae7ac10645f9a2bf7ffbf0c0905f4954402766a1333,3.3135,0.24525673687458038
+healthy_245.wav,Healthy,False,,True,healthy_245.wav,Cleaned & Saved,,9d59c6eec2ca6d0dd0c919930e7930579d47440b59683b27ea0b92c92a617996,1.6444,0.2681830823421478
+healthy_246.wav,Healthy,False,,True,healthy_246.wav,Cleaned & Saved,,5958818f19a58cdd5dd5dd3c71c78bb3ebde5d73b547d2009bc7056eff3ff7ea,1.6444,0.26822009682655334
+healthy_247.wav,Healthy,False,,True,healthy_247.wav,Cleaned & Saved,,595dbfe0c6f0892869a003075f55a917be093b218a7bc02925f7f297298f6100,1.6444,0.2681911587715149
+healthy_248.wav,Healthy,False,,True,healthy_248.wav,Cleaned & Saved,,7909e87bf1677073c8fae40b02d4db226c7e458ba242ad35ffdc9ba76d741a14,1.6444,0.2273932695388794
+healthy_249.wav,Healthy,False,,True,healthy_249.wav,Cleaned & Saved,,9e7fd1e4907883b30f56b47f702b6b6e93901e9d2e1557ec4b47f18a27f3f4b4,1.6444,0.21097591519355774
+healthy_250.wav,Healthy,False,,True,healthy_250.wav,Cleaned & Saved,,e486b2734db03e3d3d73322d38ba879864524aa52ed0eca7fd309a8f138c9acd,1.6444,0.2681911587715149
+healthy_251.wav,Healthy,False,,True,healthy_251.wav,Cleaned & Saved,,0c6825226fdd091ccffbc2504644599f25d44983c3381ca17d60de8196a13b8f,1.4949,0.2426442950963974
+healthy_252.wav,Healthy,False,,True,healthy_252.wav,Cleaned & Saved,,b2cb5fb112ab94ab5db0bc8f17f03510ac238f26cf57025db2064571976af063,2.731,0.216763436794281
+healthy_253.wav,Healthy,False,,True,healthy_253.wav,Cleaned & Saved,,9c93ec9f1169404e3b26e86c4bbae50fb2b006c65d2272f5d8158c5ff7a02405,2.731,0.21681125462055206
+healthy_254.wav,Healthy,False,,True,healthy_254.wav,Cleaned & Saved,,4d3a25abe93eb2275a915f15fb072ace46c244eb9c0290ebf9c062edf1a54bcb,2.731,0.21676994860172272
+healthy_255.wav,Healthy,False,,True,healthy_255.wav,Cleaned & Saved,,4ed971ebea154d2df2be6bb725fa0ee71682ddc32fc3edbff7a0b8e1041d2d89,2.731,0.19404838979244232
+healthy_256.wav,Healthy,False,,True,healthy_256.wav,Cleaned & Saved,,bfe6a19a2856b2d9c4834a3e9dd50e5cfaddd14c027797851e4a93963530b292,2.731,0.17660635709762573
+healthy_257.wav,Healthy,False,,True,healthy_257.wav,Cleaned & Saved,,596497159c97e12252e24a6df0bc5ba040c63594ba98fee5c1c586c711280d49,2.731,0.21676994860172272
+healthy_258.wav,Healthy,False,,True,healthy_258.wav,Cleaned & Saved,,da920a39de9aab8a2d095a71481ae01feb758358a42f06a1eb429ea7fc31ed73,2.4827,0.20295271277427673
+healthy_259.wav,Healthy,False,,True,healthy_259.wav,Cleaned & Saved,,d6feb20afaa745088d2e40378fb50aa83f14e5cce73e58af0ddcace25e5f3285,4.6505,0.12284194678068161
+healthy_260.wav,Healthy,False,,True,healthy_260.wav,Cleaned & Saved,,40cfbf7fa3fc404619da45f996e5cb7c6b3b45a11faee1b68a826ed5cdf11a9a,4.6505,0.12294945865869522
+healthy_261.wav,Healthy,False,,True,healthy_261.wav,Cleaned & Saved,,0c90c66a23c70b55a182d13ff15386d2719f77cae81746d6f74138809fbcdbde,4.6505,0.12284582108259201
+healthy_262.wav,Healthy,False,,True,healthy_262.wav,Cleaned & Saved,,00490a37de21846154585e052355da05fdb6d47a1128702f4c4f578a678a9014,4.6505,0.09253894537687302
+healthy_263.wav,Healthy,False,,True,healthy_263.wav,Cleaned & Saved,,f41ae4f493ac91750b105a47eced268a28338cc6c632b51c18c95aac2f9e7351,4.6505,0.08177657425403595
+healthy_264.wav,Healthy,False,,True,healthy_264.wav,Cleaned & Saved,,a38740feb428550a9be25822778edac005af7bd485626781ff8959c1ed5c4447,4.6505,0.12284582108259201
+healthy_265.wav,Healthy,False,,True,healthy_265.wav,Cleaned & Saved,,006fd379556acf15f738c8c277297feeb09cf37b362d8e91f71cb5c0c960479d,4.2278,0.09706173092126846
+healthy_266.wav,Healthy,False,,True,healthy_266.wav,Cleaned & Saved,,479dde9eee23fa37fbd71835789004108f1a3d96c114b95e79c0c4c864b0bbef,2.8396,0.21073763072490692
+healthy_267.wav,Healthy,False,,True,healthy_267.wav,Cleaned & Saved,,a9a901100dfdee32c6cb83097f7e6613d7a03cf28e7225eb7af97214ae4e6e6d,2.8396,0.21077477931976318
+healthy_268.wav,Healthy,False,,True,healthy_268.wav,Cleaned & Saved,,e6607bb60bfa35eb93132405a82dae3e1f76d13c0cfa3c3390217ad7aee027e9,2.8396,0.21073785424232483
+healthy_269.wav,Healthy,False,,True,healthy_269.wav,Cleaned & Saved,,f63ed89425ca25a1bbd1301197d08003b614588578ede598219d31be41831874,2.8396,0.15700651705265045
+healthy_270.wav,Healthy,False,,True,healthy_270.wav,Cleaned & Saved,,ca2f29389cadd138ef6cb65067ddf285e780f1f26bd63c064f1fb2eb6834317f,2.8396,0.14669790863990784
+healthy_271.wav,Healthy,False,,True,healthy_271.wav,Cleaned & Saved,,c6ff44f56a605c8558b77f3a0271e356e1442b1a6c39536ec1dbeeb9dd8be6a2,2.8396,0.21073785424232483
+healthy_272.wav,Healthy,False,,True,healthy_272.wav,Cleaned & Saved,,b637060433447fb00990f6eab1e0797f56e740a915fcb4f074d77c11236fa8a8,2.5815,0.1570894867181778
+healthy_273.wav,Healthy,False,,True,healthy_273.wav,Cleaned & Saved,,3fbd975acd8309a934364be7081681be1f06b04fa8295023144c6d40cbe636f5,3.0244,0.2755894958972931
+healthy_274.wav,Healthy,False,,True,healthy_274.wav,Cleaned & Saved,,c8cfc05255b14718a132f9e8713ee34cd96ebaddc90a669ae10bf8e3ce602bed,3.0244,0.27565523982048035
+healthy_275.wav,Healthy,False,,True,healthy_275.wav,Cleaned & Saved,,fd223dc5286f34320e2fbb3c731ba8a2237f7509dfbcef8d3b55d1296b5c27e1,3.0244,0.27559810876846313
+healthy_276.wav,Healthy,False,,True,healthy_276.wav,Cleaned & Saved,,f05f9d9888b7d4d90b51e1a0ea2b3e398134dad3328cb169499effaedb704d0f,3.0244,0.2334335446357727
+healthy_277.wav,Healthy,False,,True,healthy_277.wav,Cleaned & Saved,,1a1cc7f84ce923257a1dca989ce04f284d41c4ccdf88b1d7f4aa9b26f5bd4cc9,3.0244,0.19104333221912384
+healthy_278.wav,Healthy,False,,True,healthy_278.wav,Cleaned & Saved,,92af6937316920ed1873caa5eda99b2fb972950072c380d7965c3d4775a002b4,3.0244,0.27559810876846313
+healthy_279.wav,Healthy,False,,True,healthy_279.wav,Cleaned & Saved,,cc9ca9bb1f3b97ce0fec7ab9eb16bc01352dabbd238dbdfd4b9df803d3311e9e,2.7494,0.22914375364780426
+healthy_280.wav,Healthy,False,,True,healthy_280.wav,Cleaned & Saved,,25361206a68c11c0e3079b199e328f19f093be9331a1cac2ac2f6dabd5278090,1.9423,0.25365114212036133
+healthy_281.wav,Healthy,False,,True,healthy_281.wav,Cleaned & Saved,,d8d3633ea5cbe9fd50b5ea2ca8d439e03210e212fb264af05a3bbf4874cf35e1,1.9423,0.25366535782814026
+healthy_282.wav,Healthy,False,,True,healthy_282.wav,Cleaned & Saved,,146b73badbe42e5d0e761003cb30bbe8a906f3b8bddc267bc98567d9c50e5011,1.9423,0.25365105271339417
+healthy_283.wav,Healthy,False,,True,healthy_283.wav,Cleaned & Saved,,7507a0dc73244fd8659a97f8e30614828603491de96c8758770d54b68088000d,1.9423,0.20252473652362823
+healthy_284.wav,Healthy,False,,True,healthy_284.wav,Cleaned & Saved,,08d85d00a700954c9f430cbe92c0e8452c1b8012db0687ff76c75f667bdc4b4c,1.9423,0.1836865395307541
+healthy_285.wav,Healthy,False,,True,healthy_285.wav,Cleaned & Saved,,d7dfb113913053fd52997889b1cd576505f445f5fa8f071993b5fd79062323b2,1.9423,0.25365105271339417
+healthy_286.wav,Healthy,False,,True,healthy_286.wav,Cleaned & Saved,,88305272d38eff21a2a020ae53767aeb62b83a732dd5314ff3ef9e135e172c5c,1.7656,0.2023192197084427
+healthy_287.wav,Healthy,True,healthy_000.wav,False,,Skipped (Duplicate),,019958c4d342d72b69016017917c7c9736e34090b11fc6794de8fef65346b102,,
+healthy_288.wav,Healthy,True,healthy_001.wav,False,,Skipped (Duplicate),,34babcb97e46748ebb43cf500aa15cdef04c93cc67aa594f1318ad28b20bd659,,
+healthy_289.wav,Healthy,True,healthy_002.wav,False,,Skipped (Duplicate),,aa4f2a6090ef2d3bb59530e3312142426f5e66ecb13a6c1671941f5c19bfe226,,
+healthy_290.wav,Healthy,True,healthy_003.wav,False,,Skipped (Duplicate),,248ad8c55c270351618db6d786da2501df806ae3278ee1720e67f1cf2fb0fbe4,,
+healthy_291.wav,Healthy,True,healthy_004.wav,False,,Skipped (Duplicate),,bb044b948387dbd525a56f25ef2159fde23e0e71a509bb7f5423b5133cfd873f,,
+healthy_292.wav,Healthy,True,healthy_005.wav,False,,Skipped (Duplicate),,3f007809eec6447ab8c56a526878fd3e592562162aeb483b5616a717ecac2996,,
+healthy_293.wav,Healthy,True,healthy_006.wav,False,,Skipped (Duplicate),,540e551a310d39cb9daec91d759342b67ef3fc984ccca51b2b4ed8fcde36741b,,
+healthy_294.wav,Healthy,True,healthy_007.wav,False,,Skipped (Duplicate),,208762d7c7c702f332ce4fbc8197afd8ceae37054f06cd083b53d981a6a74009,,
+healthy_295.wav,Healthy,True,healthy_008.wav,False,,Skipped (Duplicate),,4d2855ea68f7a576622d1a4d5c4089dea7107d966f384dd9369ef2ecff1bf6d0,,
+healthy_296.wav,Healthy,True,healthy_009.wav,False,,Skipped (Duplicate),,d14ad67837140bbe7bd9d63c45674a1bb7b59f5db35a0682a44491f7e07ad23f,,
+healthy_297.wav,Healthy,True,healthy_010.wav,False,,Skipped (Duplicate),,c15ab3ad1d32b675235ca58e14a5614e20e6efc676dbad402e5b3b2369c5a3d4,,
+healthy_298.wav,Healthy,True,healthy_011.wav,False,,Skipped (Duplicate),,170762a039db7877d3b2b2fdb2136ad634f3e530511a53ee1b50f0b111c44573,,
+healthy_299.wav,Healthy,True,healthy_012.wav,False,,Skipped (Duplicate),,a2d69fa023558f15a17a5394f4969f99f127d055a7b261ca85890b91fe4fa56a,,
+healthy_300.wav,Healthy,True,healthy_013.wav,False,,Skipped (Duplicate),,1203dc3e823811dbbd9e58acab6ba777c1db167f536037688ff5eaad682cd391,,
+healthy_301.wav,Healthy,True,healthy_014.wav,False,,Skipped (Duplicate),,dfebee513e21edda046a8ead51873eaf4bef99cb33eb67d22ea75ffb84314249,,
+healthy_302.wav,Healthy,True,healthy_015.wav,False,,Skipped (Duplicate),,6c1264038f69f5fbbf339fbea54c496b0c4ac0770bdabc514fb821c3f33fa93b,,
+healthy_303.wav,Healthy,True,healthy_016.wav,False,,Skipped (Duplicate),,81fdcba4b4d37eb6dc72ef58f2f62bb54f0a4b6c5c06d0870023e6d481fc82a3,,
+healthy_304.wav,Healthy,True,healthy_017.wav,False,,Skipped (Duplicate),,6a606f55201e589fe63ad5d2af85d253b27dcaefd66724c59c046e1b8a33b7d4,,
+healthy_305.wav,Healthy,True,healthy_018.wav,False,,Skipped (Duplicate),,b2df3c045c2d3b0e15fa5ea8b68edd58d88527a65b8b1a86383de8421498f9f1,,
+healthy_306.wav,Healthy,True,healthy_019.wav,False,,Skipped (Duplicate),,7343f3bccd09f785f8126110cb06af39c99a6f3330cc4bb53bdd85bbf3ece638,,
+healthy_307.wav,Healthy,True,healthy_020.wav,False,,Skipped (Duplicate),,937d00e99016fd9b999beb4785d4917a3c03c67c46958a49d20d1e5ccfd60aa2,,
+healthy_308.wav,Healthy,True,healthy_021.wav,False,,Skipped (Duplicate),,3be482538c7fc5f765a5e46f458645a43dd9e1936011e29189f75e48bc30c5f0,,
+healthy_309.wav,Healthy,True,healthy_022.wav,False,,Skipped (Duplicate),,c97c6e24eff9a189b99112dbdc31158a4357ae800162a4fe88b5cb7480936372,,
+healthy_310.wav,Healthy,True,healthy_023.wav,False,,Skipped (Duplicate),,5d2ee24643d52c24b89ff8f4228674d777255098f489293d699d530cb5e192f0,,
+healthy_311.wav,Healthy,True,healthy_024.wav,False,,Skipped (Duplicate),,d0f56ff80521b32c5525b7ce821c67e78661869fb01a0bf6f880045bfa6a3874,,
+healthy_312.wav,Healthy,True,healthy_025.wav,False,,Skipped (Duplicate),,32fc25ff54bd94e78a6a5c02abc884a8365e64fcd9c6798e569ce4d0102d5352,,
+healthy_313.wav,Healthy,True,healthy_026.wav,False,,Skipped (Duplicate),,d843c18294e19cd6fd8df51f391ec6f54a972d7f6c5f58fb5bf623bee09d0fbd,,
+healthy_314.wav,Healthy,True,healthy_027.wav,False,,Skipped (Duplicate),,e829ca0b8e3ba7df570631179eac6d078c1324294914f87a1b188c3065b67a3f,,
+healthy_315.wav,Healthy,True,healthy_028.wav,False,,Skipped (Duplicate),,954940a639bdeece3fbb5ee414ae78b775a704aa7c72b6459746e3025093ab63,,
+healthy_316.wav,Healthy,True,healthy_029.wav,False,,Skipped (Duplicate),,3a820bd9bdf4dfdfc86d6d8dae4033f1d0a548d5ab76e20abaedd6aa15990926,,
+healthy_317.wav,Healthy,True,healthy_030.wav,False,,Skipped (Duplicate),,a408059347f0648c324877ff1fdef91d61917d23e65e64692adec338b4b314b9,,
+healthy_318.wav,Healthy,True,healthy_031.wav,False,,Skipped (Duplicate),,69b6bee88c191d5454da9a2701fffba53ec1bc158d5353762630548595639b11,,
+healthy_319.wav,Healthy,True,healthy_032.wav,False,,Skipped (Duplicate),,83369300aac9738f4beb7f825852e88b0f118a81f16e744e5cbfdfb6565bc3d4,,
+healthy_320.wav,Healthy,True,healthy_033.wav,False,,Skipped (Duplicate),,d63dc018a0675adb94dcaccd8effdbdc3ff0748a6cf2c6fe85fa43c44d82e7b0,,
+healthy_321.wav,Healthy,True,healthy_034.wav,False,,Skipped (Duplicate),,a52d6d8be08c272af4fd07f382a1ce6d4ee9332cc1d0681a6170739e13031dbb,,
+healthy_322.wav,Healthy,True,healthy_035.wav,False,,Skipped (Duplicate),,f288e96cb8c376021c24b9986772422366e131e8f4ece316f925511c7073e4a7,,
+healthy_323.wav,Healthy,True,healthy_036.wav,False,,Skipped (Duplicate),,5aa5614aa2cd4c0c98d280fa734eed88bf7ff22ccc21f9f6532d096a375f0b8e,,
+healthy_324.wav,Healthy,True,healthy_037.wav,False,,Skipped (Duplicate),,e0d20837c89df34932d0be010a889beb3b23ab4f5ccb54eaf3eef7e49a1e2b68,,
+healthy_325.wav,Healthy,True,healthy_038.wav,False,,Skipped (Duplicate),,7d850c68b61c202bbbb138400537cba05b2553966f8d97c9017bb1f630d0d268,,
+healthy_326.wav,Healthy,True,healthy_039.wav,False,,Skipped (Duplicate),,61856279802f4fec9b01fc14052aa5343f5a0fe639e4a684f12c49cf4eedd100,,
+healthy_327.wav,Healthy,True,healthy_040.wav,False,,Skipped (Duplicate),,c087cdce3168d4477985a4c21b67244594c0e414dd401acfef660144bcf35095,,
+healthy_328.wav,Healthy,True,healthy_041.wav,False,,Skipped (Duplicate),,7cf7343a01f2539ba515712481d17cdb31d856487ef23bf4441f34eecfbb8ce8,,
+healthy_329.wav,Healthy,True,healthy_042.wav,False,,Skipped (Duplicate),,dd3ab0f32b4f23031391d70f609eaa6067821e9788575170637c790d1c044afc,,
+healthy_330.wav,Healthy,True,healthy_043.wav,False,,Skipped (Duplicate),,9e6e8999fc336de187a18b6ef140d9ca51ca36effb51325c439446252a2b4289,,
+healthy_331.wav,Healthy,True,healthy_044.wav,False,,Skipped (Duplicate),,997969bab52558c71f14451a51caaa468ec27660f837193dc6c1b64ecb778499,,
+healthy_332.wav,Healthy,True,healthy_045.wav,False,,Skipped (Duplicate),,1393ab661222f89340c87ae025f601d87ea204693c9cc7fba217a6333081e9a3,,
+healthy_333.wav,Healthy,True,healthy_046.wav,False,,Skipped (Duplicate),,cd6021901394040adb1eb45455f7c4f1416b5984f563c9ee6a3fad75fc9c0e41,,
+healthy_334.wav,Healthy,True,healthy_047.wav,False,,Skipped (Duplicate),,698d0b948d0068d42e61d52c0c1ec18690cc90ba1e43b8eb6cc6c03b9ef23bed,,
+healthy_335.wav,Healthy,True,healthy_048.wav,False,,Skipped (Duplicate),,36950f3a7a68939531017754673d3e1052b6dab3d8ae190bed9a1e5d5b24b551,,
+healthy_336.wav,Healthy,True,healthy_049.wav,False,,Skipped (Duplicate),,15d99c1e02c49708b8e6bab50aaab860e1f756f4f35a6244ff1419d3e248d208,,
+healthy_337.wav,Healthy,True,healthy_050.wav,False,,Skipped (Duplicate),,6ab68f9172dbc65489ce4a5ac4da1e5709b5f6ab47a94789635ab27ac3c53f19,,
+healthy_338.wav,Healthy,True,healthy_051.wav,False,,Skipped (Duplicate),,6883ea254a2a99c4dac66eb9fef30d5e3940cff48f1f1d31c2f30d0b4bb7d221,,
+healthy_339.wav,Healthy,True,healthy_052.wav,False,,Skipped (Duplicate),,1a1e14e3f245d74791d03c728b1c31a2f312e88409081d1126b9abdf44533b20,,
+healthy_340.wav,Healthy,True,healthy_053.wav,False,,Skipped (Duplicate),,4bcdc0aa4ae8a212129416f1a89f922be8a79cd1525a0d52ae32e2b1ec69afe7,,
+healthy_341.wav,Healthy,True,healthy_054.wav,False,,Skipped (Duplicate),,8cdd5ade234eae17ddf5e9207be51e272bc57af9c7129f6259eec9b61d6b82ad,,
+healthy_342.wav,Healthy,True,healthy_055.wav,False,,Skipped (Duplicate),,9e5aefd30200ff71806321ded22aff9a59139f42411dbcdccd766a326fda1279,,
+healthy_343.wav,Healthy,True,healthy_056.wav,False,,Skipped (Duplicate),,791dccb9455dbcd9f3479ca1c0af352aca72a34529d70b945189acde599b1e05,,
+healthy_344.wav,Healthy,True,healthy_057.wav,False,,Skipped (Duplicate),,60d4ebef1c8f0ac66ae7a30eeef31c849420879df895414beacbc1b24028c19c,,
+healthy_345.wav,Healthy,True,healthy_058.wav,False,,Skipped (Duplicate),,4a7eb82d59a1fdf94b773b4c58762113baef2c55c4a465ac6f55db887935662e,,
+healthy_346.wav,Healthy,True,healthy_059.wav,False,,Skipped (Duplicate),,4ce08c60c3669a991aae97d370dc5aa08c105cb5cec97a7afc2c6c3716775243,,
+healthy_347.wav,Healthy,True,healthy_060.wav,False,,Skipped (Duplicate),,1562a075d21ce04c485d8c67fd532b34bc39320b7c4f89a09ba1d927a3aaac6f,,
+healthy_348.wav,Healthy,True,healthy_061.wav,False,,Skipped (Duplicate),,7275fb64cfe2137053086c594f168fbdd3c303dd228b287c80b17bc8afff0e03,,
+healthy_349.wav,Healthy,True,healthy_062.wav,False,,Skipped (Duplicate),,d517d606cca0ee0c5bd56e5c94231b45a362d45098aee54742070f41804ffd3f,,
+healthy_350.wav,Healthy,True,healthy_063.wav,False,,Skipped (Duplicate),,1109c0645b79d3c50fc35bff5167ed9e8025d7aad6276947e0966cf00abe5052,,
+healthy_351.wav,Healthy,True,healthy_064.wav,False,,Skipped (Duplicate),,3110f0342c61d30d212d3203c0ef16da74d5480b2368c169978ab377823c3700,,
+healthy_352.wav,Healthy,True,healthy_065.wav,False,,Skipped (Duplicate),,1a46effd1f9ce40b6d72b2a3d716e16e8fe931cf35d9ca3016954d87ecef71b2,,
+healthy_353.wav,Healthy,True,healthy_066.wav,False,,Skipped (Duplicate),,ba5a264985c79d5115c338044a7f7f41292312796704c5467fd9b971ce5955f9,,
+healthy_354.wav,Healthy,True,healthy_067.wav,False,,Skipped (Duplicate),,d136a73dea245ec920fee818f79d895a6949d8fa6b00bc2a23590c1c9a4f5f40,,
+healthy_355.wav,Healthy,True,healthy_068.wav,False,,Skipped (Duplicate),,7772bc77b76b489c3b1197d7f6209bd3db80a4c6e404ef9ebb25de6fcc130131,,
+healthy_356.wav,Healthy,True,healthy_069.wav,False,,Skipped (Duplicate),,24b49c5b83ff0be4fe60404cd316160754ea1bad696bc63e500f9efbd6b2c441,,
+healthy_357.wav,Healthy,True,healthy_070.wav,False,,Skipped (Duplicate),,20952666ca073735342b3f57649049c656668ed9a5adc079e5f2df9ce3936a35,,
+healthy_358.wav,Healthy,True,healthy_071.wav,False,,Skipped (Duplicate),,3d0e0a2f5945ac19c0c1209bfc4da00311e9926c368108de662408e35b8b19a8,,
+healthy_359.wav,Healthy,True,healthy_072.wav,False,,Skipped (Duplicate),,9286051139c142215efbdd3c63870d459a97dedbeb2d2caa957e1c664343e591,,
+healthy_360.wav,Healthy,True,healthy_073.wav,False,,Skipped (Duplicate),,6d24970526ac6e7222cc493e9d79255756cf1ae8d86591017b78498db6800b02,,
+healthy_361.wav,Healthy,True,healthy_074.wav,False,,Skipped (Duplicate),,6d42ef19891304bbcece04e5be44d698b25581b174e3d82370be4df9e39baa5f,,
+healthy_362.wav,Healthy,True,healthy_075.wav,False,,Skipped (Duplicate),,6542615fa702b867d297c31fbed3366c544b725c7bd70f6db55b75a4053224f6,,
+healthy_363.wav,Healthy,True,healthy_076.wav,False,,Skipped (Duplicate),,c032e14adedb400d2615a74dd55153527be5367870ea82e7644b574fadda4f83,,
+healthy_364.wav,Healthy,True,healthy_077.wav,False,,Skipped (Duplicate),,04a270157b71f480a657cc77061318a9978a5a90280840f9ab5bb5c706092a36,,
+healthy_365.wav,Healthy,True,healthy_078.wav,False,,Skipped (Duplicate),,801bcb1f99a684c5a0f54c2a45c1dfe7b790a2db21e91941264e96a71c7b7e1d,,
+healthy_366.wav,Healthy,True,healthy_079.wav,False,,Skipped (Duplicate),,6ce4c8a9d28255ba6ecdca8fc6190a4c9b060fa548a48126dc8c3db0a338006a,,
+healthy_367.wav,Healthy,True,healthy_080.wav,False,,Skipped (Duplicate),,00999a619bb5e6ac544945aa0a7ff4e39daf4ff01816355e1439b0a9b9907957,,
+healthy_368.wav,Healthy,True,healthy_081.wav,False,,Skipped (Duplicate),,f6ca6dd4a4de9391bcae6f98e9d7d021d67c7547d0616c9ad689986408f762b9,,
+healthy_369.wav,Healthy,True,healthy_082.wav,False,,Skipped (Duplicate),,94b496c0fab634cf8acaa8cb89c74750b307c9aa6d6715785851ee5423daa624,,
+healthy_370.wav,Healthy,True,healthy_083.wav,False,,Skipped (Duplicate),,f76b6d29ff648fb0a2b061016673df5c22b41560d4f00af19af7e8c90c960307,,
+healthy_371.wav,Healthy,True,healthy_084.wav,False,,Skipped (Duplicate),,0a0f41cee74804d9e71a1a085a1e25adb36205ffae38733a4f76e2336842fb22,,
+healthy_372.wav,Healthy,True,healthy_085.wav,False,,Skipped (Duplicate),,85fa1e2b33d085b4028b1a497b253565ef3866ce0ef1af32401456fa2962b18b,,
+healthy_373.wav,Healthy,True,healthy_086.wav,False,,Skipped (Duplicate),,e0e23387acdb4089bab20aca60bdd039784ce3c680d80f22241707f48c770ffe,,
+healthy_374.wav,Healthy,True,healthy_087.wav,False,,Skipped (Duplicate),,ad325785697ef042562aee93d951108f5940589e5307767c54b686187c8c8b43,,
+healthy_375.wav,Healthy,True,healthy_088.wav,False,,Skipped (Duplicate),,a888496186bd33140d2444e5040b909a2c6a71de9898736a19011b5025c8e8e9,,
+healthy_376.wav,Healthy,True,healthy_089.wav,False,,Skipped (Duplicate),,3d9966d61ad43579b6fcc99a12fec5120daee0213646ce9995c5fd7682770390,,
+healthy_377.wav,Healthy,True,healthy_090.wav,False,,Skipped (Duplicate),,9930667b39a235dd8b5e857876f2e8ad307a16ef91f363c61508f85c7da579a1,,
+healthy_378.wav,Healthy,True,healthy_091.wav,False,,Skipped (Duplicate),,cc8f0c184b10868914a1e9b3917cfeb712783ba25407643ee5e6a9cc4fcfdfa6,,
+healthy_379.wav,Healthy,True,healthy_092.wav,False,,Skipped (Duplicate),,d55376fc55ee51adf3e06f552be18a4fa3c2368f7d5a2715050d55e157ca5fd5,,
+healthy_380.wav,Healthy,True,healthy_093.wav,False,,Skipped (Duplicate),,27250f97771c87f9a5269538a74cd9022d9b8200c490638badcd27a4ecd20431,,
+healthy_381.wav,Healthy,True,healthy_094.wav,False,,Skipped (Duplicate),,31c777ebb7cc11f75b060022325ddeb24f410527cb534a0803b77d51e531de2d,,
+healthy_382.wav,Healthy,True,healthy_095.wav,False,,Skipped (Duplicate),,745e234b650b96e943a83e10923600e9361be81a06d4d4c4e457d79838e0b618,,
+healthy_383.wav,Healthy,True,healthy_096.wav,False,,Skipped (Duplicate),,16912094f5c1d84a01a3b10ad32df63eadd67c4bcb9de10ef071cb92db80378f,,
+healthy_384.wav,Healthy,True,healthy_097.wav,False,,Skipped (Duplicate),,312f3581030d383c30925c16bab4d6cecd9dbb4bf31d03e7bc712ff813ef9a73,,
+healthy_385.wav,Healthy,True,healthy_098.wav,False,,Skipped (Duplicate),,fcb8c025f7c65c7ac0e2f634a5bc3ad708746f56a2ad104f2a836118d8162847,,
+healthy_386.wav,Healthy,True,healthy_099.wav,False,,Skipped (Duplicate),,11e8b6b5056edb5ee48b2fc988726f9e2da0dd7d294acec6458a4bb3536079c9,,
+healthy_387.wav,Healthy,True,healthy_100.wav,False,,Skipped (Duplicate),,8c28fefbb8a5aee8bbb247c37f0a114d8b05859150d4feb1ed57b10f0c0f7f89,,
+healthy_388.wav,Healthy,True,healthy_101.wav,False,,Skipped (Duplicate),,519bdf5615e22d4d8378de461a14579d482557baaab572ebac9c15fc1d40cf3f,,
+healthy_389.wav,Healthy,True,healthy_102.wav,False,,Skipped (Duplicate),,883226cb6a32b015e47ae140ad40c7f390488ca35d8bd0a561f7a8b05a90c0c7,,
+healthy_390.wav,Healthy,True,healthy_103.wav,False,,Skipped (Duplicate),,dc05598b5d8fc34a0c363bc87637a7e2efb239e7b88fb10a34aa91bd666cb871,,
+healthy_391.wav,Healthy,True,healthy_104.wav,False,,Skipped (Duplicate),,cd90c9d51dd67c2e3a94ec29d5eb26eff6b7d670d8fada8a1d254e44a656cb6e,,
+healthy_392.wav,Healthy,True,healthy_105.wav,False,,Skipped (Duplicate),,a6ecc15fe25f94f5b97681eec12cd287a3256f851cf51439039a06b914bfbe5c,,
+healthy_393.wav,Healthy,True,healthy_106.wav,False,,Skipped (Duplicate),,de6b7585754da01f7b2371b6f9dcd9bd6475db10b68609d42fd33aa725caacb8,,
+healthy_394.wav,Healthy,True,healthy_107.wav,False,,Skipped (Duplicate),,f3ef08e4a98becf7b6982bf4a65080e9bb3866194b80ee6d1d37c02adbdf772d,,
+healthy_395.wav,Healthy,True,healthy_108.wav,False,,Skipped (Duplicate),,067b541a39fcc11be7ceff1e02027a8df234f7eb75ee08772f0fde6d19eb80b1,,
+healthy_396.wav,Healthy,True,healthy_109.wav,False,,Skipped (Duplicate),,28dec4b678bbd0fa4d06c07eee9b6ff9bb0bffd5c1635220459f05e023e17a25,,
+healthy_397.wav,Healthy,True,healthy_110.wav,False,,Skipped (Duplicate),,070dfb1a00d61699bd27dc1cac534e7a89f918f4b65783a45e8a013172ea803e,,
+healthy_398.wav,Healthy,True,healthy_111.wav,False,,Skipped (Duplicate),,c050055b11c1ebb0f9afde48fe5ee73c76670d8a0b261783e9ea0f5c848d7bae,,
+healthy_399.wav,Healthy,True,healthy_112.wav,False,,Skipped (Duplicate),,90beb39cedb42470dd1313bd33cf7c26d9e9fefb37176f8f423be9b6deb84b81,,
+healthy_400.wav,Healthy,True,healthy_113.wav,False,,Skipped (Duplicate),,2e850fb91f88aedbbf14b744287165965930841a0af99f51b20520835f03ec78,,
+healthy_401.wav,Healthy,True,healthy_114.wav,False,,Skipped (Duplicate),,3111b969c7c1f527f5c8ec31780e3869367df74d797b587c458f27e9852c0350,,
+healthy_402.wav,Healthy,True,healthy_115.wav,False,,Skipped (Duplicate),,5ba5e0f75f641abf191af588481f7956e933797a9ad1c681f8793be01dc0fb96,,
+healthy_403.wav,Healthy,True,healthy_116.wav,False,,Skipped (Duplicate),,202b98528c343f7865dda117add1127f4396894f9810223e6e6e818872ccd8ac,,
+healthy_404.wav,Healthy,True,healthy_117.wav,False,,Skipped (Duplicate),,0dd3f5a4693efb997fa734c48cbce555ec59a664ee7b24754dc82c0eb110570c,,
+healthy_405.wav,Healthy,True,healthy_118.wav,False,,Skipped (Duplicate),,b4b1cc5f1ba6de220b854e9c24cf40258dc3c7f3b186b80228ffa864c5ad6a68,,
+healthy_406.wav,Healthy,True,healthy_119.wav,False,,Skipped (Duplicate),,a06e44d6feafe7301cf7eee4246c07b95ed8dcf8400b49f51cfbe0553042020d,,
+healthy_407.wav,Healthy,True,healthy_120.wav,False,,Skipped (Duplicate),,980fd0724194386390507c3ab5a628211d7b42de234b2db71a84e5d1d321a91f,,
+healthy_408.wav,Healthy,True,healthy_121.wav,False,,Skipped (Duplicate),,a9c9bd1961b8ca25f9abd67e4e80e6fb4a51b8d07dc34509918a2154f645eccf,,
+healthy_409.wav,Healthy,True,healthy_122.wav,False,,Skipped (Duplicate),,4a4a1ca50e9509973c310a7450cad17fef1565c5b0790e1c6375dd3a91f32716,,
+healthy_410.wav,Healthy,True,healthy_123.wav,False,,Skipped (Duplicate),,3ca0fafb1a56c88a7904b8d23838f766b59e4fce227ea9569666b736e7a6bc81,,
+healthy_411.wav,Healthy,True,healthy_124.wav,False,,Skipped (Duplicate),,433420e0aa8c743e84ccceed47ce78d21ec10020cdbb0e729d784e1187c83efa,,
+healthy_412.wav,Healthy,True,healthy_125.wav,False,,Skipped (Duplicate),,5a8af5d493e627d99ba964a9363330df56bf5ed6cdafcb85e77c46b5ee449425,,
+healthy_413.wav,Healthy,True,healthy_126.wav,False,,Skipped (Duplicate),,26f800aff4ade1d1acf94c99b023c86701d0b5d92e3a2282deae0fc44d925914,,
+healthy_414.wav,Healthy,True,healthy_127.wav,False,,Skipped (Duplicate),,4a15bf208a2e1783868100d7e9ed29968cb93b6e440492df6acb07fae1e88634,,
+healthy_415.wav,Healthy,True,healthy_128.wav,False,,Skipped (Duplicate),,9f8364242d3da2e43655d3197e1afbb34906216acbd2b32dea62df362d725078,,
+healthy_416.wav,Healthy,True,healthy_129.wav,False,,Skipped (Duplicate),,aa543c8eeafd67e30f7a5c8612f50c138f9f34504fc37c0d1cb1dead0a2056dd,,
+healthy_417.wav,Healthy,True,healthy_130.wav,False,,Skipped (Duplicate),,6fb71d1bd02f33ad807d56b0ca94890f1e764b7add2d2d3afb9fc3ba480a40fd,,
+healthy_418.wav,Healthy,True,healthy_131.wav,False,,Skipped (Duplicate),,4cdfbf7e7b187c49e1f5ebe9fd508f1a1b25f905a038513c96e5d556bc149106,,
+healthy_419.wav,Healthy,True,healthy_132.wav,False,,Skipped (Duplicate),,5a224c2d7a10b5b44d7644af1d0857f5a6e127c3abab71af67cdfd59c7971b3a,,
+healthy_420.wav,Healthy,True,healthy_133.wav,False,,Skipped (Duplicate),,3550042ff1efeb5d602fba20b4cf04c5280fa2b44356998a1a2ce128e43b73bc,,
+healthy_421.wav,Healthy,True,healthy_134.wav,False,,Skipped (Duplicate),,bef1e71765ca662d96ca8dfb289b42c2b03ae272ce2bbe6e37a2ba094ec08c71,,
+healthy_422.wav,Healthy,True,healthy_135.wav,False,,Skipped (Duplicate),,1e07dc6c91ecc46f0c0d15a3b97ac931d6463a19a48f448b335cc24ab6c52f76,,
+healthy_423.wav,Healthy,True,healthy_136.wav,False,,Skipped (Duplicate),,3c28a2a0bed686edfa00adf217a9450663fd3495d0e681b0b632a1c1328ac79b,,
+healthy_424.wav,Healthy,True,healthy_137.wav,False,,Skipped (Duplicate),,c6d9dcc79a50cb0eac973298f916d61fd809b4722a2263032d08dbdad39e627d,,
+healthy_425.wav,Healthy,True,healthy_138.wav,False,,Skipped (Duplicate),,7d2b81cfd483870b0c4fa3b48814a6dfae78b8944d5c61fb63e78c316b6ff7a3,,
+healthy_426.wav,Healthy,True,healthy_139.wav,False,,Skipped (Duplicate),,fcc28328ad5200f028a85552a3f7b2e8d53d775b18658aa9b75fa304b6dd9894,,
+healthy_427.wav,Healthy,True,healthy_140.wav,False,,Skipped (Duplicate),,061a25adaa48ae2d2745ae4e85bd333af18d9e10eea93b2aebb3e28becad8b37,,
+healthy_428.wav,Healthy,True,healthy_141.wav,False,,Skipped (Duplicate),,fbde84e4ed33eb90b132a4eb49a52dec5405b5f2519e182695772aecebb1116d,,
+healthy_429.wav,Healthy,True,healthy_142.wav,False,,Skipped (Duplicate),,0a32a78096667ea41db9549328a4f06a3c19f18c3b26d9e575a5b47eea941afe,,
+healthy_430.wav,Healthy,True,healthy_143.wav,False,,Skipped (Duplicate),,e704646cad562a5e28f7b3427e2f2139ab6e3f15ce1c0541795d20ce1a45d7b0,,
+healthy_431.wav,Healthy,True,healthy_144.wav,False,,Skipped (Duplicate),,5976a5d9e83504805a17aeade8842118d06d697b0fabb5c57abf2c303dba5dfe,,
+healthy_432.wav,Healthy,True,healthy_145.wav,False,,Skipped (Duplicate),,be5e3d00dbde2b93338f380fe5b1754a994d8351b3fa4390cef919914c02f9b8,,
+healthy_433.wav,Healthy,True,healthy_146.wav,False,,Skipped (Duplicate),,40497c76b0850a43bc8e0d84e315d1fa812d1d7d5204bf202d3b47918e093c2b,,
+healthy_434.wav,Healthy,True,healthy_147.wav,False,,Skipped (Duplicate),,8ceb4331ee29f2b34b9df6f6b9c382238532802cb48cf6e0ba4059cdb1de445d,,
+healthy_435.wav,Healthy,True,healthy_148.wav,False,,Skipped (Duplicate),,c4406909f968e6e921c156387b94f25565da115f85906cbd6c54155f17479630,,
+healthy_436.wav,Healthy,True,healthy_149.wav,False,,Skipped (Duplicate),,fd516d521469b012c3becc510a0ff82a78c63821fba97623c455f227e85d0500,,
+healthy_437.wav,Healthy,True,healthy_150.wav,False,,Skipped (Duplicate),,b4b54f1df9b26205cb0141d5ea95b080f67029652835071f2d8bf23cabfcc973,,
+healthy_438.wav,Healthy,True,healthy_151.wav,False,,Skipped (Duplicate),,44ada021763676d8f2872f1b9b091024734913c133edcb7e824ee91d61c3f998,,
+healthy_439.wav,Healthy,True,healthy_152.wav,False,,Skipped (Duplicate),,419815820ff6e76cf82984a99f3f743277f194496f8e868c1132d9d4ebddbb11,,
+healthy_440.wav,Healthy,True,healthy_153.wav,False,,Skipped (Duplicate),,5210127b08773787aaa89f8e8599e74441645f60ecb060bb91611dbcc6646bde,,
+healthy_441.wav,Healthy,True,healthy_154.wav,False,,Skipped (Duplicate),,81f08e57531dfc61d268c73785beeda06c0af5f043e2ab2ba980d00ddfa08d72,,
+healthy_442.wav,Healthy,True,healthy_155.wav,False,,Skipped (Duplicate),,b03f9c28bcbba1b4238be68dc7e4ef520da71332ad46bab03439d0ae6db5beb6,,
+healthy_443.wav,Healthy,True,healthy_156.wav,False,,Skipped (Duplicate),,744dcb2a2f41cc3fdf221548fa4333eeb887558c013bdb3dc5cc760638ec911d,,
+healthy_444.wav,Healthy,True,healthy_157.wav,False,,Skipped (Duplicate),,099a6564319549a98323abfdce4d01de35f2b808b2cbfcc36d0e1320f88e0734,,
+healthy_445.wav,Healthy,True,healthy_158.wav,False,,Skipped (Duplicate),,4e6e953a5af14fc759770f3639fbd9e90e63701855e01dbc9205d84e7ca5c697,,
+healthy_446.wav,Healthy,True,healthy_159.wav,False,,Skipped (Duplicate),,05d1fee692e639650495740040a5663bbaed96e3791fb58811e02ab186cf040e,,
+healthy_447.wav,Healthy,True,healthy_160.wav,False,,Skipped (Duplicate),,5b5cc065b26985850f0b35f39932a65361d4388ecf0a86903ad021ebc38117d3,,
+healthy_448.wav,Healthy,True,healthy_161.wav,False,,Skipped (Duplicate),,2e94dd4a6a1616d20c60058d86eaaf84684147ec2627d707f1e20a0a5c704830,,
+healthy_449.wav,Healthy,True,healthy_162.wav,False,,Skipped (Duplicate),,6b1d644b977bc6b02e84a2e8fbeb552b087cc2609f20452c12aa65b0a43ac64e,,
+healthy_450.wav,Healthy,True,healthy_163.wav,False,,Skipped (Duplicate),,488b7a275baec9d5e5a1afab1d74649af5fa7808f214e1401b69fc4bc36748df,,
+healthy_451.wav,Healthy,True,healthy_164.wav,False,,Skipped (Duplicate),,960a160975b2bf2266250795c665abf0718b66ea9acc09c027e6483c08b80eba,,
+healthy_452.wav,Healthy,True,healthy_165.wav,False,,Skipped (Duplicate),,623cfa90265af7cd9216f3cad6ea4a2a1a837c0ab038aa7e3c22ffe5e61a82c1,,
+healthy_453.wav,Healthy,True,healthy_166.wav,False,,Skipped (Duplicate),,e6152d37f400616008085120b3a8accf0eeea6e627274e33693e98e5ee0db624,,
+healthy_454.wav,Healthy,True,healthy_167.wav,False,,Skipped (Duplicate),,3aeaf20bcc97403c7e17c45278d00fae99bc2c155971a26019c6205f5b2a8a33,,
+healthy_455.wav,Healthy,True,healthy_168.wav,False,,Skipped (Duplicate),,ff0ad29e6e08a63bce4b941ec3b0944d33aca6ad7646d2d5e130e3fb1df44cad,,
+healthy_456.wav,Healthy,True,healthy_169.wav,False,,Skipped (Duplicate),,8558f0c3926f93240a4f8361f1185f8f60e10b43746c775170c4dff5e16bcd65,,
+healthy_457.wav,Healthy,True,healthy_170.wav,False,,Skipped (Duplicate),,df18b54f88784dae13f8b3ae9caa1bdb5249575db2c86592c3a0d3f42430f2b0,,
+healthy_458.wav,Healthy,True,healthy_171.wav,False,,Skipped (Duplicate),,554deb31f7d1051c66b1418e9931bdaeaf34c21af7f877fe2dc34af4c43008d0,,
+healthy_459.wav,Healthy,True,healthy_172.wav,False,,Skipped (Duplicate),,dfc6bb0b083791a3cfd7ecc5d36cc09b4e9657816859affc4f9aab73db5d78d2,,
+healthy_460.wav,Healthy,True,healthy_173.wav,False,,Skipped (Duplicate),,fe28fbdca90ad1ecb79a0b5209bd5a9d875467864c0f20ed7f071f031f33b7c0,,
+healthy_461.wav,Healthy,True,healthy_174.wav,False,,Skipped (Duplicate),,f0ad1e50a3b37cea9e83079199aa79d62de629400af4bddfbc7c6f62c04d05d7,,
+healthy_462.wav,Healthy,True,healthy_175.wav,False,,Skipped (Duplicate),,077b803d8c8d9364256ed6e58fbbb7bf47a9d62c94a41fa6bd80268e13f52ac5,,
+healthy_463.wav,Healthy,True,healthy_176.wav,False,,Skipped (Duplicate),,68b1fe69be272c09023026bd95aa5578423961a38f501ced563b9ead03257b6f,,
+healthy_464.wav,Healthy,True,healthy_177.wav,False,,Skipped (Duplicate),,f1edf62b12ccd566f840f010069b0418daf543ba4e1af012ba543c79f087d373,,
+healthy_465.wav,Healthy,True,healthy_178.wav,False,,Skipped (Duplicate),,afde7a7e8f4cce698eb2f963cbfd6d8741d7c85d64e68c2ae60d7c0ef78942c4,,
+healthy_466.wav,Healthy,True,healthy_179.wav,False,,Skipped (Duplicate),,a8a75da42938812058cb69e9a49735452980e780bb5247fb619810617f2aaf61,,
+healthy_467.wav,Healthy,True,healthy_180.wav,False,,Skipped (Duplicate),,9c0f2ca9ffb1f4d089a476f230c3279cfe6929c3a3b96460812b2f57fcdb5510,,
+healthy_468.wav,Healthy,True,healthy_181.wav,False,,Skipped (Duplicate),,d7b02bcff72249424c36c8a0c9413b63b1e0b6cc5b2677a98f81d3e3d6ceafe8,,
+healthy_469.wav,Healthy,True,healthy_182.wav,False,,Skipped (Duplicate),,15d03f7f033e5bc5199c200a0543f5858b831fedaf5faaa682859bea2e2dd04b,,
+healthy_470.wav,Healthy,True,healthy_183.wav,False,,Skipped (Duplicate),,985b8d1de8acfd403266ee9d193bb7e4b613c038407e3f9997d0361adc823213,,
+healthy_471.wav,Healthy,True,healthy_184.wav,False,,Skipped (Duplicate),,3c14ca675f193725ce0d0da1f18c7c79cf8291d9a05d098ef6425434a1e14342,,
+healthy_472.wav,Healthy,True,healthy_185.wav,False,,Skipped (Duplicate),,3002cc2f50c712b3be8847173e76466e9c5c72405d8d666aa10c93628c6e2d1c,,
+healthy_473.wav,Healthy,True,healthy_186.wav,False,,Skipped (Duplicate),,2e47d1ad6feb4b08870a0d71ec7a35e1d3aae8869a6541f07452c4ce7574daf8,,
+healthy_474.wav,Healthy,True,healthy_187.wav,False,,Skipped (Duplicate),,fdea8ffa88f21726d4e42f49eacd131f8e79a054223419e60853e764169ef362,,
+healthy_475.wav,Healthy,True,healthy_188.wav,False,,Skipped (Duplicate),,0e6827238ef0d4e5180f4c2ee2fea92d5b47cf15d5a1da7d5592bde09270a303,,
+healthy_476.wav,Healthy,True,healthy_189.wav,False,,Skipped (Duplicate),,fdf67ae30ffd4b31c7d9d83449d405cab1aff10531a9081e5b5983a77f61756c,,
+healthy_477.wav,Healthy,True,healthy_190.wav,False,,Skipped (Duplicate),,4e4cdda549ae6b70b4c0769bc202a7656273320b58da22ae7f59e90071e5929d,,
+healthy_478.wav,Healthy,True,healthy_191.wav,False,,Skipped (Duplicate),,5f84bdab7e3636c31b76c872f0f7e8017ce141e4cc415016c30dca35b2e20697,,
+healthy_479.wav,Healthy,True,healthy_192.wav,False,,Skipped (Duplicate),,2f64964e6806b72e14d37b4bf87ab090b21f5fd24c0766a47b84c443b588d03b,,
+healthy_480.wav,Healthy,True,healthy_193.wav,False,,Skipped (Duplicate),,efdc6b30800aa8469b0e478d26a22c80438de5099b0ead5b7cd61863c4b6ebdf,,
+healthy_481.wav,Healthy,True,healthy_194.wav,False,,Skipped (Duplicate),,e9a1bca96c11f47cd3a9a745c886a5f93b3f5a2caca9af3b5d957689138616b0,,
+healthy_482.wav,Healthy,True,healthy_195.wav,False,,Skipped (Duplicate),,f5b0f18f871dcde0366985687b1ca3d5c38469dfc0a9c9b8401db665c08dbe4c,,
+healthy_483.wav,Healthy,True,healthy_196.wav,False,,Skipped (Duplicate),,6f40bbc324ccb3f4a8d3f2890cf6d7344316334b98d1be45944e4dc40e5b957f,,
+healthy_484.wav,Healthy,True,healthy_197.wav,False,,Skipped (Duplicate),,5622a21822975a88e270531966e9cf8dd1d6e9bc61e5e4c4cd15cb5cf8e9a1ac,,
+healthy_485.wav,Healthy,True,healthy_198.wav,False,,Skipped (Duplicate),,d33c9190cead3fb60dd97c56b3f44eb1c09b48ac1fcf9149bfe2587dadd94f72,,
+healthy_486.wav,Healthy,True,healthy_199.wav,False,,Skipped (Duplicate),,6723a08d5ed24eaade95bcc16e681b131b5373cf511dee4061be674e244f1994,,
+healthy_487.wav,Healthy,True,healthy_200.wav,False,,Skipped (Duplicate),,8ea880d61de5f2931d0f36a31dfec6b20a17f82011b957d3bd125eda7b25902d,,
+healthy_488.wav,Healthy,True,healthy_201.wav,False,,Skipped (Duplicate),,85cdc1107ce4db600aec8fe3a03e03de0d4e8b3af63425cff0b288d8a31ed9f6,,
+healthy_489.wav,Healthy,True,healthy_202.wav,False,,Skipped (Duplicate),,e228fbddd1bf505a2aaa55599e256ab75341c6a89409521444b139d7fd38ac81,,
+healthy_490.wav,Healthy,True,healthy_203.wav,False,,Skipped (Duplicate),,0368fb3d81feca007d3391d8712434c364d8ba64329118a11b3dc7b064cd77d1,,
+healthy_491.wav,Healthy,True,healthy_204.wav,False,,Skipped (Duplicate),,cf71c6657f71e2148252a674754c9e46429ec05daadcb42cfb4146bcda3d38eb,,
+healthy_492.wav,Healthy,True,healthy_205.wav,False,,Skipped (Duplicate),,8c4e4fdd59736835e0d740ed8b762c115b237fab19150f099f6fc62db3cc4f0b,,
+healthy_493.wav,Healthy,True,healthy_206.wav,False,,Skipped (Duplicate),,057884b3225f07a06ae88e6a88cb4091aad792315ea9d9dcef96845c474131dd,,
+healthy_494.wav,Healthy,True,healthy_207.wav,False,,Skipped (Duplicate),,8d68610ff1b372d8d39047584eeadaf26f4cb99407e3719ab587259dedd53af6,,
+healthy_495.wav,Healthy,True,healthy_208.wav,False,,Skipped (Duplicate),,d44034644163deea4fc8a04406b5f9120a63af73a70391d6aa50938d7955a7fd,,
+healthy_496.wav,Healthy,True,healthy_209.wav,False,,Skipped (Duplicate),,b5f66584701538ee82f7de1589e4a9f0b5e3526a89046028665527a651e44a31,,
+healthy_497.wav,Healthy,True,healthy_210.wav,False,,Skipped (Duplicate),,4ec93f861b2e7c0aa1db7dca53fc39c46538d338dd152b1c48473cea70282ed2,,
+healthy_498.wav,Healthy,True,healthy_211.wav,False,,Skipped (Duplicate),,da8c1886b18c857549018b390e919636cefd0b69e2238e418275aefacce4c21a,,
+healthy_499.wav,Healthy,True,healthy_212.wav,False,,Skipped (Duplicate),,87c0ca0d864c7bcfdc600d588c4451f88f00d435c51ed35fe639f3bb2b808260,,
+healthy_500.wav,Healthy,True,healthy_213.wav,False,,Skipped (Duplicate),,566ae52b1af0f6510ad6652dd31fa52ef21799c32836d8bd920361687ed3a624,,
+healthy_501.wav,Healthy,True,healthy_214.wav,False,,Skipped (Duplicate),,89b73a73a0b3c30bc28c5d3700b5e51b6d49f39a453fce850052d9e268609aab,,
+healthy_502.wav,Healthy,True,healthy_215.wav,False,,Skipped (Duplicate),,1a51ea7be1b02a58b4c4bf43aa3edec3b9a525aceb6dc03c6afb49c352fc6342,,
+healthy_503.wav,Healthy,True,healthy_216.wav,False,,Skipped (Duplicate),,7a06b31097bc68f6a83d12166886b986aa710c23719f758598f6d20f7741c8d7,,
+healthy_504.wav,Healthy,True,healthy_217.wav,False,,Skipped (Duplicate),,2835c06cfcc64b4f5567cabcde7762690a00daeaf4ad9e9d87775ac666ebf795,,
+healthy_505.wav,Healthy,True,healthy_218.wav,False,,Skipped (Duplicate),,9612ff938549994cb2f85e78e2eb761e22efaf189d4aedd6b831d50d06817eea,,
+healthy_506.wav,Healthy,True,healthy_219.wav,False,,Skipped (Duplicate),,9f00eaa6c2f1bbd3e346aa9e0538fd00e6457dbddebab877f37bfea495b3a548,,
+healthy_507.wav,Healthy,True,healthy_220.wav,False,,Skipped (Duplicate),,60d5bf2d73fdaa5f0c3064ba26431790a60d8fabcc68395c52899e7d84d9efee,,
+healthy_508.wav,Healthy,True,healthy_221.wav,False,,Skipped (Duplicate),,9622945d1fe6fbba03906614eea1c72dd4f34534d7e6fb4fe25e97e6b1dd4204,,
+healthy_509.wav,Healthy,True,healthy_222.wav,False,,Skipped (Duplicate),,d698fb6b28e0a74070cc829c2a193f06c674ece0ed1ddb17b2fe5be7c7b14926,,
+healthy_510.wav,Healthy,True,healthy_223.wav,False,,Skipped (Duplicate),,3d512f06bd76587e359ae0b097c68a55cb611ce0ee2a133d3e771e4a050f182a,,
+healthy_511.wav,Healthy,True,healthy_224.wav,False,,Skipped (Duplicate),,3e1708d874517a3c30d8ab2e7c2da8ee98e98c3d53d959ac3997bc946c58753b,,
+healthy_512.wav,Healthy,True,healthy_225.wav,False,,Skipped (Duplicate),,bcf4332f0ad7b3e6a0d2b3fef76775b1fcbf645c74e9c88ddbf22ca1398f286b,,
+healthy_513.wav,Healthy,True,healthy_226.wav,False,,Skipped (Duplicate),,88ce91cb02a55950ef215db79572c3096cc7df29453528249bc7ae1f4a9cb9b1,,
+healthy_514.wav,Healthy,True,healthy_227.wav,False,,Skipped (Duplicate),,38e1b71d59862bb1225b3386c5880d9feeae6e8f2697b491fac5994765012b71,,
+healthy_515.wav,Healthy,True,healthy_228.wav,False,,Skipped (Duplicate),,8f9764aeb4be49821d34f163f4e4bc46609640017b96e8d1f7807c12133ea1a0,,
+healthy_516.wav,Healthy,True,healthy_229.wav,False,,Skipped (Duplicate),,edeedd04c5f1d242bab7c34d641b5fe5ab2940b959878993326dbf5259012a90,,
+healthy_517.wav,Healthy,True,healthy_230.wav,False,,Skipped (Duplicate),,274f255bf8f1cdaff4c9deda675246b1e935771a3775b786652bd6e3b177f3b8,,
+healthy_518.wav,Healthy,True,healthy_231.wav,False,,Skipped (Duplicate),,86a8152b7ed99a7707b020222156a98da349585f554577d4dd9667e3a2a856e0,,
+healthy_519.wav,Healthy,True,healthy_232.wav,False,,Skipped (Duplicate),,0c3be68b21f79a756b13372d6b0cea5fef73284d50e1f9b8012e1d7ac17b74f8,,
+healthy_520.wav,Healthy,True,healthy_233.wav,False,,Skipped (Duplicate),,aa130285bf3fc546a0f37ad878c1f88ab9a2c94c4086c40df4672c35090987ae,,
+healthy_521.wav,Healthy,True,healthy_234.wav,False,,Skipped (Duplicate),,4e67485f169554d06bc324ba67089560b21e4ba5273d749be37099d7e10c54a3,,
+healthy_522.wav,Healthy,True,healthy_235.wav,False,,Skipped (Duplicate),,259ebeca1f624d4a8023dccf5e5607bb12060ddb293bbfbd396f28a873dcfcc1,,
+healthy_523.wav,Healthy,True,healthy_236.wav,False,,Skipped (Duplicate),,ff30d28916ac8b29ee70e1b60993e8332d64bd22572a505074743a13a3c248e0,,
+healthy_524.wav,Healthy,True,healthy_237.wav,False,,Skipped (Duplicate),,40bb72651364c0a96f15705ff3986b96f54ecb41082afdd52327e1869f67f937,,
+healthy_525.wav,Healthy,True,healthy_238.wav,False,,Skipped (Duplicate),,cff1b27cf2ad2bd17f3b1c8b14448d215fb5829a95b605a4adea667e92e9d2c7,,
+healthy_526.wav,Healthy,True,healthy_239.wav,False,,Skipped (Duplicate),,00c3eeead3896a52a887fb7563c73edc9b4c64ca7e5f56d9769ca80a214d2fde,,
+healthy_527.wav,Healthy,True,healthy_240.wav,False,,Skipped (Duplicate),,e93ad7a4c1d3b49a4b4f0c07343686ef11ca18f23f0899a55ca0ee9174fa806b,,
+healthy_528.wav,Healthy,True,healthy_241.wav,False,,Skipped (Duplicate),,0a5ecf086f8ff70ade3be263e0fa0ab16bcb7eec18bd0760e9c84022bc33cc25,,
+healthy_529.wav,Healthy,True,healthy_242.wav,False,,Skipped (Duplicate),,e95bdfeab35dfc9f3a99db9bbc546439787e1a72d203c207b8899e8456c79f76,,
+healthy_530.wav,Healthy,True,healthy_243.wav,False,,Skipped (Duplicate),,bb4dcf9f6bd23378ff221006721ef9da5cc24b4593357ee4a4bb97be47c75959,,
+healthy_531.wav,Healthy,True,healthy_244.wav,False,,Skipped (Duplicate),,ecfeb4eeb2d145b055b95ae7ac10645f9a2bf7ffbf0c0905f4954402766a1333,,
+healthy_532.wav,Healthy,True,healthy_245.wav,False,,Skipped (Duplicate),,9d59c6eec2ca6d0dd0c919930e7930579d47440b59683b27ea0b92c92a617996,,
+healthy_533.wav,Healthy,True,healthy_246.wav,False,,Skipped (Duplicate),,5958818f19a58cdd5dd5dd3c71c78bb3ebde5d73b547d2009bc7056eff3ff7ea,,
+healthy_534.wav,Healthy,True,healthy_247.wav,False,,Skipped (Duplicate),,595dbfe0c6f0892869a003075f55a917be093b218a7bc02925f7f297298f6100,,
+healthy_535.wav,Healthy,True,healthy_248.wav,False,,Skipped (Duplicate),,7909e87bf1677073c8fae40b02d4db226c7e458ba242ad35ffdc9ba76d741a14,,
+healthy_536.wav,Healthy,True,healthy_249.wav,False,,Skipped (Duplicate),,9e7fd1e4907883b30f56b47f702b6b6e93901e9d2e1557ec4b47f18a27f3f4b4,,
+healthy_537.wav,Healthy,True,healthy_250.wav,False,,Skipped (Duplicate),,e486b2734db03e3d3d73322d38ba879864524aa52ed0eca7fd309a8f138c9acd,,
+healthy_538.wav,Healthy,True,healthy_251.wav,False,,Skipped (Duplicate),,0c6825226fdd091ccffbc2504644599f25d44983c3381ca17d60de8196a13b8f,,
+healthy_539.wav,Healthy,True,healthy_252.wav,False,,Skipped (Duplicate),,b2cb5fb112ab94ab5db0bc8f17f03510ac238f26cf57025db2064571976af063,,
+healthy_540.wav,Healthy,True,healthy_253.wav,False,,Skipped (Duplicate),,9c93ec9f1169404e3b26e86c4bbae50fb2b006c65d2272f5d8158c5ff7a02405,,
+healthy_541.wav,Healthy,True,healthy_254.wav,False,,Skipped (Duplicate),,4d3a25abe93eb2275a915f15fb072ace46c244eb9c0290ebf9c062edf1a54bcb,,
+healthy_542.wav,Healthy,True,healthy_255.wav,False,,Skipped (Duplicate),,4ed971ebea154d2df2be6bb725fa0ee71682ddc32fc3edbff7a0b8e1041d2d89,,
+healthy_543.wav,Healthy,True,healthy_256.wav,False,,Skipped (Duplicate),,bfe6a19a2856b2d9c4834a3e9dd50e5cfaddd14c027797851e4a93963530b292,,
+healthy_544.wav,Healthy,True,healthy_257.wav,False,,Skipped (Duplicate),,596497159c97e12252e24a6df0bc5ba040c63594ba98fee5c1c586c711280d49,,
+healthy_545.wav,Healthy,True,healthy_258.wav,False,,Skipped (Duplicate),,da920a39de9aab8a2d095a71481ae01feb758358a42f06a1eb429ea7fc31ed73,,
+healthy_546.wav,Healthy,True,healthy_259.wav,False,,Skipped (Duplicate),,d6feb20afaa745088d2e40378fb50aa83f14e5cce73e58af0ddcace25e5f3285,,
+healthy_547.wav,Healthy,True,healthy_260.wav,False,,Skipped (Duplicate),,40cfbf7fa3fc404619da45f996e5cb7c6b3b45a11faee1b68a826ed5cdf11a9a,,
+healthy_548.wav,Healthy,True,healthy_261.wav,False,,Skipped (Duplicate),,0c90c66a23c70b55a182d13ff15386d2719f77cae81746d6f74138809fbcdbde,,
+healthy_549.wav,Healthy,True,healthy_262.wav,False,,Skipped (Duplicate),,00490a37de21846154585e052355da05fdb6d47a1128702f4c4f578a678a9014,,
+healthy_550.wav,Healthy,True,healthy_263.wav,False,,Skipped (Duplicate),,f41ae4f493ac91750b105a47eced268a28338cc6c632b51c18c95aac2f9e7351,,
+healthy_551.wav,Healthy,True,healthy_264.wav,False,,Skipped (Duplicate),,a38740feb428550a9be25822778edac005af7bd485626781ff8959c1ed5c4447,,
+healthy_552.wav,Healthy,True,healthy_265.wav,False,,Skipped (Duplicate),,006fd379556acf15f738c8c277297feeb09cf37b362d8e91f71cb5c0c960479d,,
+healthy_553.wav,Healthy,True,healthy_266.wav,False,,Skipped (Duplicate),,479dde9eee23fa37fbd71835789004108f1a3d96c114b95e79c0c4c864b0bbef,,
+healthy_554.wav,Healthy,True,healthy_267.wav,False,,Skipped (Duplicate),,a9a901100dfdee32c6cb83097f7e6613d7a03cf28e7225eb7af97214ae4e6e6d,,
+healthy_555.wav,Healthy,True,healthy_268.wav,False,,Skipped (Duplicate),,e6607bb60bfa35eb93132405a82dae3e1f76d13c0cfa3c3390217ad7aee027e9,,
+healthy_556.wav,Healthy,True,healthy_269.wav,False,,Skipped (Duplicate),,f63ed89425ca25a1bbd1301197d08003b614588578ede598219d31be41831874,,
+healthy_557.wav,Healthy,True,healthy_270.wav,False,,Skipped (Duplicate),,ca2f29389cadd138ef6cb65067ddf285e780f1f26bd63c064f1fb2eb6834317f,,
+healthy_558.wav,Healthy,True,healthy_271.wav,False,,Skipped (Duplicate),,c6ff44f56a605c8558b77f3a0271e356e1442b1a6c39536ec1dbeeb9dd8be6a2,,
+healthy_559.wav,Healthy,True,healthy_272.wav,False,,Skipped (Duplicate),,b637060433447fb00990f6eab1e0797f56e740a915fcb4f074d77c11236fa8a8,,
+healthy_560.wav,Healthy,True,healthy_273.wav,False,,Skipped (Duplicate),,3fbd975acd8309a934364be7081681be1f06b04fa8295023144c6d40cbe636f5,,
+healthy_561.wav,Healthy,True,healthy_274.wav,False,,Skipped (Duplicate),,c8cfc05255b14718a132f9e8713ee34cd96ebaddc90a669ae10bf8e3ce602bed,,
+healthy_562.wav,Healthy,True,healthy_275.wav,False,,Skipped (Duplicate),,fd223dc5286f34320e2fbb3c731ba8a2237f7509dfbcef8d3b55d1296b5c27e1,,
+healthy_563.wav,Healthy,True,healthy_276.wav,False,,Skipped (Duplicate),,f05f9d9888b7d4d90b51e1a0ea2b3e398134dad3328cb169499effaedb704d0f,,
+healthy_564.wav,Healthy,True,healthy_277.wav,False,,Skipped (Duplicate),,1a1cc7f84ce923257a1dca989ce04f284d41c4ccdf88b1d7f4aa9b26f5bd4cc9,,
+healthy_565.wav,Healthy,True,healthy_278.wav,False,,Skipped (Duplicate),,92af6937316920ed1873caa5eda99b2fb972950072c380d7965c3d4775a002b4,,
+healthy_566.wav,Healthy,True,healthy_279.wav,False,,Skipped (Duplicate),,cc9ca9bb1f3b97ce0fec7ab9eb16bc01352dabbd238dbdfd4b9df803d3311e9e,,
+healthy_567.wav,Healthy,True,healthy_280.wav,False,,Skipped (Duplicate),,25361206a68c11c0e3079b199e328f19f093be9331a1cac2ac2f6dabd5278090,,
+healthy_568.wav,Healthy,True,healthy_281.wav,False,,Skipped (Duplicate),,d8d3633ea5cbe9fd50b5ea2ca8d439e03210e212fb264af05a3bbf4874cf35e1,,
+healthy_569.wav,Healthy,True,healthy_282.wav,False,,Skipped (Duplicate),,146b73badbe42e5d0e761003cb30bbe8a906f3b8bddc267bc98567d9c50e5011,,
+healthy_570.wav,Healthy,True,healthy_283.wav,False,,Skipped (Duplicate),,7507a0dc73244fd8659a97f8e30614828603491de96c8758770d54b68088000d,,
+healthy_571.wav,Healthy,True,healthy_284.wav,False,,Skipped (Duplicate),,08d85d00a700954c9f430cbe92c0e8452c1b8012db0687ff76c75f667bdc4b4c,,
+healthy_572.wav,Healthy,True,healthy_285.wav,False,,Skipped (Duplicate),,d7dfb113913053fd52997889b1cd576505f445f5fa8f071993b5fd79062323b2,,
+healthy_573.wav,Healthy,True,healthy_286.wav,False,,Skipped (Duplicate),,88305272d38eff21a2a020ae53767aeb62b83a732dd5314ff3ef9e135e172c5c,,
+parkinsons_000.wav,Parkinsons,False,,True,parkinsons_000.wav,Cleaned & Saved,,4612464415b75b74dbbe713beeced3d699151481ce9f514b4a569ef0173ffd96,5.4879,0.22338679432868958
+parkinsons_001.wav,Parkinsons,False,,True,parkinsons_001.wav,Cleaned & Saved,,1c02fecb1d07773287c7908ef7444401cd2484d39514a2089f46041461187223,5.4879,0.22342512011528015
+parkinsons_002.wav,Parkinsons,False,,True,parkinsons_002.wav,Cleaned & Saved,,a654fb993da5e313b0d537dba1dfda0a24bc696c9513c022d38148d7d438d2a1,5.4879,0.22339384257793427
+parkinsons_003.wav,Parkinsons,False,,True,parkinsons_003.wav,Cleaned & Saved,,90150b689b3b0ec96577c595e02ed1043e4e8a562a9b086bdae824eb3095817f,5.4879,0.16779547929763794
+parkinsons_004.wav,Parkinsons,False,,True,parkinsons_004.wav,Cleaned & Saved,,3eee015c65df49feeaa2583ce950bacc5bbdc1bd7af49ae745cf4395853ea6f6,5.4879,0.14209674298763275
+parkinsons_005.wav,Parkinsons,False,,True,parkinsons_005.wav,Cleaned & Saved,,f21fbb1ce639a2b816579c73e76d388c33a066d2edc02190b9f70c3981baa7af,5.4879,0.22339384257793427
+parkinsons_006.wav,Parkinsons,False,,True,parkinsons_006.wav,Cleaned & Saved,,dc9fc65c1741794679de7c824db87d34fc78c29232fae3ed6bb87b07d3ab56eb,4.989,0.17463581264019012
+parkinsons_007.wav,Parkinsons,False,,True,parkinsons_007.wav,Cleaned & Saved,,8572841deaf43a2a85ff59dd9e49a530f241533e96ab2b40d8be79ae50e0352b,3.0282,0.23327718675136566
+parkinsons_008.wav,Parkinsons,False,,True,parkinsons_008.wav,Cleaned & Saved,,7898744f7f93331c07a5e0ac2e65f7ef82aefee52ab25adea870569cdf1736d3,3.0282,0.2333049476146698
+parkinsons_009.wav,Parkinsons,False,,True,parkinsons_009.wav,Cleaned & Saved,,49d704de8452e02d325acc6b0c410e846f1b45846d2e7fb3d6af09090c006000,3.0282,0.2332775592803955
+parkinsons_010.wav,Parkinsons,False,,True,parkinsons_010.wav,Cleaned & Saved,,17e809a726e17b30799c46733eeb17f7881a0fd2cb92c632b229d1871a8ca235,3.0282,0.18053513765335083
+parkinsons_011.wav,Parkinsons,False,,True,parkinsons_011.wav,Cleaned & Saved,,06f7f260aed19f19dba09e0245027c6aea33d868a2f8c79d04a4441f26a034b3,3.0282,0.1796746850013733
+parkinsons_012.wav,Parkinsons,False,,True,parkinsons_012.wav,Cleaned & Saved,,ac840304b9d0a7d83eefc570024e6340850ec19debabaa01cb307f8d07e339b3,3.0282,0.2332775592803955
+parkinsons_013.wav,Parkinsons,False,,True,parkinsons_013.wav,Cleaned & Saved,,095f3acbb1452d1bf0fd09b43cbffd420d83d383d321512fce51cc66ae286cfe,2.753,0.18938155472278595
+parkinsons_014.wav,Parkinsons,False,,True,parkinsons_014.wav,Cleaned & Saved,,ff6cc7a982e88dd133916659f8a313649198d68e3fae34f6f7eef7adc4d8940d,1.7101,0.16482804715633392
+parkinsons_015.wav,Parkinsons,False,,True,parkinsons_015.wav,Cleaned & Saved,,9eb8ecb11a228273eb8d6823ea869ed43d5f4e804060b3990455bd1457b53545,1.7101,0.1657060831785202
+parkinsons_016.wav,Parkinsons,False,,True,parkinsons_016.wav,Cleaned & Saved,,0ed575d4217c5ad1c5057865c6cf73ea00aa9e744d1e1e527bfc99b4cc12ed4d,1.7101,0.16482801735401154
+parkinsons_017.wav,Parkinsons,False,,True,parkinsons_017.wav,Cleaned & Saved,,a0297ae2792cdac687761429c6832c786a57f979355c29e8f65d484d202c1134,1.7101,0.1460685133934021
+parkinsons_018.wav,Parkinsons,False,,True,parkinsons_018.wav,Cleaned & Saved,,1b1d240a04507f05d26e45b023d07c4b0ef360ad1eff845ff3777a6f17a9ebbc,1.7101,0.12768325209617615
+parkinsons_019.wav,Parkinsons,False,,True,parkinsons_019.wav,Cleaned & Saved,,778577a7a487b0105874e0c962ec3104c277767c096f44d05db4fb124f2a79e1,1.7101,0.16482801735401154
+parkinsons_020.wav,Parkinsons,False,,True,parkinsons_020.wav,Cleaned & Saved,,447a2c9d4bb970a6c90c62a3885e18e1d59b917ebd1ebfe1bc74ee04673ca018,1.5546,0.1527750939130783
+parkinsons_021.wav,Parkinsons,False,,True,parkinsons_021.wav,Cleaned & Saved,,ce53c3446017ce49a0f84ef26ff2c7570d3d742da9a55e9f215e75f56b3ec95f,5.4841,0.48340484499931335
+parkinsons_022.wav,Parkinsons,False,,True,parkinsons_022.wav,Cleaned & Saved,,650cb653d9021f26594e319d4103a863bfb7992419db586d05ae57a5b52810b6,5.4841,0.4831797480583191
+parkinsons_023.wav,Parkinsons,False,,True,parkinsons_023.wav,Cleaned & Saved,,ab03e7e3769443722e4ccde0172515a3f7eaed1d4db471631bd1c6e740d6a670,5.4841,0.4834204614162445
+parkinsons_024.wav,Parkinsons,False,,True,parkinsons_024.wav,Cleaned & Saved,,7e2349b81dbdfcf7242b27568d7f14c91c247dbf670985ff8398a8f92196f43d,5.4841,0.3450535237789154
+parkinsons_025.wav,Parkinsons,False,,True,parkinsons_025.wav,Cleaned & Saved,,9ec6b3643557d6af9c64a549877629cd2fe848f1386d6ee198fc2d971e70f4e6,5.4841,0.32586732506752014
+parkinsons_026.wav,Parkinsons,False,,True,parkinsons_026.wav,Cleaned & Saved,,1e5545947abd424298958fd15ea4a5a6a97b004753a41b1987f6728b75d36778,5.4841,0.4834204614162445
+parkinsons_027.wav,Parkinsons,False,,True,parkinsons_027.wav,Cleaned & Saved,,298a7af2654095aff4df1549d4699f178ac8fbc270be65c5841912959751bb69,4.9856,0.32956454157829285
+parkinsons_028.wav,Parkinsons,False,,True,parkinsons_028.wav,Cleaned & Saved,,562175e5c6866c47f2a2f605d05546e77b3bfae9b21efca6e0ae3deeac8cee34,3.6824,0.36003366112709045
+parkinsons_029.wav,Parkinsons,False,,True,parkinsons_029.wav,Cleaned & Saved,,7667829d9fed8e985d04dc259f0e3fc3cc08c4daf47809c9f338a43c758dfda6,3.6824,0.35989099740982056
+parkinsons_030.wav,Parkinsons,False,,True,parkinsons_030.wav,Cleaned & Saved,,b0739290eefbf8005ae5788fb98e6a5ee7f26fa5c763040b153715f887913469,3.6824,0.36003366112709045
+parkinsons_031.wav,Parkinsons,False,,True,parkinsons_031.wav,Cleaned & Saved,,de190b546a5284931fe11ff0a1b63c3a3729155e9d4aba8f38e4c8ef8dc8b34e,3.6824,0.2790820300579071
+parkinsons_032.wav,Parkinsons,False,,True,parkinsons_032.wav,Cleaned & Saved,,67de632db4f31122c80d47ad498c6045ad3998a81f41dde10c34bf8983f5b5d4,3.6824,0.30546629428863525
+parkinsons_033.wav,Parkinsons,False,,True,parkinsons_033.wav,Cleaned & Saved,,b6491dc0e4ba45d0f75459aa3d61aa8dd7ed6499b8320980fe56723ee231d4aa,3.6824,0.36003366112709045
+parkinsons_034.wav,Parkinsons,False,,True,parkinsons_034.wav,Cleaned & Saved,,66d8e269e3a7c35d3095836af984d2f9880d998560f1011d82e82bd511ab9607,3.3476,0.28879210352897644
+parkinsons_035.wav,Parkinsons,False,,True,parkinsons_035.wav,Cleaned & Saved,,2b897edf3a26cf682dd490e97da0907de28b7bfe87e7460bbe17780fd77771bc,4.7641,0.5026650428771973
+parkinsons_036.wav,Parkinsons,False,,True,parkinsons_036.wav,Cleaned & Saved,,d36f60cd776f6b67dbb5e18e5703f725a81f17789d1b648efb621bf9ae233297,4.7641,0.5024349689483643
+parkinsons_037.wav,Parkinsons,False,,True,parkinsons_037.wav,Cleaned & Saved,,7e650cb98cfee99a54f5becdb033a1dd5538ae3bf8363382cd9a61113283f2a4,4.7641,0.5026652216911316
+parkinsons_038.wav,Parkinsons,False,,True,parkinsons_038.wav,Cleaned & Saved,,f74a737099f40b03433f28795138d124155b3fa8fb7b3a8b42b764ce76088c0d,4.7641,0.36252522468566895
+parkinsons_039.wav,Parkinsons,False,,True,parkinsons_039.wav,Cleaned & Saved,,d15331d9e48c801f5f4e94e7878094a7020bdc2e6a970c8e2d7baba2b6b9c83a,4.7641,0.34142106771469116
+parkinsons_040.wav,Parkinsons,False,,True,parkinsons_040.wav,Cleaned & Saved,,00743c428b9c62c4ce9be905a297850292aabd29c6a3c5acf0b944bf9fdd9200,4.7641,0.5026652216911316
+parkinsons_041.wav,Parkinsons,False,,True,parkinsons_041.wav,Cleaned & Saved,,f92f822fb63320dfad91c2685a1573992ef34ca782000126bae721fb1b98d00c,4.331,0.3815138041973114
+parkinsons_042.wav,Parkinsons,False,,True,parkinsons_042.wav,Cleaned & Saved,,35eb517dde1effbdd3c8d376ba01979e42e219a186b251ffbe3fda5f1461daf3,4.0076,0.3797995150089264
+parkinsons_043.wav,Parkinsons,False,,True,parkinsons_043.wav,Cleaned & Saved,,643ffd95ce3aeabe8762e5dbe1dab9950618085a9937982c8433729a0aa8e0f4,4.0076,0.37980490922927856
+parkinsons_044.wav,Parkinsons,False,,True,parkinsons_044.wav,Cleaned & Saved,,448fb8c5985fc4b98e94d55fc766a9022e2a79b9aceb21b8f2a0daac4dedd3d9,4.0076,0.37981119751930237
+parkinsons_045.wav,Parkinsons,False,,True,parkinsons_045.wav,Cleaned & Saved,,3aba097982d996d8de210c29ffce578ea3bbea1692f151083205f0e47d032c30,4.0076,0.2664755582809448
+parkinsons_046.wav,Parkinsons,False,,True,parkinsons_046.wav,Cleaned & Saved,,bc3785fec2a777ae1956b78fe7db84b69d6378c89550e9eddec7c939f5e91bf2,4.0076,0.26186347007751465
+parkinsons_047.wav,Parkinsons,False,,True,parkinsons_047.wav,Cleaned & Saved,,492adbf0a107885f20cea682735a49e2d3483ae17a0d0fa14566b7df6671196e,4.0076,0.37981119751930237
+parkinsons_048.wav,Parkinsons,False,,True,parkinsons_048.wav,Cleaned & Saved,,158c748366612620396cff2d2dff6fba57b40650c97215c56f152df68560a865,3.6433,0.26843172311782837
+parkinsons_049.wav,Parkinsons,False,,True,parkinsons_049.wav,Cleaned & Saved,,d4266284ad90657b468f68ec73d66b22a99c594e776607931e8f1b66a3b464ec,3.5688,0.22487792372703552
+parkinsons_050.wav,Parkinsons,False,,True,parkinsons_050.wav,Cleaned & Saved,,0fd0f040e4e847a96693be60f62de34f1ddf77e0127cd68d6c3c1a1f96065258,3.5688,0.22491323947906494
+parkinsons_051.wav,Parkinsons,False,,True,parkinsons_051.wav,Cleaned & Saved,,b1c41e3ab358e500d88641115714564367456cf8d6b520ec12e82456e96cb7fb,3.5688,0.22487786412239075
+parkinsons_052.wav,Parkinsons,False,,True,parkinsons_052.wav,Cleaned & Saved,,63123bfd0bc35e408544b166a5f046343eaa21a94c651d8d70e7f7a09cfe71c8,3.5688,0.16684278845787048
+parkinsons_053.wav,Parkinsons,False,,True,parkinsons_053.wav,Cleaned & Saved,,9db61aa31f2ef9a49d048f1ed737b4bdef7500242032485e211f28135f853cec,3.5688,0.16272220015525818
+parkinsons_054.wav,Parkinsons,False,,True,parkinsons_054.wav,Cleaned & Saved,,cebdbfa6c3ab2cb54c1bfe408bc5b3da4baa6d8949c61747378dbf6b6b55f0db,3.5688,0.22487786412239075
+parkinsons_055.wav,Parkinsons,False,,True,parkinsons_055.wav,Cleaned & Saved,,bb9e1c9cab11e4285c8df63630b446c4404bb3b33220cb682310515b7e172834,3.2444,0.16934622824192047
+parkinsons_056.wav,Parkinsons,False,,True,parkinsons_056.wav,Cleaned & Saved,,67a0e868b0b7e7b5bfa6521bcd544072ebc4acbf7eb6494ff636a4f7b629de53,2.2225,0.22646187245845795
+parkinsons_057.wav,Parkinsons,False,,True,parkinsons_057.wav,Cleaned & Saved,,89f3b5255fdb1a2a6ce580fd7589e0a8bccfcf58cf7c0b85f13b97a844cf0147,2.2225,0.22661487758159637
+parkinsons_058.wav,Parkinsons,False,,True,parkinsons_058.wav,Cleaned & Saved,,42707769ad38306bb4b63108383e5a162ee172082e8b0f0c515a2e63ccbab2cf,2.2225,0.22646889090538025
+parkinsons_059.wav,Parkinsons,False,,True,parkinsons_059.wav,Cleaned & Saved,,55c717553fc443cb4b91d862a572eb36f9d8557499b542f4179955fb663ef3b4,2.2225,0.1869530975818634
+parkinsons_060.wav,Parkinsons,False,,True,parkinsons_060.wav,Cleaned & Saved,,232f3ff8be79ccd3bd013017e081bc58f5a767685f8f123dec8fe3ab7f3cbb07,2.2225,0.1731112152338028
+parkinsons_061.wav,Parkinsons,False,,True,parkinsons_061.wav,Cleaned & Saved,,6ce596678b5f0cf9a89d7b628ddbf4f6197538f8282e55a0994d211a6cd7721c,2.2225,0.22646889090538025
+parkinsons_062.wav,Parkinsons,False,,True,parkinsons_062.wav,Cleaned & Saved,,ba5a368099a3319f9e026846196abd482dac4f6689688f6a254e4bffa6706af5,2.0205,0.183747798204422
+parkinsons_063.wav,Parkinsons,False,,True,parkinsons_063.wav,Cleaned & Saved,,e11f1d68deb1e1c277a97aa2587fb182836b0d4eb7ea1c1024fb44d419fe88f0,6.3258,0.4089735746383667
+parkinsons_064.wav,Parkinsons,False,,True,parkinsons_064.wav,Cleaned & Saved,,49a6064506ee1af8d75ad225511a9af1e479edade32813c3ad614690301aa20c,6.3258,0.4090045988559723
+parkinsons_065.wav,Parkinsons,False,,True,parkinsons_065.wav,Cleaned & Saved,,111c8c3aaa6e37c29ce6be3cb626a111fe2b3f030ec0bdbb0b192c84dc13a49b,6.3258,0.40898576378822327
+parkinsons_066.wav,Parkinsons,False,,True,parkinsons_066.wav,Cleaned & Saved,,1c8314ab0e0d2dfdb1bbe3b361754afd5d75a7463e5e00a223210f4344169160,6.3258,0.2962692975997925
+parkinsons_067.wav,Parkinsons,False,,True,parkinsons_067.wav,Cleaned & Saved,,27c179bfdd5ad4fdd8479834291fc6124344423e552eb5222f19fba5cafc0b07,6.3258,0.2647227644920349
+parkinsons_068.wav,Parkinsons,False,,True,parkinsons_068.wav,Cleaned & Saved,,f7b1dda1a9ef49b3d57b276c93f332ef6115c3fc9c30a9a0a10360a129991eb8,6.3258,0.40898579359054565
+parkinsons_069.wav,Parkinsons,False,,True,parkinsons_069.wav,Cleaned & Saved,,b4a32d4d1b2a4f9a4532bc34f3027e91470d1fa7cffe1e3dcd6249c8e93b2ae6,5.7506,0.2972691059112549
+parkinsons_070.wav,Parkinsons,False,,True,parkinsons_070.wav,Cleaned & Saved,,5bf1f8cabf12566c7f510bde97e0392ce8236cae19b563cd05bb86d4d3b21db8,5.1315,0.18909627199172974
+parkinsons_071.wav,Parkinsons,False,,True,parkinsons_071.wav,Cleaned & Saved,,56678e4dbff689fc2fcc6e3be6feb3091d262cf3839fdac6267a12b86d0d011e,5.1315,0.1892053782939911
+parkinsons_072.wav,Parkinsons,False,,True,parkinsons_072.wav,Cleaned & Saved,,9bdaa4a85086be1f8f12777ddc99415faa7f20821f673a4e1da698004f59582a,5.1315,0.18910199403762817
+parkinsons_073.wav,Parkinsons,False,,True,parkinsons_073.wav,Cleaned & Saved,,15f094a0cf43bcde7ed26ee87770419ebb7ac26f4f3c8dc465e7f770a9440c03,5.1315,0.1446492224931717
+parkinsons_074.wav,Parkinsons,False,,True,parkinsons_074.wav,Cleaned & Saved,,af76886fa658a401d58a166bb928ba195848c7d4f19df18ba5ed5cc2e09b13d4,5.1315,0.14394643902778625
+parkinsons_075.wav,Parkinsons,False,,True,parkinsons_075.wav,Cleaned & Saved,,c38116dfce8c41e74d1bd463c66e990eb885f30b30b7b3660abdb7c4f6e90636,5.1315,0.18910200893878937
+parkinsons_076.wav,Parkinsons,False,,True,parkinsons_076.wav,Cleaned & Saved,,bc44e2154d6596f16aa2af14f7c0fa2bee9425dde3516bdc3b88be2a575ad2a9,4.665,0.14855656027793884
+parkinsons_077.wav,Parkinsons,False,,True,parkinsons_077.wav,Cleaned & Saved,,1e0ea9580048f257b0f7555f886fe66cd6c440faaee0b2acd0902beb306fa7e6,2.2658,0.24068473279476166
+parkinsons_078.wav,Parkinsons,False,,True,parkinsons_078.wav,Cleaned & Saved,,1320262b1418ad1f061d569b029afd2be2540d7bd9b71b9bb5b5f0bb041e61cf,2.2658,0.24071772396564484
+parkinsons_079.wav,Parkinsons,False,,True,parkinsons_079.wav,Cleaned & Saved,,98d835955a05fe5f91ac4fb8dd09149edb4c93c40dfb410da23831d91f13a9e1,2.2658,0.24068476259708405
+parkinsons_080.wav,Parkinsons,False,,True,parkinsons_080.wav,Cleaned & Saved,,37e3a3282b5b1a36eab6965cc91e800d8f105ae677cb3d447a5ed90c6eab8219,2.2658,0.16854804754257202
+parkinsons_081.wav,Parkinsons,False,,True,parkinsons_081.wav,Cleaned & Saved,,c2632dfdd235694ea016f680412779fb75cb6a02e21ff43c1524b777c9531853,2.2658,0.18570324778556824
+parkinsons_082.wav,Parkinsons,False,,True,parkinsons_082.wav,Cleaned & Saved,,9bdb717c5e4becf836e36cad32391b7fbab40cdd5133b0c56bbed49021d59c00,2.2658,0.24068476259708405
+parkinsons_083.wav,Parkinsons,False,,True,parkinsons_083.wav,Cleaned & Saved,,2ff62aa8e80f8bb6e424343ecb9935ccb47abe36d2d27e3010d437ee6ab063b5,2.0598,0.1918981969356537
+parkinsons_084.wav,Parkinsons,False,,True,parkinsons_084.wav,Cleaned & Saved,,195d73f8e2c94ecde0f391ba652373e7dbd0cf7e746f73d1852c2a19b20f54df,3.3462,0.19578585028648376
+parkinsons_085.wav,Parkinsons,False,,True,parkinsons_085.wav,Cleaned & Saved,,732726ceaf4e28922b9a99f9ca6385f948c372e0f17902656aaf35f88754cf4d,3.3462,0.19587725400924683
+parkinsons_086.wav,Parkinsons,False,,True,parkinsons_086.wav,Cleaned & Saved,,089158a634ab38e38669d42d86d4bd59e28d62bfa2ccc57ed59d54478e21e3a3,3.3462,0.19579191505908966
+parkinsons_087.wav,Parkinsons,False,,True,parkinsons_087.wav,Cleaned & Saved,,cbf421488d94645af558544c61ff57f755aca8300f6ebf55651f8e416a03b6ba,3.3462,0.16010203957557678
+parkinsons_088.wav,Parkinsons,False,,True,parkinsons_088.wav,Cleaned & Saved,,9559c7b830b4c4b92dce68050b842cb65d9c736514d00ee99a5b44fb5c4b2221,3.3462,0.1486465036869049
+parkinsons_089.wav,Parkinsons,False,,True,parkinsons_089.wav,Cleaned & Saved,,13f985c8721da7c93aaeb7f0a4f54364c91f39b91c4edf9eb5e3a55efa3da825,3.3462,0.19579192996025085
+parkinsons_090.wav,Parkinsons,False,,True,parkinsons_090.wav,Cleaned & Saved,,d3b6add9b11dd8d808866368efe72414a7827e8362827ba523a353582ccecb26,3.042,0.1640269160270691
+parkinsons_091.wav,Parkinsons,False,,True,parkinsons_091.wav,Cleaned & Saved,,cf772faca65f03466f9806afdd3145c90aa91b7a0a3114d0afb037a082e938b9,2.4361,0.15212684869766235
+parkinsons_092.wav,Parkinsons,False,,True,parkinsons_092.wav,Cleaned & Saved,,b5ef62c78bcb696359e4af7cf2e0ce2a02b7756ed446294e86ebe34f3c96b07e,2.4361,0.15218867361545563
+parkinsons_093.wav,Parkinsons,False,,True,parkinsons_093.wav,Cleaned & Saved,,c52879280ccc033af8c4671df2b2f1aefb88c760e6a96c7336233d20ccf6aa1e,2.4361,0.1521313190460205
+parkinsons_094.wav,Parkinsons,False,,True,parkinsons_094.wav,Cleaned & Saved,,0cff1c01110be49368a92080164eff3b7e954155f15bcb6feee25ce29821da98,2.4361,0.12796249985694885
+parkinsons_095.wav,Parkinsons,False,,True,parkinsons_095.wav,Cleaned & Saved,,377eb9099367a4412e3f0c30803450a1eac91be3d18c5c68cfa77cda6b486a9e,2.4361,0.11360887438058853
+parkinsons_096.wav,Parkinsons,False,,True,parkinsons_096.wav,Cleaned & Saved,,75b69a0e718bb7160fa21c4b0ade23ad76a50f7321bb88f2d1ebfd1113d65b61,2.4361,0.1521313190460205
+parkinsons_097.wav,Parkinsons,False,,True,parkinsons_097.wav,Cleaned & Saved,,03795230d50feae0e845e21c86b18cc08661d06b2d46f8749a669e4a387296c3,2.2146,0.13183726370334625
+parkinsons_098.wav,Parkinsons,False,,True,parkinsons_098.wav,Cleaned & Saved,,bc56e4f648d9ba1821991d5d9d5e845457173bc472e4cdd42a89504224c65134,2.0827,0.21136276423931122
+parkinsons_099.wav,Parkinsons,False,,True,parkinsons_099.wav,Cleaned & Saved,,147a542a1fa5e3acd4ec9c2f04d4a927aee43b4763c9755342333dcbf5448124,2.0827,0.21140672266483307
+parkinsons_100.wav,Parkinsons,False,,True,parkinsons_100.wav,Cleaned & Saved,,7833446a42ae399d69c3e96eb47dc00a435fade42cacc08a9fec1723447f3504,2.0827,0.21136939525604248
+parkinsons_101.wav,Parkinsons,False,,True,parkinsons_101.wav,Cleaned & Saved,,57c4d487be1a43e89bfdebb1560183c998f041790188e08a72a8235ad3de7755,2.0827,0.1728702187538147
+parkinsons_102.wav,Parkinsons,False,,True,parkinsons_102.wav,Cleaned & Saved,,f808a6106b00d1dbb99254038a6fdb87f646a1113d1664e95cb1b9d0ca77a1a7,2.0827,0.15944194793701172
+parkinsons_103.wav,Parkinsons,False,,True,parkinsons_103.wav,Cleaned & Saved,,b56687431ead6b8b224b8dfd63656b5da91ab6db9adbf4164994cf22a17a2c2e,2.0827,0.21136939525604248
+parkinsons_104.wav,Parkinsons,False,,True,parkinsons_104.wav,Cleaned & Saved,,28a9946ea666e522ff60cd1de9aed9a9e0cbaaa4e67db06fa97b10b98443c08d,1.8934,0.1735641211271286
+parkinsons_105.wav,Parkinsons,False,,True,parkinsons_105.wav,Cleaned & Saved,,41c7e20c9c9e0a54fe0bb10103432688873e82b3b5147ff2109e3d778d5936c9,3.6914,0.2667100727558136
+parkinsons_106.wav,Parkinsons,False,,True,parkinsons_106.wav,Cleaned & Saved,,c255e44f2266a3fda7434b94f56525a18de30123cb2a19676016704649f8939c,3.6914,0.26673924922943115
+parkinsons_107.wav,Parkinsons,False,,True,parkinsons_107.wav,Cleaned & Saved,,4a17a6a31ab80ba13a034ff536cd10a83e97b40f4d78047c29ec742967b9e327,3.6914,0.26671040058135986
+parkinsons_108.wav,Parkinsons,False,,True,parkinsons_108.wav,Cleaned & Saved,,3f1cd2109c12e4337aa95b18628e7a74c8d41b2663d04e4244c669e25558d8ba,3.6914,0.1839815378189087
+parkinsons_109.wav,Parkinsons,False,,True,parkinsons_109.wav,Cleaned & Saved,,ddfb2ebc442551b7326a2ddfd7a30c6cf4ef36629b05ac49d09c63f1e4fef877,3.6914,0.19799959659576416
+parkinsons_110.wav,Parkinsons,False,,True,parkinsons_110.wav,Cleaned & Saved,,532049283eb22848d68ea9c43d22314c90ce78c46d5fb8c7a3826eab3dbb15cc,3.6914,0.26671040058135986
+parkinsons_111.wav,Parkinsons,False,,True,parkinsons_111.wav,Cleaned & Saved,,b545086ad1d586a49dbc2b8071111d3c8d05fb0178b1c8372a148ba5078465ef,3.3558,0.21067999303340912
+parkinsons_112.wav,Parkinsons,False,,True,parkinsons_112.wav,Cleaned & Saved,,21203abfbd4da663a8b37a7fe45437a0ffd5d9037e9b937fa604ac5666ba2e36,2.7229,0.23778963088989258
+parkinsons_113.wav,Parkinsons,False,,True,parkinsons_113.wav,Cleaned & Saved,,34530ab9a7a4e110d5746781b74547c4951316f8934578494f2ced62da7d3198,2.7229,0.23780404031276703
+parkinsons_114.wav,Parkinsons,False,,True,parkinsons_114.wav,Cleaned & Saved,,70cfbc96890da75d14067aca7ffed8f34ad14d0f23b5172ffd9e8af46324edea,2.7229,0.2377966344356537
+parkinsons_115.wav,Parkinsons,False,,True,parkinsons_115.wav,Cleaned & Saved,,44720a6a36548555a19fd0a34784c79611356c06a130dee2cc27df41810d73d9,2.7229,0.16484569013118744
+parkinsons_116.wav,Parkinsons,False,,True,parkinsons_116.wav,Cleaned & Saved,,c4dd025be150a700e8465922d585e913879dcd06d39ff9e8cfa4d0efc8da15c1,2.7229,0.17509488761425018
+parkinsons_117.wav,Parkinsons,False,,True,parkinsons_117.wav,Cleaned & Saved,,d0881f18f7f7840d169ffabf33a691f29d74fbce0b11c8b709b574e44b5fe7a9,2.7229,0.23779664933681488
+parkinsons_118.wav,Parkinsons,False,,True,parkinsons_118.wav,Cleaned & Saved,,19b36290d7db23e2810a95a1181752f9d725cfd1bd1d16a450ef6f1d32c3be1b,2.4754,0.17981839179992676
+parkinsons_119.wav,Parkinsons,False,,True,parkinsons_119.wav,Cleaned & Saved,,8a1681ec043453c859991989475189b33868403f1f6674f1822db04d3146aefa,3.3632,0.19055619835853577
+parkinsons_120.wav,Parkinsons,False,,True,parkinsons_120.wav,Cleaned & Saved,,ff6b8cade1c7d6f3a1b0a6a01c48c9cabf323417c411e6764738802985918337,3.3632,0.19060207903385162
+parkinsons_121.wav,Parkinsons,False,,True,parkinsons_121.wav,Cleaned & Saved,,beeb2880048b571f65392ba8e670f5838e4c51e6b31212b2c3048812b15de126,3.3632,0.19056174159049988
+parkinsons_122.wav,Parkinsons,False,,True,parkinsons_122.wav,Cleaned & Saved,,88c2efd3d35ae0193e541969d30cf42e81ab346d086c1ba69b53923dc1f12d45,3.3632,0.13926741480827332
+parkinsons_123.wav,Parkinsons,False,,True,parkinsons_123.wav,Cleaned & Saved,,028862cf965773965cb3a2cf37c0619048d7f785dd2ab2433e23ba98b4545c68,3.3632,0.13794705271720886
+parkinsons_124.wav,Parkinsons,False,,True,parkinsons_124.wav,Cleaned & Saved,,30df1a3994a1be52a25204cdeec94be2c2536c63e72e4f3caaff0ad2ef17e7fb,3.3632,0.19056174159049988
+parkinsons_125.wav,Parkinsons,False,,True,parkinsons_125.wav,Cleaned & Saved,,7e77e1c82ca5b776993f92f3cb4ebebfa0487b8de25ed7acb6a23cc602337816,3.0575,0.14479297399520874
+parkinsons_126.wav,Parkinsons,False,,True,parkinsons_126.wav,Cleaned & Saved,,7a42b2644e9bbd5da21503a05d33e60880583d3daf182da8e3ddc1843ed426ff,3.0139,0.23704293370246887
+parkinsons_127.wav,Parkinsons,False,,True,parkinsons_127.wav,Cleaned & Saved,,f6f79ded808a14ce8b849de9e048b5f2d0307d03e8a32ae6fbb9b196e5775ba9,3.0139,0.23712266981601715
+parkinsons_128.wav,Parkinsons,False,,True,parkinsons_128.wav,Cleaned & Saved,,5e846a443b5b6081600466b7b8a8c0f1426b962b1d6e9a5180664cfbd534bb83,3.0139,0.23704305291175842
+parkinsons_129.wav,Parkinsons,False,,True,parkinsons_129.wav,Cleaned & Saved,,a39a9aebf8757c9bc65ba47d167d73e84e52e065428633441b50c58966b412f7,3.0139,0.16059985756874084
+parkinsons_130.wav,Parkinsons,False,,True,parkinsons_130.wav,Cleaned & Saved,,051f167f5462d09141ad70ad91e166022aa5719ab0553ede4615cdb7c03cc7ea,3.0139,0.16505585610866547
+parkinsons_131.wav,Parkinsons,False,,True,parkinsons_131.wav,Cleaned & Saved,,adfb81c68d89a05bd80348a030140006c5f6b3f0ad7988341f774902a2f8d582,3.0139,0.23704306781291962
+parkinsons_132.wav,Parkinsons,False,,True,parkinsons_132.wav,Cleaned & Saved,,adbf2969ae94152f14f1b4f550e3a3685f8a51650e6b3a77567d88fc36aeced3,2.7399,0.18487882614135742
+parkinsons_133.wav,Parkinsons,False,,True,parkinsons_133.wav,Cleaned & Saved,,17855fe88fc885f57c76d013fd4c28f84fa57e50b6455e16321af0450aa9e6ed,3.1019,0.23708899319171906
+parkinsons_134.wav,Parkinsons,False,,True,parkinsons_134.wav,Cleaned & Saved,,c0e403699549eaf94c1c4d5da1f638f03ad23488798e47184a54c3d5796a7ca3,3.1019,0.23714375495910645
+parkinsons_135.wav,Parkinsons,False,,True,parkinsons_135.wav,Cleaned & Saved,,b1efd913b79c627e6d36eeaff5e21bd9da23cf5a627de52980e92bca8e047808,3.1019,0.23708894848823547
+parkinsons_136.wav,Parkinsons,False,,True,parkinsons_136.wav,Cleaned & Saved,,5785a5a63efb8122b2d42be74cc6faff5aeb1df8968d6d7a5b92ca8db8947ca4,3.1019,0.2048945128917694
+parkinsons_137.wav,Parkinsons,False,,True,parkinsons_137.wav,Cleaned & Saved,,9335f3045b64af4679684e02926ca075e9d132c0d5b1a7e40c574868e36e096a,3.1019,0.2199636995792389
+parkinsons_138.wav,Parkinsons,False,,True,parkinsons_138.wav,Cleaned & Saved,,48c227475b5b8e5841d16ec0e98d52ae463b64d458e16295c2a2378203efb0ee,2.9739,0.24211719632148743
+parkinsons_139.wav,Parkinsons,False,,True,parkinsons_139.wav,Cleaned & Saved,,1a22fc7be7f4e20a726b46748590f0dcdc7ad560e95702416f218aecb36c0392,2.8199,0.14867077767848969
+parkinsons_140.wav,Parkinsons,False,,True,parkinsons_140.wav,Cleaned & Saved,,c3f93d0f4f46811c8a65e5b9590426f929e98ce9f7ae13d55829117da0d85619,3.9487,0.24087321758270264
+parkinsons_141.wav,Parkinsons,False,,True,parkinsons_141.wav,Cleaned & Saved,,559de1db1bdd71c674a3d49eec5c21af0a1c008d7334103701618735ff0fc356,3.9487,0.24091017246246338
+parkinsons_142.wav,Parkinsons,False,,True,parkinsons_142.wav,Cleaned & Saved,,28efdc3121c578a285cb37966042b1a7df131f7003dd2646143912386cadff07,3.9487,0.24087323248386383
+parkinsons_143.wav,Parkinsons,False,,True,parkinsons_143.wav,Cleaned & Saved,,c7eb97df467372dc6757bac5a327482a2b5ef2f137ebd2eeac32774469064496,3.9487,0.15814557671546936
+parkinsons_144.wav,Parkinsons,False,,True,parkinsons_144.wav,Cleaned & Saved,,02ced0400625458171d9592e209adb90c131702393e11e6ef06ae88e480d6d52,3.9487,0.1649206578731537
+parkinsons_145.wav,Parkinsons,False,,True,parkinsons_145.wav,Cleaned & Saved,,878f4a3f0330b26f4dd3dfaa482abacba43e422af88b3a82b8c29bd43be3afb1,3.9487,0.24087323248386383
+parkinsons_146.wav,Parkinsons,False,,True,parkinsons_146.wav,Cleaned & Saved,,1993c1c6c4c073cc3f91cf19309a3270f8484dfaced1deede76761c3cd5ee093,3.5897,0.17378124594688416
+parkinsons_147.wav,Parkinsons,False,,True,parkinsons_147.wav,Cleaned & Saved,,fb6bd4bb9a3594d912f55a9716bc2f6bd3246e291c796a6a035ba885162ed8ff,6.9159,0.3477306365966797
+parkinsons_148.wav,Parkinsons,False,,True,parkinsons_148.wav,Cleaned & Saved,,b6093b7f9058a04a9e04513c3f83be430e69d16617c15513ab194e0d813857d0,6.9159,0.3477996587753296
+parkinsons_149.wav,Parkinsons,False,,True,parkinsons_149.wav,Cleaned & Saved,,70fff59395c87e370713ffd64b386ca1fc111d7eb1706f96ae46975ad37cb4f8,6.9159,0.3477325439453125
+parkinsons_150.wav,Parkinsons,False,,True,parkinsons_150.wav,Cleaned & Saved,,e10917ad1747829112ef71d1ef7a2f6e723ec41aaf1b92db0564012cf0ae6a32,6.9159,0.2375032901763916
+parkinsons_151.wav,Parkinsons,False,,True,parkinsons_151.wav,Cleaned & Saved,,4f9767d3acf8f330e3554193c38211172dfbb6ca824664e8a4300404fe265a38,6.9159,0.24535109102725983
+parkinsons_152.wav,Parkinsons,False,,True,parkinsons_152.wav,Cleaned & Saved,,dbf37504bb2d66d95bfb262e2f5ba0a5da1f9fe02edab3267c4bd95b0eff408a,6.9159,0.3477325439453125
+parkinsons_153.wav,Parkinsons,False,,True,parkinsons_153.wav,Cleaned & Saved,,5a765c7de638a59e8ecc6b1c0b2fd450d41dea22fcebc56bbdfe704957b1769c,6.2871,0.22999949753284454
+parkinsons_154.wav,Parkinsons,False,,True,parkinsons_154.wav,Cleaned & Saved,,5ff18cb7c432d26e9cc8ed9e72dca0fb37beae04519e80411c6b48fb9536fa3f,2.3974,0.37113049626350403
+parkinsons_155.wav,Parkinsons,False,,True,parkinsons_155.wav,Cleaned & Saved,,924272908a6c60164956c04c26975e252c2517dd2c651f8ac857a93003ebae48,2.3974,0.37115466594696045
+parkinsons_156.wav,Parkinsons,False,,True,parkinsons_156.wav,Cleaned & Saved,,dd13915f1be97748249885047760b8662d7eae4661a8bea29cab516fc9fd79e3,2.3974,0.37114179134368896
+parkinsons_157.wav,Parkinsons,False,,True,parkinsons_157.wav,Cleaned & Saved,,036e4a5ab1b85c1fa52f9f199e854cf27c1a51ff3a29f8d1ce15dd092140f8f7,2.3974,0.326957106590271
+parkinsons_158.wav,Parkinsons,False,,True,parkinsons_158.wav,Cleaned & Saved,,509d11ff0ae6a506235ff3c87153569b51eaad6b44fb507b35a9cda79115912b,2.3974,0.2618110179901123
+parkinsons_159.wav,Parkinsons,False,,True,parkinsons_159.wav,Cleaned & Saved,,f704e97de9e9d1021614be8b10be05df0134222c3db39c9abc721863a148ac15,2.3974,0.3711417615413666
+parkinsons_160.wav,Parkinsons,False,,True,parkinsons_160.wav,Cleaned & Saved,,61db8f82b7b7fd58013e791c68c7302a3f4de92fdd24294747914e5ca403a5c6,2.1794,0.3335499167442322
+parkinsons_161.wav,Parkinsons,False,,True,parkinsons_161.wav,Cleaned & Saved,,33cc843b3b3d293990c8beb03a745fe39c2a8b4ff9356088cdbf10227772c46b,3.3035,0.1437416523694992
+parkinsons_162.wav,Parkinsons,False,,True,parkinsons_162.wav,Cleaned & Saved,,6493bf91e42176fcd103623158026093e843ee870ef3e05acd6b8f28b7667c9a,3.3035,0.14380472898483276
+parkinsons_163.wav,Parkinsons,False,,True,parkinsons_163.wav,Cleaned & Saved,,000da22f372a7b482c76cb0cd3a0848e4b9a1c1817966691d007764ed39c2e61,3.3035,0.14374621212482452
+parkinsons_164.wav,Parkinsons,False,,True,parkinsons_164.wav,Cleaned & Saved,,afd69158eb079d61c32c0f16fe6fd11e0295cff18213b6fddaa753b955e0e31b,3.3035,0.12298249453306198
+parkinsons_165.wav,Parkinsons,False,,True,parkinsons_165.wav,Cleaned & Saved,,545253b341757ae0ffe781f51111141f5ba591174e1a4ac9122e69ecb62f4ecd,3.3035,0.10513171553611755
+parkinsons_166.wav,Parkinsons,False,,True,parkinsons_166.wav,Cleaned & Saved,,5f095f470cf37f393acfa157f6881b2d8c31f1d65871b6d717fd506d9ad7f1c9,3.3035,0.14374621212482452
+parkinsons_167.wav,Parkinsons,False,,True,parkinsons_167.wav,Cleaned & Saved,,7e2f0e7a6fa56efd713b9e5a2556a5447dfd12b8bade1cbf49e488873306ca0c,3.0031,0.12359542399644852
+parkinsons_168.wav,Parkinsons,False,,True,parkinsons_168.wav,Cleaned & Saved,,45ee99459c78d2bb3f2acf52f930da57d235667efaa8c696c7b02241833f19e2,1.5874,0.21919861435890198
+parkinsons_169.wav,Parkinsons,False,,True,parkinsons_169.wav,Cleaned & Saved,,8caff8f00bfa91aa708f69a93563adee3042be1eaca12ce074185f0d6a9b29e8,1.5874,0.21924731135368347
+parkinsons_170.wav,Parkinsons,False,,True,parkinsons_170.wav,Cleaned & Saved,,b7e450c8f96063fa359dfaefe3509fcf04ecc52388ec08df1ddb13a9756efa4c,1.5874,0.21919851005077362
+parkinsons_171.wav,Parkinsons,False,,True,parkinsons_171.wav,Cleaned & Saved,,72d97a77ecd2ad7cdc1af59e6b99f52fb08589102f1798648e8dca0f56e6f4f4,1.5874,0.1895182877779007
+parkinsons_172.wav,Parkinsons,False,,True,parkinsons_172.wav,Cleaned & Saved,,411b44cd4413ade0bef87cdb3526ba00652b1a1553a0ed3eba27a5437c570c45,1.5874,0.16524839401245117
+parkinsons_173.wav,Parkinsons,False,,True,parkinsons_173.wav,Cleaned & Saved,,94538bbfa0099dd1dee83459b42b3ca35983088e094f8c3f5f8bfc12c8c289ef,1.5874,0.21919851005077362
+parkinsons_174.wav,Parkinsons,False,,True,parkinsons_174.wav,Cleaned & Saved,,128500e96c6e88f8eb22620b6210bbf1da8f78ec21b84e60fcb734f27ca70104,1.4431,0.1980644166469574
+parkinsons_175.wav,Parkinsons,False,,True,parkinsons_175.wav,Cleaned & Saved,,b8b776c2955612ac3efc53446e0cb3bac0d7025255e66f3453c572a7678c91c9,2.1826,0.29327601194381714
+parkinsons_176.wav,Parkinsons,False,,True,parkinsons_176.wav,Cleaned & Saved,,7482af124b07b8be787879882a4a92e3902394ef2ba93da6ac46d392974c8be8,2.1826,0.2932788133621216
+parkinsons_177.wav,Parkinsons,False,,True,parkinsons_177.wav,Cleaned & Saved,,df06f19b724ce646b64e19148c66af3889dde68d66067e2b2727471f7abf1d0e,2.1826,0.29328498244285583
+parkinsons_178.wav,Parkinsons,False,,True,parkinsons_178.wav,Cleaned & Saved,,e3e42ddc4ea3b3d5abfc0c62ffc16512c9426babff937401b3b3ab184cb08a60,2.1826,0.23446471989154816
+parkinsons_179.wav,Parkinsons,False,,True,parkinsons_179.wav,Cleaned & Saved,,00d5bf2417c527c152e5a22d08022b5a37e2e1d718fc9dbcec11e547e6c074ca,2.1826,0.19998130202293396
+parkinsons_180.wav,Parkinsons,False,,True,parkinsons_180.wav,Cleaned & Saved,,48f43a15bad5178a4985db84e435f0c34436c8ba80db613860d73ac491198d31,2.1826,0.29328498244285583
+parkinsons_181.wav,Parkinsons,False,,True,parkinsons_181.wav,Cleaned & Saved,,4d8bcd7ebb6746c1f4b77a6c0a4dd02c03b4a7f53b2ffd4f9312c54b9ec19d3f,1.9843,0.24510885775089264
+parkinsons_182.wav,Parkinsons,False,,True,parkinsons_182.wav,Cleaned & Saved,,25f572eaea116d7783dbd84ac0212d04fa62962e649bace3fad0dd7d9556b1ce,2.475,0.2671162784099579
+parkinsons_183.wav,Parkinsons,False,,True,parkinsons_183.wav,Cleaned & Saved,,15e926fa8ed53096b280cf1fbed1fca8e0779cdf87e3d71479d05d93d83d8892,2.475,0.26713570952415466
+parkinsons_184.wav,Parkinsons,False,,True,parkinsons_184.wav,Cleaned & Saved,,74cbe21dd5c42b96917c98556e31ef1ad8b35d23c2232082fe1f8b9e24038761,2.475,0.2671174705028534
+parkinsons_185.wav,Parkinsons,False,,True,parkinsons_185.wav,Cleaned & Saved,,45b3d44e2c40ece3696abd9a4e46fbf7e5d695ca5f2f00dee447ef6491ee98f4,2.475,0.27631381154060364
+parkinsons_186.wav,Parkinsons,False,,True,parkinsons_186.wav,Cleaned & Saved,,22c635efeae2dea7bf4047de0f00f33e33e76ef92b54689d2d6a262e7c474182,2.475,0.2379734218120575
+parkinsons_187.wav,Parkinsons,False,,True,parkinsons_187.wav,Cleaned & Saved,,6c918fb84ab6d769f4c9a7877ee6295cfcfdc2d337d6c9edfd7c09a2b3db5b74,2.475,0.2671174705028534
+parkinsons_188.wav,Parkinsons,False,,True,parkinsons_188.wav,Cleaned & Saved,,da4f7865c0cb52624464ea81d1c3926db4ee4a213799231bb1e684ebe3d6cf53,2.25,0.2793111503124237
+parkinsons_189.wav,Parkinsons,False,,True,parkinsons_189.wav,Cleaned & Saved,,74115728d1dce3505340a5625b3f8824a19ee6f3b553484a61ac474bd20ebe43,6.6457,0.1345401108264923
+parkinsons_190.wav,Parkinsons,False,,True,parkinsons_190.wav,Cleaned & Saved,,098135bf00050c6bc7de26c91eb183c5f9cff9740c2ef7c669263d593cf6e27b,6.6457,0.13465090095996857
+parkinsons_191.wav,Parkinsons,False,,True,parkinsons_191.wav,Cleaned & Saved,,2db627e26ee6f19ddc4e95224ac8fb911ab557e2445bcb70018f610bc92d0652,6.6457,0.13454431295394897
+parkinsons_192.wav,Parkinsons,False,,True,parkinsons_192.wav,Cleaned & Saved,,9632705d2dfc8a360ca6915c0ba8df293bb1263bb8de1f64d0a86c56df20dc68,6.6457,0.1223568320274353
+parkinsons_193.wav,Parkinsons,False,,True,parkinsons_193.wav,Cleaned & Saved,,4e162e65546be3dde6204eddbf222422ed9f91941f9af8af12fd7e88e850f76e,6.6457,0.10335549712181091
+parkinsons_194.wav,Parkinsons,False,,True,parkinsons_194.wav,Cleaned & Saved,,de52b09f4c180d27b50d8b82bc4d8840ad6ca09a9390fdf704e2ae44887fd83e,6.6457,0.13454431295394897
+parkinsons_195.wav,Parkinsons,False,,True,parkinsons_195.wav,Cleaned & Saved,,90e9b190b06a9b0486818d3912a46bee1e2f851005dd1bacab6cb4b4fec0d4c7,6.0416,0.12478380650281906
+parkinsons_196.wav,Parkinsons,False,,True,parkinsons_196.wav,Cleaned & Saved,,922e7239d3fc7e9d66823918aaa6ef2c156dc6e76c6d243d2c844b3f5bfa8d27,2.8794,0.2858783006668091
+parkinsons_197.wav,Parkinsons,False,,True,parkinsons_197.wav,Cleaned & Saved,,14bf569b35ae116e3e7fbcc63c87b2fb39ff5caa493286ced232341dd4458657,2.8794,0.2858942747116089
+parkinsons_198.wav,Parkinsons,False,,True,parkinsons_198.wav,Cleaned & Saved,,1df499174a7149a78462a35c1c042e0d03fde824b679d26ad27a28ea067a05cd,2.8794,0.2858785092830658
+parkinsons_199.wav,Parkinsons,False,,True,parkinsons_199.wav,Cleaned & Saved,,864d7c6a3212351d3c7d6a6d47d732834b2504494cc82ecf0c6e186fd0dd1061,2.8794,0.2006167471408844
+parkinsons_200.wav,Parkinsons,False,,True,parkinsons_200.wav,Cleaned & Saved,,fdc704799c691b13122830fdb595ee40ab3fe7312955fe855ea85a90d0cdbdb5,2.8794,0.19874386489391327
+parkinsons_201.wav,Parkinsons,False,,True,parkinsons_201.wav,Cleaned & Saved,,f17aa11bb2a3b7b90f7c29ce2626ce0fdc007f3664c386fd80e3efc053e7a57b,2.8794,0.2858785092830658
+parkinsons_202.wav,Parkinsons,False,,True,parkinsons_202.wav,Cleaned & Saved,,b65fa0fdf7cd416a151e6fc06eb3eafacce3fcb0efcc7066a833b9c33ed37217,2.6176,0.22188033163547516
+parkinsons_203.wav,Parkinsons,False,,True,parkinsons_203.wav,Cleaned & Saved,,a29690a33e4a0c1eec55fa0be2f113efac889d02211201d764b7132deb3288b0,4.3022,0.24489814043045044
+parkinsons_204.wav,Parkinsons,False,,True,parkinsons_204.wav,Cleaned & Saved,,5cf7ca54a7f501a9db83cc243e2dadee2d4fc909cd7a623708c3aa8f17fe392e,4.3022,0.2449074387550354
+parkinsons_205.wav,Parkinsons,False,,True,parkinsons_205.wav,Cleaned & Saved,,316552a2f1f12427a46022f5c6c845792d53258fdfa3a75923b591c920b1e1ca,4.3022,0.2448979765176773
+parkinsons_206.wav,Parkinsons,False,,True,parkinsons_206.wav,Cleaned & Saved,,d337ce13f275e073b9386a45129a61a2851215d591fb123c5e288c6bc47ece96,4.3022,0.2127489596605301
+parkinsons_207.wav,Parkinsons,False,,True,parkinsons_207.wav,Cleaned & Saved,,64ad741994099900cba81e09f0d88f31544668f8c8cee7e47e19a21f6e9cfb47,4.3022,0.15395070612430573
+parkinsons_208.wav,Parkinsons,False,,True,parkinsons_208.wav,Cleaned & Saved,,c28f39afed2025f8acdf128a59e63097adb71944aefcf36409d5d82760298585,4.3022,0.2448979765176773
+parkinsons_209.wav,Parkinsons,False,,True,parkinsons_209.wav,Cleaned & Saved,,97916b24bf0f5c42c5e681f77fb8d7ea443ab8ddb525bbb89d11b6c9b7af3ed7,3.9111,0.21679645776748657
+parkinsons_210.wav,Parkinsons,False,,True,parkinsons_210.wav,Cleaned & Saved,,f51fe48b1c3b19d0bc4dae8e95b1765ccc63bd11e5cd958287d1750566efc150,4.1311,0.13449671864509583
+parkinsons_211.wav,Parkinsons,False,,True,parkinsons_211.wav,Cleaned & Saved,,21a952a581ffbb6ec1ca688e99d56ee94a9402aae91c268b27066968c0185454,4.1311,0.1345798820257187
+parkinsons_212.wav,Parkinsons,False,,True,parkinsons_212.wav,Cleaned & Saved,,c9dd714f29d27b58306fdedf820b7dc3675810cbab323217233023ed646493a7,4.1311,0.13449670374393463
+parkinsons_213.wav,Parkinsons,False,,True,parkinsons_213.wav,Cleaned & Saved,,944999872b25c1a71ea694ed57f9e20f141fcdc30ee99a3a47f9308361239296,4.1311,0.11303038895130157
+parkinsons_214.wav,Parkinsons,False,,True,parkinsons_214.wav,Cleaned & Saved,,d0e07aee013733ed217ce8b3d3e8ad705ac6eb6725fd5a44a143e5a40c8df2bc,4.1311,0.10013149678707123
+parkinsons_215.wav,Parkinsons,False,,True,parkinsons_215.wav,Cleaned & Saved,,520f3b2678ffc944a7e0bf3fcbf7915e94da9490a480a3c95716ece602f0cb27,4.1311,0.13449670374393463
+parkinsons_216.wav,Parkinsons,False,,True,parkinsons_216.wav,Cleaned & Saved,,75472a4d3d5b53673ffa0e14f9b6b0756a750773698b9e3da994e02ec7fe478a,3.7556,0.1172836422920227
+parkinsons_217.wav,Parkinsons,False,,True,parkinsons_217.wav,Cleaned & Saved,,004855f47a47b0fce319a911c73d70d7388d886ebf67e60a22cc042edd1fab26,3.8767,0.2129843831062317
+parkinsons_218.wav,Parkinsons,False,,True,parkinsons_218.wav,Cleaned & Saved,,7d9924a963a78e617daf5715c313c38ad924130ea19058bbec8eded25dd9c2df,3.8767,0.21302030980587006
+parkinsons_219.wav,Parkinsons,False,,True,parkinsons_219.wav,Cleaned & Saved,,6060181faea2eae2b1c8ad2a0d7e005a3da3121136220bc1578bb8d29decb2e5,3.8767,0.21298426389694214
+parkinsons_220.wav,Parkinsons,False,,True,parkinsons_220.wav,Cleaned & Saved,,bfa788e466e85dcd3fd84734e3ce02b0c243b26aa23648b3eba71cba97838ae6,3.8767,0.1567988097667694
+parkinsons_221.wav,Parkinsons,False,,True,parkinsons_221.wav,Cleaned & Saved,,2ef8d1f48c6e5c0a2187e722713078ab5522516e33f1b4db031b16336448764d,3.8767,0.14789685606956482
+parkinsons_222.wav,Parkinsons,False,,True,parkinsons_222.wav,Cleaned & Saved,,a01e117eb1b809ea31c8889f2b2d046eea326c1f92f926a9dc97a2f1ebdf3e11,3.8767,0.21298424899578094
+parkinsons_223.wav,Parkinsons,False,,True,parkinsons_223.wav,Cleaned & Saved,,5f92047db88df2f5841e806c1d53b773488b2103d342adfcec2f3fcc0a912bf7,3.5244,0.16487523913383484
+parkinsons_224.wav,Parkinsons,False,,True,parkinsons_224.wav,Cleaned & Saved,,8df1535ec900bafcf239af02de93ff21d44f4664b670318785dc28149c92296f,1.8133,0.32721731066703796
+parkinsons_225.wav,Parkinsons,False,,True,parkinsons_225.wav,Cleaned & Saved,,7873dab027778d542d826a7334f78787f5e291a140089b540e4b4bdc93068c25,1.8133,0.3271658718585968
+parkinsons_226.wav,Parkinsons,False,,True,parkinsons_226.wav,Cleaned & Saved,,0fd40af18e5565e62f687703ef6c0df38d0bc05205c137cc463d795c512a7c8d,1.8133,0.32722747325897217
+parkinsons_227.wav,Parkinsons,False,,True,parkinsons_227.wav,Cleaned & Saved,,8f31780143b530afb014ca35df6be0d201fb3e703068077e6917ffd81b447b8a,1.8133,0.22891172766685486
+parkinsons_228.wav,Parkinsons,False,,True,parkinsons_228.wav,Cleaned & Saved,,b4e586a347a82b4603c82e3d3715e15cd7f57e3c7101f3d1c656cbcafcb19fa9,1.8133,0.21207168698310852
+parkinsons_229.wav,Parkinsons,False,,True,parkinsons_229.wav,Cleaned & Saved,,38356df1ed30a94ada88253cd05ff74ff13f1eebcf3a5b9b253dde5c89547aa3,1.8133,0.32722747325897217
+parkinsons_230.wav,Parkinsons,False,,True,parkinsons_230.wav,Cleaned & Saved,,66bf7ac88e1aac189859b594b478d4a0c7fea57e546931fa28c0ea74a75754d8,1.6484,0.23570616543293
+parkinsons_231.wav,Parkinsons,False,,True,parkinsons_231.wav,Cleaned & Saved,,46f8e49f0ad46ae18f65e469fdd5626d37b578cf739b6aead4e33b27fb803625,2.3204,0.35995084047317505
+parkinsons_232.wav,Parkinsons,False,,True,parkinsons_232.wav,Cleaned & Saved,,58ca09933111e3f48e061f750251867294d1d3abc352218a1d3aefdcbc01b16c,2.3204,0.3599863648414612
+parkinsons_233.wav,Parkinsons,False,,True,parkinsons_233.wav,Cleaned & Saved,,2816c8580a1305560231b43cc4a0942fd8cc893bf675cce89aa9d0492e18bab4,2.3204,0.35996174812316895
+parkinsons_234.wav,Parkinsons,False,,True,parkinsons_234.wav,Cleaned & Saved,,7ec656c02309ae49baeb9667c0f1bcfb9e0c47485ec0174454aed1f16b2ad7d6,2.3204,0.31269070506095886
+parkinsons_235.wav,Parkinsons,False,,True,parkinsons_235.wav,Cleaned & Saved,,dfa4050e067055072143c65adec010163fc2e940b4a4e7ffda65ef917b2faabd,2.3204,0.24983319640159607
+parkinsons_236.wav,Parkinsons,False,,True,parkinsons_236.wav,Cleaned & Saved,,a6f414782f1273cf1093d790b641f5c24af39b05174786aaad1c421a58b81247,2.3204,0.35996174812316895
+parkinsons_237.wav,Parkinsons,False,,True,parkinsons_237.wav,Cleaned & Saved,,86a10f2d52a543556c008c5c88da3d50d91a60c9ec7f5c0363cb110fc5bf3375,2.1094,0.29570987820625305
+parkinsons_238.wav,Parkinsons,False,,True,parkinsons_238.wav,Cleaned & Saved,,24d3f002deccc9e6bdfea2bdc76ad2bb0497935755a4b7e043673b6e84bae81d,2.4533,0.14782215654850006
+parkinsons_239.wav,Parkinsons,False,,True,parkinsons_239.wav,Cleaned & Saved,,3ad9fd7a7c5367359a2f7963bf7cfc5053f0d3d8945a415046037533e62abb11,2.4533,0.14787864685058594
+parkinsons_240.wav,Parkinsons,False,,True,parkinsons_240.wav,Cleaned & Saved,,b1da7a2b2b23ed6a6b72befd179aceda90b58403ff81a06e84b0f2ab1c94137a,2.4533,0.14782211184501648
+parkinsons_241.wav,Parkinsons,False,,True,parkinsons_241.wav,Cleaned & Saved,,cf6b065be56e08b16ece09fba7b2368270b4a17e5f0ce47ebb1d89ad0080c340,2.4533,0.11582324653863907
+parkinsons_242.wav,Parkinsons,False,,True,parkinsons_242.wav,Cleaned & Saved,,b170a2d40e2f1784edd9a1e71be510202aaae7cd4c89b9d28b50a071685a73e7,2.4533,0.11566228419542313
+parkinsons_243.wav,Parkinsons,False,,True,parkinsons_243.wav,Cleaned & Saved,,0f0b25396126c001a7575cae9054a16f0c272e51ef83a952ecc85b4959b10ea3,2.4533,0.14782209694385529
+parkinsons_244.wav,Parkinsons,False,,True,parkinsons_244.wav,Cleaned & Saved,,ecd99f7ef0e51c1c7cd89bfea7aac7128cb38ea54b9949623ec03cfd094e819b,2.2302,0.12081144005060196
+parkinsons_245.wav,Parkinsons,False,,True,parkinsons_245.wav,Cleaned & Saved,,f7b72c606aa8b86a06fa848172b74c5c0c061b726cc2a17457dd6e6c0204497a,4.0915,0.09448450058698654
+parkinsons_246.wav,Parkinsons,False,,True,parkinsons_246.wav,Cleaned & Saved,,11a0c6298ae546b360b1045477c7fd1af8f949dd460ccac1a503ebbd8a1bba44,4.0915,0.09495317190885544
+parkinsons_247.wav,Parkinsons,False,,True,parkinsons_247.wav,Cleaned & Saved,,0dbfa634ce4d95b2c38a21362cbe5f388e8e9914bb27dc911a2d1ab986614bca,4.0915,0.09448745846748352
+parkinsons_248.wav,Parkinsons,False,,True,parkinsons_248.wav,Cleaned & Saved,,60c07c9cae182c0314a60ba5ad96a88e1821634cc5478190f0fb0758353c0795,4.0915,0.0855913832783699
+parkinsons_249.wav,Parkinsons,False,,True,parkinsons_249.wav,Cleaned & Saved,,0b2424d52653c57822f861724d6d211edfc2064d19689d5ca57ab9dc84b9d41d,4.0915,0.07528304308652878
+parkinsons_250.wav,Parkinsons,False,,True,parkinsons_250.wav,Cleaned & Saved,,5edaf9685b9ecf005d3f115c6a8ce48e68cec108153a351b616bd92d35f32965,4.0915,0.09448745846748352
+parkinsons_251.wav,Parkinsons,False,,True,parkinsons_251.wav,Cleaned & Saved,,a2ddeaa9bc6286f8232562168a41cb9bee90c3a19d9ec43112b7a0d2a27437b7,3.7195,0.08151809126138687
+parkinsons_252.wav,Parkinsons,False,,True,parkinsons_252.wav,Cleaned & Saved,,bddd6caa56059cb490ea297c11ac7819ac1094e99f1c182c7765382b0e585d78,7.208,0.12560240924358368
+parkinsons_253.wav,Parkinsons,False,,True,parkinsons_253.wav,Cleaned & Saved,,d14528177310063bbbe7168e23e79060d3e9112dd5155fae9afee7e7ec9e59c0,7.208,0.12568973004817963
+parkinsons_254.wav,Parkinsons,False,,True,parkinsons_254.wav,Cleaned & Saved,,b8eaaa903fd80bc3d02788b3ea5a6df41f097ba916a13b5ab5087e83e4f67fcc,7.208,0.12560586631298065
+parkinsons_255.wav,Parkinsons,False,,True,parkinsons_255.wav,Cleaned & Saved,,5a3b0ebdf9d6662930c896a7699a5f2ac362b0fc813a5fad153c466a1fdeb074,7.208,0.10878954827785492
+parkinsons_256.wav,Parkinsons,False,,True,parkinsons_256.wav,Cleaned & Saved,,65751888069a1afdcf11a97cbbe1865df0b43cc29b8e700fea74f097ed3bd430,7.208,0.09182032942771912
+parkinsons_257.wav,Parkinsons,False,,True,parkinsons_257.wav,Cleaned & Saved,,65680bae60be730008b507cb44aab652523312064ee4d3dda92a03f721cc20d3,7.208,0.12560588121414185
+parkinsons_258.wav,Parkinsons,False,,True,parkinsons_258.wav,Cleaned & Saved,,414a95c96df5084c5f24dace34595adb262ba760d2fe83ef482cd11b3ca2445a,6.5527,0.10834705084562302
+parkinsons_259.wav,Parkinsons,False,,True,parkinsons_259.wav,Cleaned & Saved,,b9d75b710aeb3b884a21061e08a37e185e18c26baf1176f0c81f0f84a51c1041,1.5161,0.3175654709339142
+parkinsons_260.wav,Parkinsons,False,,True,parkinsons_260.wav,Cleaned & Saved,,abcc0a46dcbb095e58d56067b5e2199af93a31d33377de4d3dc42340630b3b15,1.5161,0.31757766008377075
+parkinsons_261.wav,Parkinsons,False,,True,parkinsons_261.wav,Cleaned & Saved,,2c3e94cc6270d98a3b0a12cb4d4d5c30735cf05ef8b36c26f3d7a98a5da56e48,1.5161,0.3175755441188812
+parkinsons_262.wav,Parkinsons,False,,True,parkinsons_262.wav,Cleaned & Saved,,0cac4cdd2bc39f87c5356d7de0329316bd016103b530c6bf532aed82b061a995,1.5161,0.2541854977607727
+parkinsons_263.wav,Parkinsons,False,,True,parkinsons_263.wav,Cleaned & Saved,,29ff89de93d8b1bccac00677aae3ceb763259387616c21906c07f8ecf0e6f7c1,1.5161,0.23521679639816284
+parkinsons_264.wav,Parkinsons,False,,True,parkinsons_264.wav,Cleaned & Saved,,5ad33fdea205db0f2fb112784711fddfd1b14226614a92f5945c0e4476a4a2c7,1.5161,0.3175755441188812
+parkinsons_265.wav,Parkinsons,False,,True,parkinsons_265.wav,Cleaned & Saved,,af6321dfbbe6fc877009b100a7bc2f5afeaa401cd4954283df01f16596daed79,1.3782,0.25436174869537354
+parkinsons_266.wav,Parkinsons,False,,True,parkinsons_266.wav,Cleaned & Saved,,9c30d44be8e2ebccb3741c51c7d421df8211f7bc215d1f4eef9412b41abcdc80,2.4693,0.18287527561187744
+parkinsons_267.wav,Parkinsons,False,,True,parkinsons_267.wav,Cleaned & Saved,,924a9a3f23cf9792b134176793f9ea073811bc29e947108948499c42dc7b6952,2.4693,0.18297705054283142
+parkinsons_268.wav,Parkinsons,False,,True,parkinsons_268.wav,Cleaned & Saved,,03dc21a1c0d6864856ded10cc7e3d08a9b20579dd93f99f749c4d18f07ae3dca,2.4693,0.1828753799200058
+parkinsons_269.wav,Parkinsons,False,,True,parkinsons_269.wav,Cleaned & Saved,,019cc3a89c7ab6f2d02adcca61b316c1f36be8fb5c4b75201e4c41b3b7873f67,2.4693,0.1608433574438095
+parkinsons_270.wav,Parkinsons,False,,True,parkinsons_270.wav,Cleaned & Saved,,dfe76a5383e4cf05bf8e9af715beb66d3565588a60d89a820c280004676bf9c0,2.4693,0.12925365567207336
+parkinsons_271.wav,Parkinsons,False,,True,parkinsons_271.wav,Cleaned & Saved,,25ebd81997ba5aeba8344c2e32f88da2349c265f8bde6a341f9994cfc8b3ad02,2.4693,0.1828753799200058
+parkinsons_272.wav,Parkinsons,False,,True,parkinsons_272.wav,Cleaned & Saved,,6b495771f595c2693d413850c98deaadbbeba5c31a5abb3deeb7871420186130,2.2447,0.16315127909183502
+parkinsons_273.wav,Parkinsons,False,,True,parkinsons_273.wav,Cleaned & Saved,,7b1f815f69ea1fd8c48ba6636542e24f3ac03bf836294a612e2dd039f89f9211,5.6304,0.23820340633392334
+parkinsons_274.wav,Parkinsons,False,,True,parkinsons_274.wav,Cleaned & Saved,,ef842c6e7a48f362a1ab4e09ad2602cb2afe215482918d557e4f8883c087726b,5.6304,0.23826994001865387
+parkinsons_275.wav,Parkinsons,False,,True,parkinsons_275.wav,Cleaned & Saved,,52620e554679508137cdce05e003cfa8eb6229d3337985966a061dfa58ea1188,5.6304,0.23821134865283966
+parkinsons_276.wav,Parkinsons,False,,True,parkinsons_276.wav,Cleaned & Saved,,e9d89922956247844723b770e4c04a2a2002df8f3e1dd8a34d08997df54876a7,5.6304,0.16421671211719513
+parkinsons_277.wav,Parkinsons,False,,True,parkinsons_277.wav,Cleaned & Saved,,bccdc2f3c54254231c943c45b4e7370c3c50af35dfc0811cc11a155adf06a569,5.6304,0.16981911659240723
+parkinsons_278.wav,Parkinsons,False,,True,parkinsons_278.wav,Cleaned & Saved,,bb4c5f164147e6edc24cd957d01b8c052b58c6c6de9a501c4612864ee8eb68c9,5.6304,0.23821134865283966
+parkinsons_279.wav,Parkinsons,False,,True,parkinsons_279.wav,Cleaned & Saved,,87b78e55db74454e2df46296ad82de6e734c1cf862a28d442b06a3b84962f1f2,5.1185,0.17014701664447784
+parkinsons_280.wav,Parkinsons,True,parkinsons_000.wav,False,,Skipped (Duplicate),,4612464415b75b74dbbe713beeced3d699151481ce9f514b4a569ef0173ffd96,,
+parkinsons_281.wav,Parkinsons,True,parkinsons_001.wav,False,,Skipped (Duplicate),,1c02fecb1d07773287c7908ef7444401cd2484d39514a2089f46041461187223,,
+parkinsons_282.wav,Parkinsons,True,parkinsons_002.wav,False,,Skipped (Duplicate),,a654fb993da5e313b0d537dba1dfda0a24bc696c9513c022d38148d7d438d2a1,,
+parkinsons_283.wav,Parkinsons,True,parkinsons_003.wav,False,,Skipped (Duplicate),,90150b689b3b0ec96577c595e02ed1043e4e8a562a9b086bdae824eb3095817f,,
+parkinsons_284.wav,Parkinsons,True,parkinsons_004.wav,False,,Skipped (Duplicate),,3eee015c65df49feeaa2583ce950bacc5bbdc1bd7af49ae745cf4395853ea6f6,,
+parkinsons_285.wav,Parkinsons,True,parkinsons_005.wav,False,,Skipped (Duplicate),,f21fbb1ce639a2b816579c73e76d388c33a066d2edc02190b9f70c3981baa7af,,
+parkinsons_286.wav,Parkinsons,True,parkinsons_006.wav,False,,Skipped (Duplicate),,dc9fc65c1741794679de7c824db87d34fc78c29232fae3ed6bb87b07d3ab56eb,,
+parkinsons_287.wav,Parkinsons,True,parkinsons_007.wav,False,,Skipped (Duplicate),,8572841deaf43a2a85ff59dd9e49a530f241533e96ab2b40d8be79ae50e0352b,,
+parkinsons_288.wav,Parkinsons,True,parkinsons_008.wav,False,,Skipped (Duplicate),,7898744f7f93331c07a5e0ac2e65f7ef82aefee52ab25adea870569cdf1736d3,,
+parkinsons_289.wav,Parkinsons,True,parkinsons_009.wav,False,,Skipped (Duplicate),,49d704de8452e02d325acc6b0c410e846f1b45846d2e7fb3d6af09090c006000,,
+parkinsons_290.wav,Parkinsons,True,parkinsons_010.wav,False,,Skipped (Duplicate),,17e809a726e17b30799c46733eeb17f7881a0fd2cb92c632b229d1871a8ca235,,
+parkinsons_291.wav,Parkinsons,True,parkinsons_011.wav,False,,Skipped (Duplicate),,06f7f260aed19f19dba09e0245027c6aea33d868a2f8c79d04a4441f26a034b3,,
+parkinsons_292.wav,Parkinsons,True,parkinsons_012.wav,False,,Skipped (Duplicate),,ac840304b9d0a7d83eefc570024e6340850ec19debabaa01cb307f8d07e339b3,,
+parkinsons_293.wav,Parkinsons,True,parkinsons_013.wav,False,,Skipped (Duplicate),,095f3acbb1452d1bf0fd09b43cbffd420d83d383d321512fce51cc66ae286cfe,,
+parkinsons_294.wav,Parkinsons,True,parkinsons_014.wav,False,,Skipped (Duplicate),,ff6cc7a982e88dd133916659f8a313649198d68e3fae34f6f7eef7adc4d8940d,,
+parkinsons_295.wav,Parkinsons,True,parkinsons_015.wav,False,,Skipped (Duplicate),,9eb8ecb11a228273eb8d6823ea869ed43d5f4e804060b3990455bd1457b53545,,
+parkinsons_296.wav,Parkinsons,True,parkinsons_016.wav,False,,Skipped (Duplicate),,0ed575d4217c5ad1c5057865c6cf73ea00aa9e744d1e1e527bfc99b4cc12ed4d,,
+parkinsons_297.wav,Parkinsons,True,parkinsons_017.wav,False,,Skipped (Duplicate),,a0297ae2792cdac687761429c6832c786a57f979355c29e8f65d484d202c1134,,
+parkinsons_298.wav,Parkinsons,True,parkinsons_018.wav,False,,Skipped (Duplicate),,1b1d240a04507f05d26e45b023d07c4b0ef360ad1eff845ff3777a6f17a9ebbc,,
+parkinsons_299.wav,Parkinsons,True,parkinsons_019.wav,False,,Skipped (Duplicate),,778577a7a487b0105874e0c962ec3104c277767c096f44d05db4fb124f2a79e1,,
+parkinsons_300.wav,Parkinsons,True,parkinsons_020.wav,False,,Skipped (Duplicate),,447a2c9d4bb970a6c90c62a3885e18e1d59b917ebd1ebfe1bc74ee04673ca018,,
+parkinsons_301.wav,Parkinsons,True,parkinsons_021.wav,False,,Skipped (Duplicate),,ce53c3446017ce49a0f84ef26ff2c7570d3d742da9a55e9f215e75f56b3ec95f,,
+parkinsons_302.wav,Parkinsons,True,parkinsons_022.wav,False,,Skipped (Duplicate),,650cb653d9021f26594e319d4103a863bfb7992419db586d05ae57a5b52810b6,,
+parkinsons_303.wav,Parkinsons,True,parkinsons_023.wav,False,,Skipped (Duplicate),,ab03e7e3769443722e4ccde0172515a3f7eaed1d4db471631bd1c6e740d6a670,,
+parkinsons_304.wav,Parkinsons,True,parkinsons_024.wav,False,,Skipped (Duplicate),,7e2349b81dbdfcf7242b27568d7f14c91c247dbf670985ff8398a8f92196f43d,,
+parkinsons_305.wav,Parkinsons,True,parkinsons_025.wav,False,,Skipped (Duplicate),,9ec6b3643557d6af9c64a549877629cd2fe848f1386d6ee198fc2d971e70f4e6,,
+parkinsons_306.wav,Parkinsons,True,parkinsons_026.wav,False,,Skipped (Duplicate),,1e5545947abd424298958fd15ea4a5a6a97b004753a41b1987f6728b75d36778,,
+parkinsons_307.wav,Parkinsons,True,parkinsons_027.wav,False,,Skipped (Duplicate),,298a7af2654095aff4df1549d4699f178ac8fbc270be65c5841912959751bb69,,
+parkinsons_308.wav,Parkinsons,True,parkinsons_028.wav,False,,Skipped (Duplicate),,562175e5c6866c47f2a2f605d05546e77b3bfae9b21efca6e0ae3deeac8cee34,,
+parkinsons_309.wav,Parkinsons,True,parkinsons_029.wav,False,,Skipped (Duplicate),,7667829d9fed8e985d04dc259f0e3fc3cc08c4daf47809c9f338a43c758dfda6,,
+parkinsons_310.wav,Parkinsons,True,parkinsons_030.wav,False,,Skipped (Duplicate),,b0739290eefbf8005ae5788fb98e6a5ee7f26fa5c763040b153715f887913469,,
+parkinsons_311.wav,Parkinsons,True,parkinsons_031.wav,False,,Skipped (Duplicate),,de190b546a5284931fe11ff0a1b63c3a3729155e9d4aba8f38e4c8ef8dc8b34e,,
+parkinsons_312.wav,Parkinsons,True,parkinsons_032.wav,False,,Skipped (Duplicate),,67de632db4f31122c80d47ad498c6045ad3998a81f41dde10c34bf8983f5b5d4,,
+parkinsons_313.wav,Parkinsons,True,parkinsons_033.wav,False,,Skipped (Duplicate),,b6491dc0e4ba45d0f75459aa3d61aa8dd7ed6499b8320980fe56723ee231d4aa,,
+parkinsons_314.wav,Parkinsons,True,parkinsons_034.wav,False,,Skipped (Duplicate),,66d8e269e3a7c35d3095836af984d2f9880d998560f1011d82e82bd511ab9607,,
+parkinsons_315.wav,Parkinsons,True,parkinsons_035.wav,False,,Skipped (Duplicate),,2b897edf3a26cf682dd490e97da0907de28b7bfe87e7460bbe17780fd77771bc,,
+parkinsons_316.wav,Parkinsons,True,parkinsons_036.wav,False,,Skipped (Duplicate),,d36f60cd776f6b67dbb5e18e5703f725a81f17789d1b648efb621bf9ae233297,,
+parkinsons_317.wav,Parkinsons,True,parkinsons_037.wav,False,,Skipped (Duplicate),,7e650cb98cfee99a54f5becdb033a1dd5538ae3bf8363382cd9a61113283f2a4,,
+parkinsons_318.wav,Parkinsons,True,parkinsons_038.wav,False,,Skipped (Duplicate),,f74a737099f40b03433f28795138d124155b3fa8fb7b3a8b42b764ce76088c0d,,
+parkinsons_319.wav,Parkinsons,True,parkinsons_039.wav,False,,Skipped (Duplicate),,d15331d9e48c801f5f4e94e7878094a7020bdc2e6a970c8e2d7baba2b6b9c83a,,
+parkinsons_320.wav,Parkinsons,True,parkinsons_040.wav,False,,Skipped (Duplicate),,00743c428b9c62c4ce9be905a297850292aabd29c6a3c5acf0b944bf9fdd9200,,
+parkinsons_321.wav,Parkinsons,True,parkinsons_041.wav,False,,Skipped (Duplicate),,f92f822fb63320dfad91c2685a1573992ef34ca782000126bae721fb1b98d00c,,
+parkinsons_322.wav,Parkinsons,True,parkinsons_042.wav,False,,Skipped (Duplicate),,35eb517dde1effbdd3c8d376ba01979e42e219a186b251ffbe3fda5f1461daf3,,
+parkinsons_323.wav,Parkinsons,True,parkinsons_043.wav,False,,Skipped (Duplicate),,643ffd95ce3aeabe8762e5dbe1dab9950618085a9937982c8433729a0aa8e0f4,,
+parkinsons_324.wav,Parkinsons,True,parkinsons_044.wav,False,,Skipped (Duplicate),,448fb8c5985fc4b98e94d55fc766a9022e2a79b9aceb21b8f2a0daac4dedd3d9,,
+parkinsons_325.wav,Parkinsons,True,parkinsons_045.wav,False,,Skipped (Duplicate),,3aba097982d996d8de210c29ffce578ea3bbea1692f151083205f0e47d032c30,,
+parkinsons_326.wav,Parkinsons,True,parkinsons_046.wav,False,,Skipped (Duplicate),,bc3785fec2a777ae1956b78fe7db84b69d6378c89550e9eddec7c939f5e91bf2,,
+parkinsons_327.wav,Parkinsons,True,parkinsons_047.wav,False,,Skipped (Duplicate),,492adbf0a107885f20cea682735a49e2d3483ae17a0d0fa14566b7df6671196e,,
+parkinsons_328.wav,Parkinsons,True,parkinsons_048.wav,False,,Skipped (Duplicate),,158c748366612620396cff2d2dff6fba57b40650c97215c56f152df68560a865,,
+parkinsons_329.wav,Parkinsons,True,parkinsons_049.wav,False,,Skipped (Duplicate),,d4266284ad90657b468f68ec73d66b22a99c594e776607931e8f1b66a3b464ec,,
+parkinsons_330.wav,Parkinsons,True,parkinsons_050.wav,False,,Skipped (Duplicate),,0fd0f040e4e847a96693be60f62de34f1ddf77e0127cd68d6c3c1a1f96065258,,
+parkinsons_331.wav,Parkinsons,True,parkinsons_051.wav,False,,Skipped (Duplicate),,b1c41e3ab358e500d88641115714564367456cf8d6b520ec12e82456e96cb7fb,,
+parkinsons_332.wav,Parkinsons,True,parkinsons_052.wav,False,,Skipped (Duplicate),,63123bfd0bc35e408544b166a5f046343eaa21a94c651d8d70e7f7a09cfe71c8,,
+parkinsons_333.wav,Parkinsons,True,parkinsons_053.wav,False,,Skipped (Duplicate),,9db61aa31f2ef9a49d048f1ed737b4bdef7500242032485e211f28135f853cec,,
+parkinsons_334.wav,Parkinsons,True,parkinsons_054.wav,False,,Skipped (Duplicate),,cebdbfa6c3ab2cb54c1bfe408bc5b3da4baa6d8949c61747378dbf6b6b55f0db,,
+parkinsons_335.wav,Parkinsons,True,parkinsons_055.wav,False,,Skipped (Duplicate),,bb9e1c9cab11e4285c8df63630b446c4404bb3b33220cb682310515b7e172834,,
+parkinsons_336.wav,Parkinsons,True,parkinsons_056.wav,False,,Skipped (Duplicate),,67a0e868b0b7e7b5bfa6521bcd544072ebc4acbf7eb6494ff636a4f7b629de53,,
+parkinsons_337.wav,Parkinsons,True,parkinsons_057.wav,False,,Skipped (Duplicate),,89f3b5255fdb1a2a6ce580fd7589e0a8bccfcf58cf7c0b85f13b97a844cf0147,,
+parkinsons_338.wav,Parkinsons,True,parkinsons_058.wav,False,,Skipped (Duplicate),,42707769ad38306bb4b63108383e5a162ee172082e8b0f0c515a2e63ccbab2cf,,
+parkinsons_339.wav,Parkinsons,True,parkinsons_059.wav,False,,Skipped (Duplicate),,55c717553fc443cb4b91d862a572eb36f9d8557499b542f4179955fb663ef3b4,,
+parkinsons_340.wav,Parkinsons,True,parkinsons_060.wav,False,,Skipped (Duplicate),,232f3ff8be79ccd3bd013017e081bc58f5a767685f8f123dec8fe3ab7f3cbb07,,
+parkinsons_341.wav,Parkinsons,True,parkinsons_061.wav,False,,Skipped (Duplicate),,6ce596678b5f0cf9a89d7b628ddbf4f6197538f8282e55a0994d211a6cd7721c,,
+parkinsons_342.wav,Parkinsons,True,parkinsons_062.wav,False,,Skipped (Duplicate),,ba5a368099a3319f9e026846196abd482dac4f6689688f6a254e4bffa6706af5,,
+parkinsons_343.wav,Parkinsons,True,parkinsons_063.wav,False,,Skipped (Duplicate),,e11f1d68deb1e1c277a97aa2587fb182836b0d4eb7ea1c1024fb44d419fe88f0,,
+parkinsons_344.wav,Parkinsons,True,parkinsons_064.wav,False,,Skipped (Duplicate),,49a6064506ee1af8d75ad225511a9af1e479edade32813c3ad614690301aa20c,,
+parkinsons_345.wav,Parkinsons,True,parkinsons_065.wav,False,,Skipped (Duplicate),,111c8c3aaa6e37c29ce6be3cb626a111fe2b3f030ec0bdbb0b192c84dc13a49b,,
+parkinsons_346.wav,Parkinsons,True,parkinsons_066.wav,False,,Skipped (Duplicate),,1c8314ab0e0d2dfdb1bbe3b361754afd5d75a7463e5e00a223210f4344169160,,
+parkinsons_347.wav,Parkinsons,True,parkinsons_067.wav,False,,Skipped (Duplicate),,27c179bfdd5ad4fdd8479834291fc6124344423e552eb5222f19fba5cafc0b07,,
+parkinsons_348.wav,Parkinsons,True,parkinsons_068.wav,False,,Skipped (Duplicate),,f7b1dda1a9ef49b3d57b276c93f332ef6115c3fc9c30a9a0a10360a129991eb8,,
+parkinsons_349.wav,Parkinsons,True,parkinsons_069.wav,False,,Skipped (Duplicate),,b4a32d4d1b2a4f9a4532bc34f3027e91470d1fa7cffe1e3dcd6249c8e93b2ae6,,
+parkinsons_350.wav,Parkinsons,True,parkinsons_070.wav,False,,Skipped (Duplicate),,5bf1f8cabf12566c7f510bde97e0392ce8236cae19b563cd05bb86d4d3b21db8,,
+parkinsons_351.wav,Parkinsons,True,parkinsons_071.wav,False,,Skipped (Duplicate),,56678e4dbff689fc2fcc6e3be6feb3091d262cf3839fdac6267a12b86d0d011e,,
+parkinsons_352.wav,Parkinsons,True,parkinsons_072.wav,False,,Skipped (Duplicate),,9bdaa4a85086be1f8f12777ddc99415faa7f20821f673a4e1da698004f59582a,,
+parkinsons_353.wav,Parkinsons,True,parkinsons_073.wav,False,,Skipped (Duplicate),,15f094a0cf43bcde7ed26ee87770419ebb7ac26f4f3c8dc465e7f770a9440c03,,
+parkinsons_354.wav,Parkinsons,True,parkinsons_074.wav,False,,Skipped (Duplicate),,af76886fa658a401d58a166bb928ba195848c7d4f19df18ba5ed5cc2e09b13d4,,
+parkinsons_355.wav,Parkinsons,True,parkinsons_075.wav,False,,Skipped (Duplicate),,c38116dfce8c41e74d1bd463c66e990eb885f30b30b7b3660abdb7c4f6e90636,,
+parkinsons_356.wav,Parkinsons,True,parkinsons_076.wav,False,,Skipped (Duplicate),,bc44e2154d6596f16aa2af14f7c0fa2bee9425dde3516bdc3b88be2a575ad2a9,,
+parkinsons_357.wav,Parkinsons,True,parkinsons_077.wav,False,,Skipped (Duplicate),,1e0ea9580048f257b0f7555f886fe66cd6c440faaee0b2acd0902beb306fa7e6,,
+parkinsons_358.wav,Parkinsons,True,parkinsons_078.wav,False,,Skipped (Duplicate),,1320262b1418ad1f061d569b029afd2be2540d7bd9b71b9bb5b5f0bb041e61cf,,
+parkinsons_359.wav,Parkinsons,True,parkinsons_079.wav,False,,Skipped (Duplicate),,98d835955a05fe5f91ac4fb8dd09149edb4c93c40dfb410da23831d91f13a9e1,,
+parkinsons_360.wav,Parkinsons,True,parkinsons_080.wav,False,,Skipped (Duplicate),,37e3a3282b5b1a36eab6965cc91e800d8f105ae677cb3d447a5ed90c6eab8219,,
+parkinsons_361.wav,Parkinsons,True,parkinsons_081.wav,False,,Skipped (Duplicate),,c2632dfdd235694ea016f680412779fb75cb6a02e21ff43c1524b777c9531853,,
+parkinsons_362.wav,Parkinsons,True,parkinsons_082.wav,False,,Skipped (Duplicate),,9bdb717c5e4becf836e36cad32391b7fbab40cdd5133b0c56bbed49021d59c00,,
+parkinsons_363.wav,Parkinsons,True,parkinsons_083.wav,False,,Skipped (Duplicate),,2ff62aa8e80f8bb6e424343ecb9935ccb47abe36d2d27e3010d437ee6ab063b5,,
+parkinsons_364.wav,Parkinsons,True,parkinsons_084.wav,False,,Skipped (Duplicate),,195d73f8e2c94ecde0f391ba652373e7dbd0cf7e746f73d1852c2a19b20f54df,,
+parkinsons_365.wav,Parkinsons,True,parkinsons_085.wav,False,,Skipped (Duplicate),,732726ceaf4e28922b9a99f9ca6385f948c372e0f17902656aaf35f88754cf4d,,
+parkinsons_366.wav,Parkinsons,True,parkinsons_086.wav,False,,Skipped (Duplicate),,089158a634ab38e38669d42d86d4bd59e28d62bfa2ccc57ed59d54478e21e3a3,,
+parkinsons_367.wav,Parkinsons,True,parkinsons_087.wav,False,,Skipped (Duplicate),,cbf421488d94645af558544c61ff57f755aca8300f6ebf55651f8e416a03b6ba,,
+parkinsons_368.wav,Parkinsons,True,parkinsons_088.wav,False,,Skipped (Duplicate),,9559c7b830b4c4b92dce68050b842cb65d9c736514d00ee99a5b44fb5c4b2221,,
+parkinsons_369.wav,Parkinsons,True,parkinsons_089.wav,False,,Skipped (Duplicate),,13f985c8721da7c93aaeb7f0a4f54364c91f39b91c4edf9eb5e3a55efa3da825,,
+parkinsons_370.wav,Parkinsons,True,parkinsons_090.wav,False,,Skipped (Duplicate),,d3b6add9b11dd8d808866368efe72414a7827e8362827ba523a353582ccecb26,,
+parkinsons_371.wav,Parkinsons,True,parkinsons_091.wav,False,,Skipped (Duplicate),,cf772faca65f03466f9806afdd3145c90aa91b7a0a3114d0afb037a082e938b9,,
+parkinsons_372.wav,Parkinsons,True,parkinsons_092.wav,False,,Skipped (Duplicate),,b5ef62c78bcb696359e4af7cf2e0ce2a02b7756ed446294e86ebe34f3c96b07e,,
+parkinsons_373.wav,Parkinsons,True,parkinsons_093.wav,False,,Skipped (Duplicate),,c52879280ccc033af8c4671df2b2f1aefb88c760e6a96c7336233d20ccf6aa1e,,
+parkinsons_374.wav,Parkinsons,True,parkinsons_094.wav,False,,Skipped (Duplicate),,0cff1c01110be49368a92080164eff3b7e954155f15bcb6feee25ce29821da98,,
+parkinsons_375.wav,Parkinsons,True,parkinsons_095.wav,False,,Skipped (Duplicate),,377eb9099367a4412e3f0c30803450a1eac91be3d18c5c68cfa77cda6b486a9e,,
+parkinsons_376.wav,Parkinsons,True,parkinsons_096.wav,False,,Skipped (Duplicate),,75b69a0e718bb7160fa21c4b0ade23ad76a50f7321bb88f2d1ebfd1113d65b61,,
+parkinsons_377.wav,Parkinsons,True,parkinsons_097.wav,False,,Skipped (Duplicate),,03795230d50feae0e845e21c86b18cc08661d06b2d46f8749a669e4a387296c3,,
+parkinsons_378.wav,Parkinsons,True,parkinsons_098.wav,False,,Skipped (Duplicate),,bc56e4f648d9ba1821991d5d9d5e845457173bc472e4cdd42a89504224c65134,,
+parkinsons_379.wav,Parkinsons,True,parkinsons_099.wav,False,,Skipped (Duplicate),,147a542a1fa5e3acd4ec9c2f04d4a927aee43b4763c9755342333dcbf5448124,,
+parkinsons_380.wav,Parkinsons,True,parkinsons_100.wav,False,,Skipped (Duplicate),,7833446a42ae399d69c3e96eb47dc00a435fade42cacc08a9fec1723447f3504,,
+parkinsons_381.wav,Parkinsons,True,parkinsons_101.wav,False,,Skipped (Duplicate),,57c4d487be1a43e89bfdebb1560183c998f041790188e08a72a8235ad3de7755,,
+parkinsons_382.wav,Parkinsons,True,parkinsons_102.wav,False,,Skipped (Duplicate),,f808a6106b00d1dbb99254038a6fdb87f646a1113d1664e95cb1b9d0ca77a1a7,,
+parkinsons_383.wav,Parkinsons,True,parkinsons_103.wav,False,,Skipped (Duplicate),,b56687431ead6b8b224b8dfd63656b5da91ab6db9adbf4164994cf22a17a2c2e,,
+parkinsons_384.wav,Parkinsons,True,parkinsons_104.wav,False,,Skipped (Duplicate),,28a9946ea666e522ff60cd1de9aed9a9e0cbaaa4e67db06fa97b10b98443c08d,,
+parkinsons_385.wav,Parkinsons,True,parkinsons_105.wav,False,,Skipped (Duplicate),,41c7e20c9c9e0a54fe0bb10103432688873e82b3b5147ff2109e3d778d5936c9,,
+parkinsons_386.wav,Parkinsons,True,parkinsons_106.wav,False,,Skipped (Duplicate),,c255e44f2266a3fda7434b94f56525a18de30123cb2a19676016704649f8939c,,
+parkinsons_387.wav,Parkinsons,True,parkinsons_107.wav,False,,Skipped (Duplicate),,4a17a6a31ab80ba13a034ff536cd10a83e97b40f4d78047c29ec742967b9e327,,
+parkinsons_388.wav,Parkinsons,True,parkinsons_108.wav,False,,Skipped (Duplicate),,3f1cd2109c12e4337aa95b18628e7a74c8d41b2663d04e4244c669e25558d8ba,,
+parkinsons_389.wav,Parkinsons,True,parkinsons_109.wav,False,,Skipped (Duplicate),,ddfb2ebc442551b7326a2ddfd7a30c6cf4ef36629b05ac49d09c63f1e4fef877,,
+parkinsons_390.wav,Parkinsons,True,parkinsons_110.wav,False,,Skipped (Duplicate),,532049283eb22848d68ea9c43d22314c90ce78c46d5fb8c7a3826eab3dbb15cc,,
+parkinsons_391.wav,Parkinsons,True,parkinsons_111.wav,False,,Skipped (Duplicate),,b545086ad1d586a49dbc2b8071111d3c8d05fb0178b1c8372a148ba5078465ef,,
+parkinsons_392.wav,Parkinsons,True,parkinsons_112.wav,False,,Skipped (Duplicate),,21203abfbd4da663a8b37a7fe45437a0ffd5d9037e9b937fa604ac5666ba2e36,,
+parkinsons_393.wav,Parkinsons,True,parkinsons_113.wav,False,,Skipped (Duplicate),,34530ab9a7a4e110d5746781b74547c4951316f8934578494f2ced62da7d3198,,
+parkinsons_394.wav,Parkinsons,True,parkinsons_114.wav,False,,Skipped (Duplicate),,70cfbc96890da75d14067aca7ffed8f34ad14d0f23b5172ffd9e8af46324edea,,
+parkinsons_395.wav,Parkinsons,True,parkinsons_115.wav,False,,Skipped (Duplicate),,44720a6a36548555a19fd0a34784c79611356c06a130dee2cc27df41810d73d9,,
+parkinsons_396.wav,Parkinsons,True,parkinsons_116.wav,False,,Skipped (Duplicate),,c4dd025be150a700e8465922d585e913879dcd06d39ff9e8cfa4d0efc8da15c1,,
+parkinsons_397.wav,Parkinsons,True,parkinsons_117.wav,False,,Skipped (Duplicate),,d0881f18f7f7840d169ffabf33a691f29d74fbce0b11c8b709b574e44b5fe7a9,,
+parkinsons_398.wav,Parkinsons,True,parkinsons_118.wav,False,,Skipped (Duplicate),,19b36290d7db23e2810a95a1181752f9d725cfd1bd1d16a450ef6f1d32c3be1b,,
+parkinsons_399.wav,Parkinsons,True,parkinsons_119.wav,False,,Skipped (Duplicate),,8a1681ec043453c859991989475189b33868403f1f6674f1822db04d3146aefa,,
+parkinsons_400.wav,Parkinsons,True,parkinsons_120.wav,False,,Skipped (Duplicate),,ff6b8cade1c7d6f3a1b0a6a01c48c9cabf323417c411e6764738802985918337,,
+parkinsons_401.wav,Parkinsons,True,parkinsons_121.wav,False,,Skipped (Duplicate),,beeb2880048b571f65392ba8e670f5838e4c51e6b31212b2c3048812b15de126,,
+parkinsons_402.wav,Parkinsons,True,parkinsons_122.wav,False,,Skipped (Duplicate),,88c2efd3d35ae0193e541969d30cf42e81ab346d086c1ba69b53923dc1f12d45,,
+parkinsons_403.wav,Parkinsons,True,parkinsons_123.wav,False,,Skipped (Duplicate),,028862cf965773965cb3a2cf37c0619048d7f785dd2ab2433e23ba98b4545c68,,
+parkinsons_404.wav,Parkinsons,True,parkinsons_124.wav,False,,Skipped (Duplicate),,30df1a3994a1be52a25204cdeec94be2c2536c63e72e4f3caaff0ad2ef17e7fb,,
+parkinsons_405.wav,Parkinsons,True,parkinsons_125.wav,False,,Skipped (Duplicate),,7e77e1c82ca5b776993f92f3cb4ebebfa0487b8de25ed7acb6a23cc602337816,,
+parkinsons_406.wav,Parkinsons,True,parkinsons_126.wav,False,,Skipped (Duplicate),,7a42b2644e9bbd5da21503a05d33e60880583d3daf182da8e3ddc1843ed426ff,,
+parkinsons_407.wav,Parkinsons,True,parkinsons_127.wav,False,,Skipped (Duplicate),,f6f79ded808a14ce8b849de9e048b5f2d0307d03e8a32ae6fbb9b196e5775ba9,,
+parkinsons_408.wav,Parkinsons,True,parkinsons_128.wav,False,,Skipped (Duplicate),,5e846a443b5b6081600466b7b8a8c0f1426b962b1d6e9a5180664cfbd534bb83,,
+parkinsons_409.wav,Parkinsons,True,parkinsons_129.wav,False,,Skipped (Duplicate),,a39a9aebf8757c9bc65ba47d167d73e84e52e065428633441b50c58966b412f7,,
+parkinsons_410.wav,Parkinsons,True,parkinsons_130.wav,False,,Skipped (Duplicate),,051f167f5462d09141ad70ad91e166022aa5719ab0553ede4615cdb7c03cc7ea,,
+parkinsons_411.wav,Parkinsons,True,parkinsons_131.wav,False,,Skipped (Duplicate),,adfb81c68d89a05bd80348a030140006c5f6b3f0ad7988341f774902a2f8d582,,
+parkinsons_412.wav,Parkinsons,True,parkinsons_132.wav,False,,Skipped (Duplicate),,adbf2969ae94152f14f1b4f550e3a3685f8a51650e6b3a77567d88fc36aeced3,,
+parkinsons_413.wav,Parkinsons,True,parkinsons_133.wav,False,,Skipped (Duplicate),,17855fe88fc885f57c76d013fd4c28f84fa57e50b6455e16321af0450aa9e6ed,,
+parkinsons_414.wav,Parkinsons,True,parkinsons_134.wav,False,,Skipped (Duplicate),,c0e403699549eaf94c1c4d5da1f638f03ad23488798e47184a54c3d5796a7ca3,,
+parkinsons_415.wav,Parkinsons,True,parkinsons_135.wav,False,,Skipped (Duplicate),,b1efd913b79c627e6d36eeaff5e21bd9da23cf5a627de52980e92bca8e047808,,
+parkinsons_416.wav,Parkinsons,True,parkinsons_136.wav,False,,Skipped (Duplicate),,5785a5a63efb8122b2d42be74cc6faff5aeb1df8968d6d7a5b92ca8db8947ca4,,
+parkinsons_417.wav,Parkinsons,True,parkinsons_137.wav,False,,Skipped (Duplicate),,9335f3045b64af4679684e02926ca075e9d132c0d5b1a7e40c574868e36e096a,,
+parkinsons_418.wav,Parkinsons,True,parkinsons_138.wav,False,,Skipped (Duplicate),,48c227475b5b8e5841d16ec0e98d52ae463b64d458e16295c2a2378203efb0ee,,
+parkinsons_419.wav,Parkinsons,True,parkinsons_139.wav,False,,Skipped (Duplicate),,1a22fc7be7f4e20a726b46748590f0dcdc7ad560e95702416f218aecb36c0392,,
+parkinsons_420.wav,Parkinsons,True,parkinsons_140.wav,False,,Skipped (Duplicate),,c3f93d0f4f46811c8a65e5b9590426f929e98ce9f7ae13d55829117da0d85619,,
+parkinsons_421.wav,Parkinsons,True,parkinsons_141.wav,False,,Skipped (Duplicate),,559de1db1bdd71c674a3d49eec5c21af0a1c008d7334103701618735ff0fc356,,
+parkinsons_422.wav,Parkinsons,True,parkinsons_142.wav,False,,Skipped (Duplicate),,28efdc3121c578a285cb37966042b1a7df131f7003dd2646143912386cadff07,,
+parkinsons_423.wav,Parkinsons,True,parkinsons_143.wav,False,,Skipped (Duplicate),,c7eb97df467372dc6757bac5a327482a2b5ef2f137ebd2eeac32774469064496,,
+parkinsons_424.wav,Parkinsons,True,parkinsons_144.wav,False,,Skipped (Duplicate),,02ced0400625458171d9592e209adb90c131702393e11e6ef06ae88e480d6d52,,
+parkinsons_425.wav,Parkinsons,True,parkinsons_145.wav,False,,Skipped (Duplicate),,878f4a3f0330b26f4dd3dfaa482abacba43e422af88b3a82b8c29bd43be3afb1,,
+parkinsons_426.wav,Parkinsons,True,parkinsons_146.wav,False,,Skipped (Duplicate),,1993c1c6c4c073cc3f91cf19309a3270f8484dfaced1deede76761c3cd5ee093,,
+parkinsons_427.wav,Parkinsons,True,parkinsons_147.wav,False,,Skipped (Duplicate),,fb6bd4bb9a3594d912f55a9716bc2f6bd3246e291c796a6a035ba885162ed8ff,,
+parkinsons_428.wav,Parkinsons,True,parkinsons_148.wav,False,,Skipped (Duplicate),,b6093b7f9058a04a9e04513c3f83be430e69d16617c15513ab194e0d813857d0,,
+parkinsons_429.wav,Parkinsons,True,parkinsons_149.wav,False,,Skipped (Duplicate),,70fff59395c87e370713ffd64b386ca1fc111d7eb1706f96ae46975ad37cb4f8,,
+parkinsons_430.wav,Parkinsons,True,parkinsons_150.wav,False,,Skipped (Duplicate),,e10917ad1747829112ef71d1ef7a2f6e723ec41aaf1b92db0564012cf0ae6a32,,
+parkinsons_431.wav,Parkinsons,True,parkinsons_151.wav,False,,Skipped (Duplicate),,4f9767d3acf8f330e3554193c38211172dfbb6ca824664e8a4300404fe265a38,,
+parkinsons_432.wav,Parkinsons,True,parkinsons_152.wav,False,,Skipped (Duplicate),,dbf37504bb2d66d95bfb262e2f5ba0a5da1f9fe02edab3267c4bd95b0eff408a,,
+parkinsons_433.wav,Parkinsons,True,parkinsons_153.wav,False,,Skipped (Duplicate),,5a765c7de638a59e8ecc6b1c0b2fd450d41dea22fcebc56bbdfe704957b1769c,,
+parkinsons_434.wav,Parkinsons,True,parkinsons_154.wav,False,,Skipped (Duplicate),,5ff18cb7c432d26e9cc8ed9e72dca0fb37beae04519e80411c6b48fb9536fa3f,,
+parkinsons_435.wav,Parkinsons,True,parkinsons_155.wav,False,,Skipped (Duplicate),,924272908a6c60164956c04c26975e252c2517dd2c651f8ac857a93003ebae48,,
+parkinsons_436.wav,Parkinsons,True,parkinsons_156.wav,False,,Skipped (Duplicate),,dd13915f1be97748249885047760b8662d7eae4661a8bea29cab516fc9fd79e3,,
+parkinsons_437.wav,Parkinsons,True,parkinsons_157.wav,False,,Skipped (Duplicate),,036e4a5ab1b85c1fa52f9f199e854cf27c1a51ff3a29f8d1ce15dd092140f8f7,,
+parkinsons_438.wav,Parkinsons,True,parkinsons_158.wav,False,,Skipped (Duplicate),,509d11ff0ae6a506235ff3c87153569b51eaad6b44fb507b35a9cda79115912b,,
+parkinsons_439.wav,Parkinsons,True,parkinsons_159.wav,False,,Skipped (Duplicate),,f704e97de9e9d1021614be8b10be05df0134222c3db39c9abc721863a148ac15,,
+parkinsons_440.wav,Parkinsons,True,parkinsons_160.wav,False,,Skipped (Duplicate),,61db8f82b7b7fd58013e791c68c7302a3f4de92fdd24294747914e5ca403a5c6,,
+parkinsons_441.wav,Parkinsons,True,parkinsons_161.wav,False,,Skipped (Duplicate),,33cc843b3b3d293990c8beb03a745fe39c2a8b4ff9356088cdbf10227772c46b,,
+parkinsons_442.wav,Parkinsons,True,parkinsons_162.wav,False,,Skipped (Duplicate),,6493bf91e42176fcd103623158026093e843ee870ef3e05acd6b8f28b7667c9a,,
+parkinsons_443.wav,Parkinsons,True,parkinsons_163.wav,False,,Skipped (Duplicate),,000da22f372a7b482c76cb0cd3a0848e4b9a1c1817966691d007764ed39c2e61,,
+parkinsons_444.wav,Parkinsons,True,parkinsons_164.wav,False,,Skipped (Duplicate),,afd69158eb079d61c32c0f16fe6fd11e0295cff18213b6fddaa753b955e0e31b,,
+parkinsons_445.wav,Parkinsons,True,parkinsons_165.wav,False,,Skipped (Duplicate),,545253b341757ae0ffe781f51111141f5ba591174e1a4ac9122e69ecb62f4ecd,,
+parkinsons_446.wav,Parkinsons,True,parkinsons_166.wav,False,,Skipped (Duplicate),,5f095f470cf37f393acfa157f6881b2d8c31f1d65871b6d717fd506d9ad7f1c9,,
+parkinsons_447.wav,Parkinsons,True,parkinsons_167.wav,False,,Skipped (Duplicate),,7e2f0e7a6fa56efd713b9e5a2556a5447dfd12b8bade1cbf49e488873306ca0c,,
+parkinsons_448.wav,Parkinsons,True,parkinsons_168.wav,False,,Skipped (Duplicate),,45ee99459c78d2bb3f2acf52f930da57d235667efaa8c696c7b02241833f19e2,,
+parkinsons_449.wav,Parkinsons,True,parkinsons_169.wav,False,,Skipped (Duplicate),,8caff8f00bfa91aa708f69a93563adee3042be1eaca12ce074185f0d6a9b29e8,,
+parkinsons_450.wav,Parkinsons,True,parkinsons_170.wav,False,,Skipped (Duplicate),,b7e450c8f96063fa359dfaefe3509fcf04ecc52388ec08df1ddb13a9756efa4c,,
+parkinsons_451.wav,Parkinsons,True,parkinsons_171.wav,False,,Skipped (Duplicate),,72d97a77ecd2ad7cdc1af59e6b99f52fb08589102f1798648e8dca0f56e6f4f4,,
+parkinsons_452.wav,Parkinsons,True,parkinsons_172.wav,False,,Skipped (Duplicate),,411b44cd4413ade0bef87cdb3526ba00652b1a1553a0ed3eba27a5437c570c45,,
+parkinsons_453.wav,Parkinsons,True,parkinsons_173.wav,False,,Skipped (Duplicate),,94538bbfa0099dd1dee83459b42b3ca35983088e094f8c3f5f8bfc12c8c289ef,,
+parkinsons_454.wav,Parkinsons,True,parkinsons_174.wav,False,,Skipped (Duplicate),,128500e96c6e88f8eb22620b6210bbf1da8f78ec21b84e60fcb734f27ca70104,,
+parkinsons_455.wav,Parkinsons,True,parkinsons_175.wav,False,,Skipped (Duplicate),,b8b776c2955612ac3efc53446e0cb3bac0d7025255e66f3453c572a7678c91c9,,
+parkinsons_456.wav,Parkinsons,True,parkinsons_176.wav,False,,Skipped (Duplicate),,7482af124b07b8be787879882a4a92e3902394ef2ba93da6ac46d392974c8be8,,
+parkinsons_457.wav,Parkinsons,True,parkinsons_177.wav,False,,Skipped (Duplicate),,df06f19b724ce646b64e19148c66af3889dde68d66067e2b2727471f7abf1d0e,,
+parkinsons_458.wav,Parkinsons,True,parkinsons_178.wav,False,,Skipped (Duplicate),,e3e42ddc4ea3b3d5abfc0c62ffc16512c9426babff937401b3b3ab184cb08a60,,
+parkinsons_459.wav,Parkinsons,True,parkinsons_179.wav,False,,Skipped (Duplicate),,00d5bf2417c527c152e5a22d08022b5a37e2e1d718fc9dbcec11e547e6c074ca,,
+parkinsons_460.wav,Parkinsons,True,parkinsons_180.wav,False,,Skipped (Duplicate),,48f43a15bad5178a4985db84e435f0c34436c8ba80db613860d73ac491198d31,,
+parkinsons_461.wav,Parkinsons,True,parkinsons_181.wav,False,,Skipped (Duplicate),,4d8bcd7ebb6746c1f4b77a6c0a4dd02c03b4a7f53b2ffd4f9312c54b9ec19d3f,,
+parkinsons_462.wav,Parkinsons,True,parkinsons_182.wav,False,,Skipped (Duplicate),,25f572eaea116d7783dbd84ac0212d04fa62962e649bace3fad0dd7d9556b1ce,,
+parkinsons_463.wav,Parkinsons,True,parkinsons_183.wav,False,,Skipped (Duplicate),,15e926fa8ed53096b280cf1fbed1fca8e0779cdf87e3d71479d05d93d83d8892,,
+parkinsons_464.wav,Parkinsons,True,parkinsons_184.wav,False,,Skipped (Duplicate),,74cbe21dd5c42b96917c98556e31ef1ad8b35d23c2232082fe1f8b9e24038761,,
+parkinsons_465.wav,Parkinsons,True,parkinsons_185.wav,False,,Skipped (Duplicate),,45b3d44e2c40ece3696abd9a4e46fbf7e5d695ca5f2f00dee447ef6491ee98f4,,
+parkinsons_466.wav,Parkinsons,True,parkinsons_186.wav,False,,Skipped (Duplicate),,22c635efeae2dea7bf4047de0f00f33e33e76ef92b54689d2d6a262e7c474182,,
+parkinsons_467.wav,Parkinsons,True,parkinsons_187.wav,False,,Skipped (Duplicate),,6c918fb84ab6d769f4c9a7877ee6295cfcfdc2d337d6c9edfd7c09a2b3db5b74,,
+parkinsons_468.wav,Parkinsons,True,parkinsons_188.wav,False,,Skipped (Duplicate),,da4f7865c0cb52624464ea81d1c3926db4ee4a213799231bb1e684ebe3d6cf53,,
+parkinsons_469.wav,Parkinsons,True,parkinsons_189.wav,False,,Skipped (Duplicate),,74115728d1dce3505340a5625b3f8824a19ee6f3b553484a61ac474bd20ebe43,,
+parkinsons_470.wav,Parkinsons,True,parkinsons_190.wav,False,,Skipped (Duplicate),,098135bf00050c6bc7de26c91eb183c5f9cff9740c2ef7c669263d593cf6e27b,,
+parkinsons_471.wav,Parkinsons,True,parkinsons_191.wav,False,,Skipped (Duplicate),,2db627e26ee6f19ddc4e95224ac8fb911ab557e2445bcb70018f610bc92d0652,,
+parkinsons_472.wav,Parkinsons,True,parkinsons_192.wav,False,,Skipped (Duplicate),,9632705d2dfc8a360ca6915c0ba8df293bb1263bb8de1f64d0a86c56df20dc68,,
+parkinsons_473.wav,Parkinsons,True,parkinsons_193.wav,False,,Skipped (Duplicate),,4e162e65546be3dde6204eddbf222422ed9f91941f9af8af12fd7e88e850f76e,,
+parkinsons_474.wav,Parkinsons,True,parkinsons_194.wav,False,,Skipped (Duplicate),,de52b09f4c180d27b50d8b82bc4d8840ad6ca09a9390fdf704e2ae44887fd83e,,
+parkinsons_475.wav,Parkinsons,True,parkinsons_195.wav,False,,Skipped (Duplicate),,90e9b190b06a9b0486818d3912a46bee1e2f851005dd1bacab6cb4b4fec0d4c7,,
+parkinsons_476.wav,Parkinsons,True,parkinsons_196.wav,False,,Skipped (Duplicate),,922e7239d3fc7e9d66823918aaa6ef2c156dc6e76c6d243d2c844b3f5bfa8d27,,
+parkinsons_477.wav,Parkinsons,True,parkinsons_197.wav,False,,Skipped (Duplicate),,14bf569b35ae116e3e7fbcc63c87b2fb39ff5caa493286ced232341dd4458657,,
+parkinsons_478.wav,Parkinsons,True,parkinsons_198.wav,False,,Skipped (Duplicate),,1df499174a7149a78462a35c1c042e0d03fde824b679d26ad27a28ea067a05cd,,
+parkinsons_479.wav,Parkinsons,True,parkinsons_199.wav,False,,Skipped (Duplicate),,864d7c6a3212351d3c7d6a6d47d732834b2504494cc82ecf0c6e186fd0dd1061,,
+parkinsons_480.wav,Parkinsons,True,parkinsons_200.wav,False,,Skipped (Duplicate),,fdc704799c691b13122830fdb595ee40ab3fe7312955fe855ea85a90d0cdbdb5,,
+parkinsons_481.wav,Parkinsons,True,parkinsons_201.wav,False,,Skipped (Duplicate),,f17aa11bb2a3b7b90f7c29ce2626ce0fdc007f3664c386fd80e3efc053e7a57b,,
+parkinsons_482.wav,Parkinsons,True,parkinsons_202.wav,False,,Skipped (Duplicate),,b65fa0fdf7cd416a151e6fc06eb3eafacce3fcb0efcc7066a833b9c33ed37217,,
+parkinsons_483.wav,Parkinsons,True,parkinsons_203.wav,False,,Skipped (Duplicate),,a29690a33e4a0c1eec55fa0be2f113efac889d02211201d764b7132deb3288b0,,
+parkinsons_484.wav,Parkinsons,True,parkinsons_204.wav,False,,Skipped (Duplicate),,5cf7ca54a7f501a9db83cc243e2dadee2d4fc909cd7a623708c3aa8f17fe392e,,
+parkinsons_485.wav,Parkinsons,True,parkinsons_205.wav,False,,Skipped (Duplicate),,316552a2f1f12427a46022f5c6c845792d53258fdfa3a75923b591c920b1e1ca,,
+parkinsons_486.wav,Parkinsons,True,parkinsons_206.wav,False,,Skipped (Duplicate),,d337ce13f275e073b9386a45129a61a2851215d591fb123c5e288c6bc47ece96,,
+parkinsons_487.wav,Parkinsons,True,parkinsons_207.wav,False,,Skipped (Duplicate),,64ad741994099900cba81e09f0d88f31544668f8c8cee7e47e19a21f6e9cfb47,,
+parkinsons_488.wav,Parkinsons,True,parkinsons_208.wav,False,,Skipped (Duplicate),,c28f39afed2025f8acdf128a59e63097adb71944aefcf36409d5d82760298585,,
+parkinsons_489.wav,Parkinsons,True,parkinsons_209.wav,False,,Skipped (Duplicate),,97916b24bf0f5c42c5e681f77fb8d7ea443ab8ddb525bbb89d11b6c9b7af3ed7,,
+parkinsons_490.wav,Parkinsons,True,parkinsons_210.wav,False,,Skipped (Duplicate),,f51fe48b1c3b19d0bc4dae8e95b1765ccc63bd11e5cd958287d1750566efc150,,
+parkinsons_491.wav,Parkinsons,True,parkinsons_211.wav,False,,Skipped (Duplicate),,21a952a581ffbb6ec1ca688e99d56ee94a9402aae91c268b27066968c0185454,,
+parkinsons_492.wav,Parkinsons,True,parkinsons_212.wav,False,,Skipped (Duplicate),,c9dd714f29d27b58306fdedf820b7dc3675810cbab323217233023ed646493a7,,
+parkinsons_493.wav,Parkinsons,True,parkinsons_213.wav,False,,Skipped (Duplicate),,944999872b25c1a71ea694ed57f9e20f141fcdc30ee99a3a47f9308361239296,,
+parkinsons_494.wav,Parkinsons,True,parkinsons_214.wav,False,,Skipped (Duplicate),,d0e07aee013733ed217ce8b3d3e8ad705ac6eb6725fd5a44a143e5a40c8df2bc,,
+parkinsons_495.wav,Parkinsons,True,parkinsons_215.wav,False,,Skipped (Duplicate),,520f3b2678ffc944a7e0bf3fcbf7915e94da9490a480a3c95716ece602f0cb27,,
+parkinsons_496.wav,Parkinsons,True,parkinsons_216.wav,False,,Skipped (Duplicate),,75472a4d3d5b53673ffa0e14f9b6b0756a750773698b9e3da994e02ec7fe478a,,
+parkinsons_497.wav,Parkinsons,True,parkinsons_217.wav,False,,Skipped (Duplicate),,004855f47a47b0fce319a911c73d70d7388d886ebf67e60a22cc042edd1fab26,,
+parkinsons_498.wav,Parkinsons,True,parkinsons_218.wav,False,,Skipped (Duplicate),,7d9924a963a78e617daf5715c313c38ad924130ea19058bbec8eded25dd9c2df,,
+parkinsons_499.wav,Parkinsons,True,parkinsons_219.wav,False,,Skipped (Duplicate),,6060181faea2eae2b1c8ad2a0d7e005a3da3121136220bc1578bb8d29decb2e5,,
+parkinsons_500.wav,Parkinsons,True,parkinsons_220.wav,False,,Skipped (Duplicate),,bfa788e466e85dcd3fd84734e3ce02b0c243b26aa23648b3eba71cba97838ae6,,
+parkinsons_501.wav,Parkinsons,True,parkinsons_221.wav,False,,Skipped (Duplicate),,2ef8d1f48c6e5c0a2187e722713078ab5522516e33f1b4db031b16336448764d,,
+parkinsons_502.wav,Parkinsons,True,parkinsons_222.wav,False,,Skipped (Duplicate),,a01e117eb1b809ea31c8889f2b2d046eea326c1f92f926a9dc97a2f1ebdf3e11,,
+parkinsons_503.wav,Parkinsons,True,parkinsons_223.wav,False,,Skipped (Duplicate),,5f92047db88df2f5841e806c1d53b773488b2103d342adfcec2f3fcc0a912bf7,,
+parkinsons_504.wav,Parkinsons,True,parkinsons_224.wav,False,,Skipped (Duplicate),,8df1535ec900bafcf239af02de93ff21d44f4664b670318785dc28149c92296f,,
+parkinsons_505.wav,Parkinsons,True,parkinsons_225.wav,False,,Skipped (Duplicate),,7873dab027778d542d826a7334f78787f5e291a140089b540e4b4bdc93068c25,,
+parkinsons_506.wav,Parkinsons,True,parkinsons_226.wav,False,,Skipped (Duplicate),,0fd40af18e5565e62f687703ef6c0df38d0bc05205c137cc463d795c512a7c8d,,
+parkinsons_507.wav,Parkinsons,True,parkinsons_227.wav,False,,Skipped (Duplicate),,8f31780143b530afb014ca35df6be0d201fb3e703068077e6917ffd81b447b8a,,
+parkinsons_508.wav,Parkinsons,True,parkinsons_228.wav,False,,Skipped (Duplicate),,b4e586a347a82b4603c82e3d3715e15cd7f57e3c7101f3d1c656cbcafcb19fa9,,
+parkinsons_509.wav,Parkinsons,True,parkinsons_229.wav,False,,Skipped (Duplicate),,38356df1ed30a94ada88253cd05ff74ff13f1eebcf3a5b9b253dde5c89547aa3,,
+parkinsons_510.wav,Parkinsons,True,parkinsons_230.wav,False,,Skipped (Duplicate),,66bf7ac88e1aac189859b594b478d4a0c7fea57e546931fa28c0ea74a75754d8,,
+parkinsons_511.wav,Parkinsons,True,parkinsons_231.wav,False,,Skipped (Duplicate),,46f8e49f0ad46ae18f65e469fdd5626d37b578cf739b6aead4e33b27fb803625,,
+parkinsons_512.wav,Parkinsons,True,parkinsons_232.wav,False,,Skipped (Duplicate),,58ca09933111e3f48e061f750251867294d1d3abc352218a1d3aefdcbc01b16c,,
+parkinsons_513.wav,Parkinsons,True,parkinsons_233.wav,False,,Skipped (Duplicate),,2816c8580a1305560231b43cc4a0942fd8cc893bf675cce89aa9d0492e18bab4,,
+parkinsons_514.wav,Parkinsons,True,parkinsons_234.wav,False,,Skipped (Duplicate),,7ec656c02309ae49baeb9667c0f1bcfb9e0c47485ec0174454aed1f16b2ad7d6,,
+parkinsons_515.wav,Parkinsons,True,parkinsons_235.wav,False,,Skipped (Duplicate),,dfa4050e067055072143c65adec010163fc2e940b4a4e7ffda65ef917b2faabd,,
+parkinsons_516.wav,Parkinsons,True,parkinsons_236.wav,False,,Skipped (Duplicate),,a6f414782f1273cf1093d790b641f5c24af39b05174786aaad1c421a58b81247,,
+parkinsons_517.wav,Parkinsons,True,parkinsons_237.wav,False,,Skipped (Duplicate),,86a10f2d52a543556c008c5c88da3d50d91a60c9ec7f5c0363cb110fc5bf3375,,
+parkinsons_518.wav,Parkinsons,True,parkinsons_238.wav,False,,Skipped (Duplicate),,24d3f002deccc9e6bdfea2bdc76ad2bb0497935755a4b7e043673b6e84bae81d,,
+parkinsons_519.wav,Parkinsons,True,parkinsons_239.wav,False,,Skipped (Duplicate),,3ad9fd7a7c5367359a2f7963bf7cfc5053f0d3d8945a415046037533e62abb11,,
+parkinsons_520.wav,Parkinsons,True,parkinsons_240.wav,False,,Skipped (Duplicate),,b1da7a2b2b23ed6a6b72befd179aceda90b58403ff81a06e84b0f2ab1c94137a,,
+parkinsons_521.wav,Parkinsons,True,parkinsons_241.wav,False,,Skipped (Duplicate),,cf6b065be56e08b16ece09fba7b2368270b4a17e5f0ce47ebb1d89ad0080c340,,
+parkinsons_522.wav,Parkinsons,True,parkinsons_242.wav,False,,Skipped (Duplicate),,b170a2d40e2f1784edd9a1e71be510202aaae7cd4c89b9d28b50a071685a73e7,,
+parkinsons_523.wav,Parkinsons,True,parkinsons_243.wav,False,,Skipped (Duplicate),,0f0b25396126c001a7575cae9054a16f0c272e51ef83a952ecc85b4959b10ea3,,
+parkinsons_524.wav,Parkinsons,True,parkinsons_244.wav,False,,Skipped (Duplicate),,ecd99f7ef0e51c1c7cd89bfea7aac7128cb38ea54b9949623ec03cfd094e819b,,
+parkinsons_525.wav,Parkinsons,True,parkinsons_245.wav,False,,Skipped (Duplicate),,f7b72c606aa8b86a06fa848172b74c5c0c061b726cc2a17457dd6e6c0204497a,,
+parkinsons_526.wav,Parkinsons,True,parkinsons_246.wav,False,,Skipped (Duplicate),,11a0c6298ae546b360b1045477c7fd1af8f949dd460ccac1a503ebbd8a1bba44,,
+parkinsons_527.wav,Parkinsons,True,parkinsons_247.wav,False,,Skipped (Duplicate),,0dbfa634ce4d95b2c38a21362cbe5f388e8e9914bb27dc911a2d1ab986614bca,,
+parkinsons_528.wav,Parkinsons,True,parkinsons_248.wav,False,,Skipped (Duplicate),,60c07c9cae182c0314a60ba5ad96a88e1821634cc5478190f0fb0758353c0795,,
+parkinsons_529.wav,Parkinsons,True,parkinsons_249.wav,False,,Skipped (Duplicate),,0b2424d52653c57822f861724d6d211edfc2064d19689d5ca57ab9dc84b9d41d,,
+parkinsons_530.wav,Parkinsons,True,parkinsons_250.wav,False,,Skipped (Duplicate),,5edaf9685b9ecf005d3f115c6a8ce48e68cec108153a351b616bd92d35f32965,,
+parkinsons_531.wav,Parkinsons,True,parkinsons_251.wav,False,,Skipped (Duplicate),,a2ddeaa9bc6286f8232562168a41cb9bee90c3a19d9ec43112b7a0d2a27437b7,,
+parkinsons_532.wav,Parkinsons,True,parkinsons_252.wav,False,,Skipped (Duplicate),,bddd6caa56059cb490ea297c11ac7819ac1094e99f1c182c7765382b0e585d78,,
+parkinsons_533.wav,Parkinsons,True,parkinsons_253.wav,False,,Skipped (Duplicate),,d14528177310063bbbe7168e23e79060d3e9112dd5155fae9afee7e7ec9e59c0,,
+parkinsons_534.wav,Parkinsons,True,parkinsons_254.wav,False,,Skipped (Duplicate),,b8eaaa903fd80bc3d02788b3ea5a6df41f097ba916a13b5ab5087e83e4f67fcc,,
+parkinsons_535.wav,Parkinsons,True,parkinsons_255.wav,False,,Skipped (Duplicate),,5a3b0ebdf9d6662930c896a7699a5f2ac362b0fc813a5fad153c466a1fdeb074,,
+parkinsons_536.wav,Parkinsons,True,parkinsons_256.wav,False,,Skipped (Duplicate),,65751888069a1afdcf11a97cbbe1865df0b43cc29b8e700fea74f097ed3bd430,,
+parkinsons_537.wav,Parkinsons,True,parkinsons_257.wav,False,,Skipped (Duplicate),,65680bae60be730008b507cb44aab652523312064ee4d3dda92a03f721cc20d3,,
+parkinsons_538.wav,Parkinsons,True,parkinsons_258.wav,False,,Skipped (Duplicate),,414a95c96df5084c5f24dace34595adb262ba760d2fe83ef482cd11b3ca2445a,,
+parkinsons_539.wav,Parkinsons,True,parkinsons_259.wav,False,,Skipped (Duplicate),,b9d75b710aeb3b884a21061e08a37e185e18c26baf1176f0c81f0f84a51c1041,,
+parkinsons_540.wav,Parkinsons,True,parkinsons_260.wav,False,,Skipped (Duplicate),,abcc0a46dcbb095e58d56067b5e2199af93a31d33377de4d3dc42340630b3b15,,
+parkinsons_541.wav,Parkinsons,True,parkinsons_261.wav,False,,Skipped (Duplicate),,2c3e94cc6270d98a3b0a12cb4d4d5c30735cf05ef8b36c26f3d7a98a5da56e48,,
+parkinsons_542.wav,Parkinsons,True,parkinsons_262.wav,False,,Skipped (Duplicate),,0cac4cdd2bc39f87c5356d7de0329316bd016103b530c6bf532aed82b061a995,,
+parkinsons_543.wav,Parkinsons,True,parkinsons_263.wav,False,,Skipped (Duplicate),,29ff89de93d8b1bccac00677aae3ceb763259387616c21906c07f8ecf0e6f7c1,,
+parkinsons_544.wav,Parkinsons,True,parkinsons_264.wav,False,,Skipped (Duplicate),,5ad33fdea205db0f2fb112784711fddfd1b14226614a92f5945c0e4476a4a2c7,,
+parkinsons_545.wav,Parkinsons,True,parkinsons_265.wav,False,,Skipped (Duplicate),,af6321dfbbe6fc877009b100a7bc2f5afeaa401cd4954283df01f16596daed79,,
+parkinsons_546.wav,Parkinsons,True,parkinsons_266.wav,False,,Skipped (Duplicate),,9c30d44be8e2ebccb3741c51c7d421df8211f7bc215d1f4eef9412b41abcdc80,,
+parkinsons_547.wav,Parkinsons,True,parkinsons_267.wav,False,,Skipped (Duplicate),,924a9a3f23cf9792b134176793f9ea073811bc29e947108948499c42dc7b6952,,
+parkinsons_548.wav,Parkinsons,True,parkinsons_268.wav,False,,Skipped (Duplicate),,03dc21a1c0d6864856ded10cc7e3d08a9b20579dd93f99f749c4d18f07ae3dca,,
+parkinsons_549.wav,Parkinsons,True,parkinsons_269.wav,False,,Skipped (Duplicate),,019cc3a89c7ab6f2d02adcca61b316c1f36be8fb5c4b75201e4c41b3b7873f67,,
+parkinsons_550.wav,Parkinsons,True,parkinsons_270.wav,False,,Skipped (Duplicate),,dfe76a5383e4cf05bf8e9af715beb66d3565588a60d89a820c280004676bf9c0,,
+parkinsons_551.wav,Parkinsons,True,parkinsons_271.wav,False,,Skipped (Duplicate),,25ebd81997ba5aeba8344c2e32f88da2349c265f8bde6a341f9994cfc8b3ad02,,
+parkinsons_552.wav,Parkinsons,True,parkinsons_272.wav,False,,Skipped (Duplicate),,6b495771f595c2693d413850c98deaadbbeba5c31a5abb3deeb7871420186130,,
+parkinsons_553.wav,Parkinsons,True,parkinsons_273.wav,False,,Skipped (Duplicate),,7b1f815f69ea1fd8c48ba6636542e24f3ac03bf836294a612e2dd039f89f9211,,
+parkinsons_554.wav,Parkinsons,True,parkinsons_274.wav,False,,Skipped (Duplicate),,ef842c6e7a48f362a1ab4e09ad2602cb2afe215482918d557e4f8883c087726b,,
+parkinsons_555.wav,Parkinsons,True,parkinsons_275.wav,False,,Skipped (Duplicate),,52620e554679508137cdce05e003cfa8eb6229d3337985966a061dfa58ea1188,,
+parkinsons_556.wav,Parkinsons,True,parkinsons_276.wav,False,,Skipped (Duplicate),,e9d89922956247844723b770e4c04a2a2002df8f3e1dd8a34d08997df54876a7,,
+parkinsons_557.wav,Parkinsons,True,parkinsons_277.wav,False,,Skipped (Duplicate),,bccdc2f3c54254231c943c45b4e7370c3c50af35dfc0811cc11a155adf06a569,,
+parkinsons_558.wav,Parkinsons,True,parkinsons_278.wav,False,,Skipped (Duplicate),,bb4c5f164147e6edc24cd957d01b8c052b58c6c6de9a501c4612864ee8eb68c9,,
+parkinsons_559.wav,Parkinsons,True,parkinsons_279.wav,False,,Skipped (Duplicate),,87b78e55db74454e2df46296ad82de6e734c1cf862a28d442b06a3b84962f1f2,,
